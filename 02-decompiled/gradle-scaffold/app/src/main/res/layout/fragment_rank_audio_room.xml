@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/srl_base_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/fragment_rank_audio_room_0">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@color/transparent">
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/nsl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+      <com.wooya.mobile.ui.rank.view.AudioRoomRankHeadView
+          android:id="@id/rl_view"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:minHeight="@dimen/dp_260" />
+    </androidx.core.widget.NestedScrollView>
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/iv_list_wealth_bg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        app:drawableType="shape"
+        app:endColor="#ff3a312b"
+        app:layout_constraintBottom_toBottomOf="@id/rv_base_list"
+        app:layout_constraintTop_toTopOf="@id/rv_base_list"
+        app:leftTopRadius="@dimen/dp_24"
+        app:rightTopRadius="@dimen/dp_24"
+        app:solidColor="#ff3a312b"
+        app:startColor="#ff3a312b" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_base_list"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:scrollbars="0x0"
+        android:layout_marginTop="@dimen/dp_20"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/nsl" />
+    <LinearLayout
+        android:id="@id/lf_no_more"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_list_wealth_bg"
+        app:layout_constraintEnd_toEndOf="@id/iv_list_wealth_bg"
+        app:layout_constraintStart_toStartOf="@id/iv_list_wealth_bg"
+        app:layout_constraintTop_toTopOf="@id/iv_list_wealth_bg">
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/no_data_icon"
+          android:layout_width="@dimen/dp_90"
+          android:layout_height="@dimen/dp_90"
+          android:layout_marginTop="@dimen/dp_100"
+          android:src="@drawable/content_empty" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/no_data_text"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/dp_14"
+          android:textColor="@android:color/darker_gray"
+          android:gravity="center"
+          android:layout_marginTop="5dp"
+          android:text="@string/no_list_data" />
+    </LinearLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>

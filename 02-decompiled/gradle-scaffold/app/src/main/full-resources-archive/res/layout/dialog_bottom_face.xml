@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layoutDirection="0">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        app:drawableType="shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:leftTopRadius="16dp"
+        app:rightTopRadius="16dp"
+        app:solidColor="#ff1a1624" />
+    <com.netease.nim.uikit.session.emoji.NImFaceEmojiSelectView
+        android:id="@id/flFace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:nfesv_tab_color="#ff171320"
+        app:nfesv_tab_emoji="false"
+        app:nfesv_tab_lightmode="false"
+        app:nfesv_tab_room="true" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@id/level_progress_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_6"
+        android:visibility="gone"
+        android:indeterminate="false"
+        android:layout_marginStart="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_12"
+        app:indicatorColor="@color/color_fffede32"
+        app:indicatorDirectionLinear="startToEnd"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackColor="#66d8d8d8"
+        app:trackCornerRadius="@dimen/dp_3"
+        app:trackThickness="@dimen/dp_6" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

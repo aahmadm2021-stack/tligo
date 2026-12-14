@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <com.wooya.mobile.ui.widget.view.CenterStretchImageView
+      android:id="@id/iv"
+      android:layout_width="0dp"
+      android:layout_height="match_parent"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_tv_start"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layoutDirection="0"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="114:68"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_tv_end"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layoutDirection="0"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="58:68"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.GradientTextView
+      android:id="@id/tv"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:includeFontPadding="false"
+      android:layoutDirection="0"
+      app:gtv_centerColor="#ffffffff"
+      app:gtv_endColor="#ffffdd00"
+      app:gtv_startColor="#ffffff61"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/sp_tv_end"
+      app:layout_constraintStart_toEndOf="@id/sp_tv_start"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.StarRandomView
+      android:id="@id/starView"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</merge>

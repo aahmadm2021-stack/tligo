@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dp_16">
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivAvatar"
+      android:layout_width="54dp"
+      android:layout_height="54dp"
+      android:layout_marginTop="@dimen/dp_12"
+      android:layout_marginStart="@dimen/dp_14"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/ivBg"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="@dimen/dp_12"
+      android:layout_marginEnd="@dimen/dp_14"
+      app:d_radius="@dimen/dp_16"
+      app:drawableType="shape"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/ivAvatar"
+      app:layout_constraintTop_toTopOf="parent"
+      app:solidColor="#ffe5ebf8" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/tvNick"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="15sp"
+      android:textColor="#ff333333"
+      android:layout_marginTop="@dimen/dp_16"
+      android:layout_marginStart="@dimen/dp_12"
+      android:layout_marginEnd="@dimen/dp_16"
+      app:layout_constraintEnd_toStartOf="@id/btRemove"
+      app:layout_constraintStart_toStartOf="@id/ivBg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btRemove"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_32"
+      android:textSize="@dimen/sp_14"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:paddingLeft="@dimen/dp_20"
+      android:paddingRight="@dimen/dp_20"
+      android:layout_marginTop="@dimen/dp_12"
+      android:text="@string/remove"
+      android:lines="1"
+      android:layout_marginEnd="@dimen/dp_12"
+      android:paddingHorizontal="@dimen/dp_20"
+      app:d_radius="@dimen/dp_22"
+      app:drawableType="shape"
+      app:endColor="@color/color_fffe525e"
+      app:layout_constraintEnd_toEndOf="@id/ivBg"
+      app:layout_constraintTop_toTopOf="@id/ivBg"
+      app:layout_goneMarginStart="@dimen/dp_50"
+      app:startColor="@color/color_ffff7252" />
+  <TextView
+      android:id="@id/tvId"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff999999"
+      android:layout_marginTop="@dimen/dp_4"
+      app:layout_constraintStart_toStartOf="@id/tvNick"
+      app:layout_constraintTop_toBottomOf="@id/tvNick" />
+  <TextView
+      android:id="@id/tvReason"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="#ff999999"
+      android:layout_marginTop="@dimen/dp_4"
+      android:layout_marginEnd="@dimen/dp_12"
+      app:layout_constraintEnd_toEndOf="@id/ivBg"
+      app:layout_constraintStart_toStartOf="@id/tvNick"
+      app:layout_constraintTop_toBottomOf="@id/tvId" />
+  <TextView
+      android:id="@id/tvOpNick"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff999999"
+      android:layout_marginTop="@dimen/dp_4"
+      app:layout_constraintEnd_toEndOf="@id/ivBg"
+      app:layout_constraintStart_toStartOf="@id/tvNick"
+      app:layout_constraintTop_toBottomOf="@id/tvReason" />
+  <TextView
+      android:id="@id/tvImage"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff999999"
+      android:layout_marginTop="@dimen/dp_4"
+      android:text="@string/club_black_user_cl"
+      app:layout_constraintStart_toStartOf="@id/tvNick"
+      app:layout_constraintTop_toBottomOf="@id/tvOpNick" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rv"
+      android:layout_width="0dp"
+      android:layout_height="48dp"
+      android:layout_marginTop="@dimen/dp_4"
+      android:layout_marginEnd="@dimen/dp_12"
+      app:layout_constraintEnd_toEndOf="@id/ivBg"
+      app:layout_constraintStart_toStartOf="@id/tvNick"
+      app:layout_constraintTop_toBottomOf="@id/tvImage" />
+  <androidx.legacy.widget.Space
+      android:layout_width="wrap_content"
+      android:layout_height="16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/rv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

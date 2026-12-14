@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    class="com.google.android.material.snackbar.SnackbarContentLayout">
+  <TextView
+      android:id="@id/snackbar_text"
+      style="?attr/snackbarTextViewStyle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="start|center_vertical"
+      android:layout_weight="1" />
+  <Button
+      android:id="@id/snackbar_action"
+      style="?attr/snackbarButtonStyle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="end|center_vertical"
+      android:visibility="gone"
+      android:minWidth="48dp" />
+  <Button
+      android:id="@id/mtrl_snackbar_close"
+      style="?attr/snackbarCloseButtonStyle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="end|center_vertical"
+      android:visibility="gone" />
+</view>

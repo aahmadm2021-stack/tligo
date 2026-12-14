@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extracted from resources.arsc (values-zh: 9 strings, 20320 R.* symbols mapped) -->
+<resources>
+  <string name="app_name">Ligo Live</string>
+  <string name="brvah_load_end">No more data</string>
+  <string name="brvah_load_failed">load more failed</string>
+  <string name="brvah_loading">Loading…</string>
+  <string name="default_content">标题</string>
+  <string name="fsm_mgp_loading_reload_game">重新加载</string>
+  <string name="fsm_mgp_loading_tip_fail">加载失败</string>
+  <string name="fsm_mgp_loading_tip_fail_upgrade">加载失败，请升级</string>
+  <string name="fsm_mgp_loading_tip_loading">正在加载…</string>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_16"
+    android:layoutDirection="0">
+  <com.wooya.mobile.ui.widget.view.RoundFrameLayout
+      android:id="@id/spView"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginLeft="14dp"
+      android:layout_marginTop="2dp"
+      android:layout_marginRight="14dp"
+      android:scaleType="centerCrop"
+      android:layout_marginHorizontal="14dp"
+      app:d_radius="8dp"
+      app:layout_constraintDimensionRatio="347:106"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.higolive.mobile.ui.home.widget.CustomSvgaImageView
+        android:id="@id/svga_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/iv_banner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/ShapeableImageViewCorner8Style"
+        app:strokeColor="@null" />
+  </com.wooya.mobile.ui.widget.view.RoundFrameLayout>
+  <androidx.cardview.widget.CardView
+      android:id="@id/ivRed"
+      android:layout_width="@dimen/dp_8"
+      android:layout_height="@dimen/dp_8"
+      app:cardBackgroundColor="#fffe525e"
+      app:cardCornerRadius="4dp"
+      app:cardElevation="0dp"
+      app:layout_constraintEnd_toEndOf="@id/spView"
+      app:layout_constraintStart_toEndOf="@id/spView"
+      app:layout_constraintTop_toBottomOf="@id/spView"
+      app:layout_constraintTop_toTopOf="@id/spView" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_tag"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:paddingLeft="@dimen/dp_6"
+      android:paddingRight="@dimen/dp_6"
+      android:visibility="gone"
+      android:layout_margin="8dp"
+      android:includeFontPadding="false"
+      android:paddingHorizontal="@dimen/dp_6"
+      app:d_radius="9dp"
+      app:drawableType="gradient"
+      app:endColor="#ffe1282b"
+      app:layout_constraintEnd_toEndOf="@id/spView"
+      app:layout_constraintTop_toTopOf="@id/spView"
+      app:startColor="#fffd743f" />
+  <TextView
+      android:id="@id/tv_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="#ffcccccc"
+      android:ellipsize="end"
+      android:gravity="start"
+      android:visibility="gone"
+      android:layout_marginLeft="14dp"
+      android:layout_marginTop="@dimen/dp_8"
+      android:layout_marginRight="14dp"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:layout_marginHorizontal="14dp"
+      app:layout_constrainedWidth="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/spView" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/ivNew"
+      android:layout_width="40dp"
+      android:layout_height="40dp"
+      android:layout_marginTop="-2dp"
+      android:src="@mipmap/ic_discover_activity_new"
+      android:layout_marginStart="-2dp"
+      app:layout_constraintStart_toStartOf="@id/spView"
+      app:layout_constraintTop_toTopOf="@id/spView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

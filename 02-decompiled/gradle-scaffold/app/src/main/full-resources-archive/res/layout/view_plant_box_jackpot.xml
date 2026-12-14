@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/iv_bg"
+      android:layout_width="@dimen/dp_290"
+      android:layout_height="243dp"
+      android:tag="layout/view_plant_box_jackpot_0"
+      android:layout_marginTop="99dp"
+      app:d_radius="@dimen/dp_12"
+      app:drawableType="layer"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_top"
+      app:solidColor="#fff6dcb3" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="0dp"
+      android:tag="layout/view_plant_box_jackpot_1"
+      android:layout_marginLeft="@dimen/dp_10"
+      android:layout_marginRight="@dimen/dp_10"
+      android:layout_marginBottom="@dimen/dp_10"
+      android:layout_marginHorizontal="@dimen/dp_10"
+      app:d_radius="@dimen/dp_12"
+      app:drawableType="layer"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg"
+      app:solidColor="#fffffdf1" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView
+      android:id="@id/tv_tip"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textColor="#ffef9154"
+      android:ellipsize="marquee"
+      android:gravity="center"
+      android:tag="layout/view_plant_box_jackpot_2"
+      android:focusable="true"
+      android:layout_marginLeft="@dimen/dp_32"
+      android:layout_marginTop="@dimen/dp_32"
+      android:layout_marginRight="@dimen/dp_32"
+      android:lines="1"
+      android:singleLine="true"
+      android:marqueeRepeatLimit="-1"
+      android:layout_marginHorizontal="@dimen/dp_32"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift"
+      android:layout_width="@dimen/dp_120"
+      android:layout_height="@dimen/dp_120"
+      android:tag="layout/view_plant_box_jackpot_3"
+      android:layout_marginTop="@dimen/dp_9"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toBottomOf="@id/tv_tip" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift_coin"
+      android:layout_width="@dimen/dp_18"
+      android:layout_height="@dimen/dp_18"
+      android:tag="layout/view_plant_box_jackpot_4"
+      android:src="@mipmap/ic_wallet_gold"
+      app:layout_constraintBottom_toBottomOf="@id/tv_gift_coin"
+      app:layout_constraintEnd_toStartOf="@id/tv_gift_coin"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_gift_coin" />
+  <TextView
+      android:id="@id/tv_gift_coin"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="#ffd43200"
+      android:tag="layout/view_plant_box_jackpot_5"
+      android:layout_marginTop="@dimen/dp_8"
+      android:includeFontPadding="false"
+      android:layout_marginStart="@dimen/dp_3"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_gift_coin"
+      app:layout_constraintTop_toBottomOf="@id/iv_gift" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_top"
+      android:layout_width="@dimen/dp_350"
+      android:layout_height="@dimen/dp_121"
+      android:tag="layout/view_plant_box_jackpot_6"
+      android:layout_marginTop="@dimen/dp_16"
+      android:src="@mipmap/icon_plan_bean_jackpot_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_32"
+      android:tag="layout/view_plant_box_jackpot_7"
+      app:layout_constraintTop_toBottomOf="@id/iv_bg" />
+</merge>

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_16">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_commentator_avatar"
+      android:layout_width="@dimen/dp_42"
+      android:layout_height="@dimen/dp_42"
+      android:layout_marginTop="@dimen/dp_17"
+      android:src="@drawable/nim_avatar_default"
+      android:scaleType="centerCrop"
+      android:layout_centerVertical="true"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_14"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="@color/transparent"
+      app:strokeWidth="@dimen/dp_0" />
+  <com.tongdaxing.xchat_core.view.VipNameView
+      android:id="@id/tv_commentator_nick"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/text_size_14"
+      android:textColor="@color/black"
+      android:ellipsize="end"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_6"
+      app:layout_constrainedWidth="true"
+      app:layout_constraintEnd_toStartOf="@id/iv_national_flag"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toEndOf="@id/iv_commentator_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_commentator_avatar" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_national_flag"
+      android:layout_width="@dimen/dp_21"
+      android:layout_height="@dimen/dp_14"
+      android:visibility="visible"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/tv_commentator_nick"
+      app:layout_constraintEnd_toStartOf="@id/iv_anchor_level"
+      app:layout_constraintStart_toEndOf="@id/tv_commentator_nick"
+      app:layout_constraintTop_toTopOf="@id/tv_commentator_nick" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_anchor_level"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_18"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="@id/tv_commentator_nick"
+      app:layout_constraintDimensionRatio="48:20"
+      app:layout_constraintEnd_toStartOf="@id/iv_wealth_level"
+      app:layout_constraintStart_toEndOf="@id/iv_national_flag"
+      app:layout_constraintTop_toTopOf="@id/tv_commentator_nick"
+      app:layout_goneMarginStart="@dimen/dp_0" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_wealth_level"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_18"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/tv_commentator_nick"
+      app:layout_constraintDimensionRatio="48:20"
+      app:layout_constraintEnd_toStartOf="@id/ivDynamicLevel"
+      app:layout_constraintStart_toEndOf="@id/iv_anchor_level"
+      app:layout_constraintTop_toTopOf="@id/tv_commentator_nick"
+      app:layout_goneMarginStart="@dimen/dp_0" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivDynamicLevel"
+      android:layout_width="wrap_content"
+      android:layout_height="18dp"
+      android:adjustViewBounds="true"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/tv_commentator_nick"
+      app:layout_constraintEnd_toStartOf="@id/iv_like"
+      app:layout_constraintStart_toEndOf="@id/iv_wealth_level"
+      app:layout_constraintTop_toTopOf="@id/tv_commentator_nick" />
+  <TextView
+      android:id="@id/tv_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_12"
+      android:textColor="#ff888f9f"
+      android:layout_marginTop="@dimen/dp_8"
+      android:includeFontPadding="false"
+      app:layout_constraintStart_toStartOf="@id/tv_commentator_nick"
+      app:layout_constraintTop_toBottomOf="@id/tv_commentator_nick" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_like"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:src="@mipmap/ic_dynamic_like"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="@id/iv_more"
+      app:layout_constraintEnd_toStartOf="@id/iv_more"
+      app:layout_constraintHorizontal_bias="1"
+      app:layout_constraintStart_toEndOf="@id/ivDynamicLevel"
+      app:layout_constraintTop_toTopOf="@id/iv_more" />
+  <TextView
+      android:id="@id/tv_like_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_12"
+      android:textColor="#ff888f9f"
+      android:gravity="center"
+      android:text="99+"
+      android:includeFontPadding="false"
+      android:layout_marginStart="1dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_like"
+      app:layout_constraintStart_toEndOf="@id/iv_like"
+      app:layout_constraintTop_toTopOf="@id/iv_like" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_more"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:paddingLeft="@dimen/dp_12"
+      android:paddingRight="@dimen/dp_12"
+      android:src="@mipmap/ic_dynamic_more"
+      android:layout_marginEnd="@dimen/dp_2"
+      android:paddingHorizontal="@dimen/dp_12"
+      app:layout_constraintBottom_toBottomOf="@id/tv_commentator_nick"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_commentator_nick" />
+  <LinearLayout
+      android:id="@id/ll_comment"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:layout_marginTop="@dimen/dp_5"
+      android:layout_marginEnd="@dimen/dp_19"
+      app:layout_constraintEnd_toStartOf="@id/iv_more"
+      app:layout_constraintStart_toStartOf="@id/tv_commentator_nick"
+      app:layout_constraintTop_toBottomOf="@id/tv_time">
+    <LinearLayout
+        android:id="@id/ll_level_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone">
+      <TextView
+          android:id="@id/tv_commentator_tips_level_3"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_12"
+          android:textColor="@color/black"
+          android:ellipsize="end"
+          android:text="回复"
+          android:maxLines="1"
+          app:layout_constraintStart_toEndOf="@id/tv_cl_commentator_nick"
+          app:layout_constraintTop_toTopOf="@id/tv_cl_commentator_nick" />
+      <TextView
+          android:id="@id/tv_be_commentator_nick_level_3"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_12"
+          android:textColor="#ff007dff"
+          android:ellipsize="end"
+          android:maxWidth="@dimen/dp_74"
+          android:maxLines="1"
+          android:layout_marginStart="@dimen/dp_4"
+          app:layout_constraintStart_toEndOf="@id/tv_commentator_tips"
+          app:layout_constraintTop_toTopOf="@id/tv_commentator_tips" />
+    </LinearLayout>
+    <com.wooya.mobile.room.face.view.LocalFaceImageView
+        android:id="@id/iv_comment_expression"
+        android:layout_width="@dimen/dp_100"
+        android:layout_height="@dimen/dp_100"
+        android:visibility="gone" />
+    <com.wooya.mobile.ui.dynamic.view.DynamicTextView
+        android:id="@id/tv_first_comment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_12"
+        android:textColor="@color/black"
+        android:gravity="start"
+        android:layout_marginTop="@dimen/dp_5"
+        android:includeFontPadding="false"
+        android:layout_marginEnd="@dimen/dp_19"
+        app:isOpenCollapseFunction="true" />
+    <com.wooya.mobile.ui.dynamic.view.CommentImageView
+        android:id="@id/div_first_comment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/dp_6" />
+  </LinearLayout>
+  <LinearLayout
+      android:id="@id/ll_second_comment"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:background="@drawable/shape_f5f5f5_r_6"
+      android:layout_marginTop="@dimen/dp_9"
+      app:layout_constraintEnd_toEndOf="@id/ll_comment"
+      app:layout_constraintStart_toStartOf="@id/ll_comment"
+      app:layout_constraintTop_toBottomOf="@id/ll_comment">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+      <TextView
+          android:id="@id/tv_cl_commentator_nick"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_12"
+          android:textColor="@color/black"
+          android:ellipsize="end"
+          android:layout_marginTop="@dimen/sp_12"
+          android:maxWidth="@dimen/dp_74"
+          android:maxLines="1"
+          android:layout_marginStart="@dimen/dp_10"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <TextView
+          android:id="@id/tv_commentator_tips"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_12"
+          android:textColor="@color/black"
+          android:ellipsize="end"
+          android:text="回复"
+          android:maxLines="1"
+          app:layout_constraintStart_toEndOf="@id/tv_cl_commentator_nick"
+          app:layout_constraintTop_toTopOf="@id/tv_cl_commentator_nick" />
+      <TextView
+          android:id="@id/tv_be_commentator_nick"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_12"
+          android:textColor="#ff9a9999"
+          android:ellipsize="end"
+          android:maxWidth="@dimen/dp_74"
+          android:maxLines="1"
+          android:layout_marginStart="@dimen/dp_4"
+          app:layout_constraintStart_toEndOf="@id/tv_commentator_tips"
+          app:layout_constraintTop_toTopOf="@id/tv_commentator_tips" />
+      <com.wooya.mobile.ui.dynamic.view.DynamicTextView
+          android:id="@id/tv_commentator_content"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginLeft="@dimen/dp_10"
+          android:layout_marginTop="@dimen/dp_6"
+          android:layout_marginRight="@dimen/dp_10"
+          android:layout_marginHorizontal="@dimen/dp_10"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/tv_cl_commentator_nick" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@id/tv_comment_quantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_14"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:text="12 replies in total"
+        android:layout_marginStart="@dimen/dp_10" />
+  </LinearLayout>
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/group_comment"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:constraint_referenced_ids="iv_commentator_avatar,tv_commentator_nick,iv_national_flag,iv_anchor_level,iv_wealth_level,tv_time,ll_comment" />
+</androidx.constraintlayout.widget.ConstraintLayout>

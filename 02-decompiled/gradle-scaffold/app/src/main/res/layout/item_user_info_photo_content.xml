@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_78"
+    android:layout_height="@dimen/dp_78"
+    android:layout_marginLeft="@dimen/dp_6"
+    android:layout_marginRight="@dimen/dp_6"
+    android:layout_marginHorizontal="@dimen/dp_6">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/dt_add_photo"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="#33fe525e"
+      android:padding="1dp"
+      android:visibility="gone"
+      android:src="@mipmap/ic_user_info_photo_add"
+      android:scaleType="fitEnd"
+      android:tint="@color/white"
+      app:shapeAppearance="@style/ShapeableImageViewCorner20Style"
+      app:strokeColor="#ffff7252"
+      app:strokeWidth="2dp"
+      app:tint="@color/white" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/item_photo_avatar_iv"
+      android:layout_width="@dimen/dp_78"
+      android:layout_height="@dimen/dp_78"
+      android:visibility="gone"
+      android:contentDescription="@null"
+      app:shapeAppearance="@style/ShapeableImageViewCorner20Style" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/ivType"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_20"
+      android:layout_gravity="end" />
+</FrameLayout>

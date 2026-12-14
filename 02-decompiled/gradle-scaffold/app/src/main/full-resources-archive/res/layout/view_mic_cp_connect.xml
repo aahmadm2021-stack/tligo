@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_line"
+      android:layout_width="62dp"
+      android:layout_height="@dimen/dp_18"
+      android:tag="layout/view_mic_cp_connect_0"
+      android:scaleType="fillCenter"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_cp"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:tag="layout/view_mic_cp_connect_1"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/svga_cp"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:tag="layout/view_mic_cp_connect_2"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</merge>

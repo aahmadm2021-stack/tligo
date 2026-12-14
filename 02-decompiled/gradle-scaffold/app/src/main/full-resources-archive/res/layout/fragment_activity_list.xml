@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/fragment_activity_list_0">
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:id="@id/sl_list"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="vertical">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/rv_base_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="0x0"
+            android:overScrollMode="never" />
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/ll_hot"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+              <androidx.appcompat.widget.AppCompatImageView
+                  android:id="@id/iv_empty"
+                  android:layout_width="213dp"
+                  android:layout_height="@dimen/dp_150"
+                  android:src="@mipmap/ic_list_data_empty" />
+              <TextView
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:textSize="@dimen/dp_14"
+                  android:textColor="@color/color_999999"
+                  android:layout_marginTop="@dimen/dp_6"
+                  android:text="@string/activity_list_empty_no_sub" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@id/ll_hot_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:orientation="horizontal"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="24dp"
+                android:layout_marginStart="@dimen/dp_14">
+              <androidx.appcompat.widget.AppCompatImageView
+                  android:layout_width="22dp"
+                  android:layout_height="22dp"
+                  android:src="@mipmap/ic_descover_title_5" />
+              <TextView
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:textSize="@dimen/dp_16"
+                  android:textColor="#ff3a3a3a"
+                  android:text="@string/home_recommend" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/rv_hot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="0x0"
+                android:overScrollMode="never" />
+          </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+      </FrameLayout>
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</FrameLayout>

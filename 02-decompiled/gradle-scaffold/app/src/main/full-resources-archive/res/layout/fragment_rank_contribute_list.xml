@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/fragment_rank_contribute_list_0">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:536"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:barBackColor="@color/transparent"
+      app:hasLine="false"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftImageState="gone" />
+  <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/magic_indicator"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_40"
+      android:layout_marginLeft="@dimen/dp_20"
+      android:layout_marginTop="@dimen/dp_52"
+      android:layout_marginRight="@dimen/dp_20"
+      android:layout_marginHorizontal="@dimen/dp_20"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/toolbar" />
+  <com.tongdaxing.xchat_core.view.NestedScrollableHost
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:overScrollMode="never"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/magic_indicator">
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@id/viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never" />
+  </com.tongdaxing.xchat_core.view.NestedScrollableHost>
+</androidx.constraintlayout.widget.ConstraintLayout>

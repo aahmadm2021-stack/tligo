@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="84:133"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_290"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="@dimen/dp_5"
+        android:layout_marginRight="@dimen/dp_5"
+        android:layout_marginHorizontal="@dimen/dp_5"
+        app:d_radius="@dimen/dp_8"
+        app:drawableType="shape"
+        app:solidColor="#ffeff1f1" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_12"
+        android:textStyle="bold"
+        android:textColor="#fffb5971"
+        android:layout_gravity="center"
+        android:text="@string/room_background_more"
+        android:drawableTop="@drawable/bitmap_ic_room_custom_info"
+        android:drawablePadding="@dimen/dp_6"
+        android:textDirection="locale" />
+  </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

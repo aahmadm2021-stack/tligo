@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_80">
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:strokeColor="@null" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_nick"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textColor="@color/color_333333"
+      android:ellipsize="end"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_16"
+      android:layout_marginEnd="@dimen/dp_32"
+      app:layout_constraintBottom_toTopOf="@id/tv_ids"
+      app:layout_constraintEnd_toStartOf="@id/b_end"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_ids"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textColor="@color/color_ffadadad"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_16"
+      android:layout_marginEnd="@dimen/dp_32"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+      app:layout_constraintEnd_toStartOf="@id/iv_choice_state"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toBottomOf="@id/tv_nick" />
+  <androidx.constraintlayout.widget.Barrier
+      android:id="@id/b_end"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:barrierDirection="start"
+      app:constraint_referenced_ids="iv_choice_state,ll_invited" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_choice_state"
+      android:layout_width="@dimen/dp_18"
+      android:layout_height="@dimen/dp_18"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <LinearLayout
+      android:id="@id/ll_invited"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:visibility="gone"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/iv_choice_state"
+      app:layout_constraintTop_toTopOf="parent">
+    <TextView
+        android:id="@id/tvShare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_16"
+        android:textColor="@color/color_333333"
+        android:text="@string/has_share" />
+    <TextView
+        android:id="@id/tvShareAgain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_12"
+        android:textColor="#fffdb56b"
+        android:layout_marginTop="@dimen/dp_4"
+        android:text="@string/has_share_again" />
+  </LinearLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_1"
+      android:background="#fff6f7f9"
+      android:layout_marginStart="@dimen/dp_88"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/picker_toolbar_height"
+    android:orientation="horizontal"
+    android:background="@color/timepicker_toolbar_bg">
+  <TextView
+      android:id="@id/tv_cancel"
+      android:layout_width="wrap_content"
+      android:layout_height="match_parent"
+      android:textSize="14sp"
+      android:textColor="@android:color/black"
+      android:gravity="center"
+      android:background="@drawable/timepicker_sel_text_item"
+      android:paddingLeft="10dp"
+      android:paddingRight="10dp"
+      android:text="@string/picker_cancel" />
+  <TextView
+      android:id="@id/tv_title"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="16sp"
+      android:textColor="@android:color/black"
+      android:gravity="center"
+      android:text="@string/picker_title"
+      android:layout_weight="1" />
+  <TextView
+      android:id="@id/tv_sure"
+      android:layout_width="wrap_content"
+      android:layout_height="match_parent"
+      android:textSize="14sp"
+      android:textColor="@android:color/black"
+      android:gravity="center"
+      android:background="@drawable/timepicker_sel_text_item"
+      android:paddingLeft="10dp"
+      android:paddingRight="10dp"
+      android:text="@string/picker_sure" />
+</LinearLayout>

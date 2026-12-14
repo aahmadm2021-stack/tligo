@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="52dp"
+    android:layout_height="56dp">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/ivSelect"
+      android:layout_width="@dimen/dp_40"
+      android:layout_height="@dimen/dp_40"
+      android:layout_gravity="center_vertical"
+      app:d_radius="@dimen/dp_8"
+      app:drawableType="shape"
+      app:solidColor="#fff6f7f9" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivFace"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:layout_gravity="center_vertical"
+      android:scaleType="fitStart"
+      android:layout_marginStart="8dp" />
+  <com.netease.nim.uikit.common.ui.widget.MarqueeTextView
+      android:id="@id/tvLock"
+      android:layout_width="wrap_content"
+      android:layout_height="16dp"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_gravity="end"
+      android:paddingLeft="4dp"
+      android:paddingRight="4dp"
+      android:layout_marginTop="6dp"
+      android:maxWidth="40dp"
+      android:includeFontPadding="false"
+      android:paddingHorizontal="4dp"
+      app:d_radius="8dp"
+      app:drawableType="gradient"
+      app:endColor="#ff5a00e6"
+      app:startColor="#ffce00f9" />
+</FrameLayout>

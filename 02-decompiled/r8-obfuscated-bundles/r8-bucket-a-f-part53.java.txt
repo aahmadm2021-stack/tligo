@@ -1,0 +1,3241 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [a-f] (part 53)
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t.java
+// ============================================================================
+package defpackage;
+
+import kotlin.jvm.functions.Function1;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final /* synthetic */ class t implements Function1 {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ Object b;
+
+    public /* synthetic */ t(Object obj, int i) {
+        this.a = i;
+        this.b = obj;
+    }
+
+    /* JADX WARN: Failed to calculate best type for var: r12v10 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r12v10 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r12v11 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r12v11 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r12v8 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r12v8 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r12v9 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r12v9 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r2v53 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r2v53 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r7v10 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r7v10 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r7v11 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r7v11 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r7v9 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r7v9 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r9v11 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r9v11 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r9v8 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r9v8 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.calculateFromBounds(FixTypesVisitor.java:159)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.setBestType(FixTypesVisitor.java:136)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.$r8$lambda$qPcfySYNt7TCbWZVYkxqdElGEq4(FixTypesVisitor.java:0)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor$$ExternalSyntheticLambda12.apply(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r9v8 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r9v8 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /* JADX WARN: Failed to calculate best type for var: r9v9 ??
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r9v9 ??, new type: long
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$2$jadx-core-dex-visitors-typeinference-TypeInferenceVisitor(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor$$ExternalSyntheticLambda2.accept(D8$$SyntheticClass:0)
+    	at java.util.ArrayList.forEach(ArrayList.java:1621)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+    Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+    	... 8 more
+     */
+    /*  JADX ERROR: Types fix failed
+        jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r9v8 ??, new type: long
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryPossibleTypes(FixTypesVisitor.java:186)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:245)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.$r8$lambda$qPcfySYNt7TCbWZVYkxqdElGEq4(FixTypesVisitor.java:0)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor$$ExternalSyntheticLambda12.apply(D8$$SyntheticClass:0)
+        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+        Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'jadx.core.dex.instructions.args.ArgType jadx.core.dex.instructions.args.InsnArg.getType()' on a null object reference
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.$r8$lambda$xoxBlIQyZP2RQID9FiIyLN0HRZU(TypeUpdate.java:0)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate$$ExternalSyntheticLambda4.update(D8$$SyntheticClass:0)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
+        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
+        	... 7 more
+        */
+    public final java.lang.Object invoke(java.lang.Object r45) {
+        /*
+            Method dump skipped, instruction units count: 1904
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.t.invoke(java.lang.Object):java.lang.Object");
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t0.java
+// ============================================================================
+package defpackage;
+
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class t0 extends k8g {
+    public final ByteBuffer p = ByteBuffer.allocate(8).order(ByteOrder.LITTLE_ENDIAN);
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 O(char c) {
+        this.p.putChar(c);
+        Z(2);
+        return this;
+    }
+
+    public abstract void Y(byte b);
+
+    public final void Z(int i) {
+        ByteBuffer byteBuffer = this.p;
+        try {
+            a0(0, i, byteBuffer.array());
+        } finally {
+            byteBuffer.clear();
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 a(byte[] bArr) {
+        bArr.getClass();
+        a0(0, bArr.length, bArr);
+        return this;
+    }
+
+    public abstract void a0(int i, int i2, byte[] bArr);
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 b(int i) {
+        this.p.putInt(i);
+        Z(4);
+        return this;
+    }
+
+    public void b0(ByteBuffer byteBuffer) {
+        if (byteBuffer.hasArray()) {
+            a0(byteBuffer.position() + byteBuffer.arrayOffset(), byteBuffer.remaining(), byteBuffer.array());
+            byteBuffer.position(byteBuffer.limit());
+            return;
+        }
+        for (int iRemaining = byteBuffer.remaining(); iRemaining > 0; iRemaining--) {
+            Y(byteBuffer.get());
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 c(long j) {
+        this.p.putLong(j);
+        Z(8);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 e(int i, int i2, byte[] bArr) {
+        wt6.x(i, i + i2, bArr.length);
+        a0(i, i2, bArr);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 g(byte b) {
+        Y((byte) 0);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final cz5 h(ByteBuffer byteBuffer) {
+        b0(byteBuffer);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX INFO: renamed from: a, reason: collision with other method in class */
+    public final /* bridge */ /* synthetic */ t4a m٦١٢a(byte[] bArr) {
+        a(bArr);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX INFO: renamed from: b, reason: collision with other method in class */
+    public final /* bridge */ /* synthetic */ t4a m٦١٣b(int i) {
+        b(i);
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX INFO: renamed from: c, reason: collision with other method in class */
+    public final /* bridge */ /* synthetic */ t4a m٦١٤c(long j) {
+        c(j);
+        return this;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t1.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class t1 {
+    public static final t1 c;
+    public static final t1 d;
+    public final boolean a;
+    public final Throwable b;
+
+    static {
+        if (d2.d) {
+            d = null;
+            c = null;
+        } else {
+            d = new t1(false, null);
+            c = new t1(true, null);
+        }
+    }
+
+    public t1(boolean z, Throwable th) {
+        this.a = z;
+        this.b = th;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t2.java
+// ============================================================================
+package defpackage;
+
+import java.util.ListIterator;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class t2 extends s2 implements ListIterator {
+    public final /* synthetic */ v2 d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t2(v2 v2Var, int i) {
+        super(v2Var);
+        this.d = v2Var;
+        r2 r2Var = v2.Companion;
+        int size = v2Var.size();
+        r2Var.getClass();
+        r2.c(i, size);
+        ((s2) this).b = i;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final void add(Object obj) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    public final boolean hasPrevious() {
+        return ((s2) this).b > 0;
+    }
+
+    public final int nextIndex() {
+        return ((s2) this).b;
+    }
+
+    public final Object previous() {
+        if (!hasPrevious()) {
+            eqc.c();
+            return null;
+        }
+        int i = ((s2) this).b - 1;
+        ((s2) this).b = i;
+        return this.d.get(i);
+    }
+
+    public final int previousIndex() {
+        return ((s2) this).b - 1;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final void set(Object obj) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t3.java
+// ============================================================================
+package defpackage;
+
+import android.os.Bundle;
+import android.util.Log;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class t3 {
+    private static final String TAG = "super-mvp";
+    protected h66 mMvpView;
+
+    public void attachMvpView(h66 h66Var) {
+        this.mMvpView = h66Var;
+        Log.e(TAG, "Presenter attachMvpView...");
+    }
+
+    public void detachMvpView() {
+        this.mMvpView = null;
+        Log.e(TAG, "Presenter detachMvpView...");
+    }
+
+    public h66 getMvpView() {
+        return this.mMvpView;
+    }
+
+    public void onCreatePresenter(Bundle bundle) {
+        Log.e(TAG, "Presenter onCreatePresenter...");
+    }
+
+    public void onDestroyPresenter() {
+        Log.e(TAG, "Presenter onDestroyPresenter...");
+    }
+
+    public void onPausePresenter() {
+        Log.e(TAG, "Presenter onPausePresenter...");
+    }
+
+    public void onResumePresenter() {
+        Log.e(TAG, "Presenter onResumePresenter...");
+    }
+
+    public void onSaveInstanceState(Bundle bundle) {
+        Log.e(TAG, "Presenter onSaveInstanceState...");
+    }
+
+    public void onStartPresenter() {
+        Log.e(TAG, "Presenter onStartPresenter...");
+    }
+
+    public void onStopPresenter() {
+        Log.e(TAG, "Presenter onStopPresenter...");
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t35.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public abstract class t35 implements g35 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t36.java
+// ============================================================================
+package defpackage;
+
+import org.apache.http.message.BasicRequestLine;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public interface t36 extends q36 {
+    BasicRequestLine a();
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t4.java
+// ============================================================================
+package defpackage;
+
+import android.content.Context;
+import android.view.InputDevice;
+import android.view.KeyEvent;
+import android.view.inputmethod.InputConnection;
+import androidx.compose.foundation.text.HandleState;
+import androidx.compose.foundation.text.selection.h;
+import androidx.compose.ui.platform.c;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import kotlin.Unit;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.builders.ListBuilder;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.load.java.a;
+import kotlin.reflect.jvm.internal.impl.load.java.structure.LightClassOriginKind;
+import kotlin.reflect.jvm.internal.impl.load.kotlin.header.KotlinClassHeader$Kind;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.b;
+import kotlin.text.d;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class t4 implements Function1 {
+    public final /* synthetic */ int a;
+    public final Object b;
+    public final Object c;
+
+    public /* synthetic */ t4(int i, Object obj, Object obj2) {
+        this.a = i;
+        this.b = obj;
+        this.c = obj2;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    /* JADX WARN: Multi-variable type inference failed */
+    public final Object invoke(Object obj) throws IllegalStateException {
+        dq6 dq6Var;
+        lkd lkdVarW0;
+        InputConnection inputConnection;
+        hr5 hr5VarP;
+        String str;
+        Class clsQ;
+        vja vjaVarF;
+        String str2;
+        Class clsQ2;
+        vja vjaVarF2;
+        int i = 2;
+        int i2 = 11;
+        int i3 = 0;
+        zH = false;
+        zH = false;
+        zH = false;
+        zH = false;
+        zH = false;
+        boolean zH = false;
+        z = false;
+        z = false;
+        boolean z = false;
+        int i4 = 1;
+        switch (this.a) {
+            case 0:
+                r10 r10Var = (r10) this.b;
+                w4 w4Var = (w4) this.c;
+                obj.getClass();
+                return Boolean.valueOf(r10Var.B(obj, w4Var.a));
+            case 1:
+                pkd pkdVar = (pkd) this.b;
+                dq6[] dq6VarArr = (dq6[]) this.c;
+                int iIntValue = ((Number) obj).intValue();
+                if (pkdVar == null || (dq6Var = (dq6) pkdVar.a.get(Integer.valueOf(iIntValue))) == null) {
+                    return (iIntValue < 0 || iIntValue >= dq6VarArr.length) ? dq6.f : dq6VarArr[iIntValue];
+                }
+                return dq6Var;
+            case 2:
+                r10 r10Var2 = (r10) this.b;
+                tld tldVar = (tld) this.c;
+                w4 w4Var2 = (w4) obj;
+                w4Var2.getClass();
+                w27 w27Var = w4Var2.a;
+                if ((r10Var2.Y() && w27Var != null && tldVar.a0(w27Var)) || w27Var == null || (lkdVarW0 = tldVar.w0(w27Var)) == null) {
+                    return null;
+                }
+                int iD = tldVar.D(lkdVarW0);
+                ArrayList arrayList = new ArrayList(iD);
+                while (i3 < iD) {
+                    ykd ykdVarI = tldVar.I(lkdVarW0, i3);
+                    w27 w27VarK = tldVar.k(tldVar.Q(w27Var, i3));
+                    eq6 eq6Var = w4Var2.b;
+                    arrayList.add(w27VarK == null ? new w4(null, eq6Var, ykdVarI) : new w4(w27VarK, a.b(r10Var2.H(), eq6Var, r10Var2.I(w27VarK)), ykdVarI));
+                    i3++;
+                }
+                return arrayList;
+            case 3:
+                og6 og6Var = (og6) this.b;
+                synchronized (og6Var.c) {
+                    try {
+                        og6Var.e = true;
+                        uw8 uw8Var = og6Var.d;
+                        Object[] objArr = uw8Var.a;
+                        int i5 = uw8Var.c;
+                        for (int i6 = 0; i6 < i5; i6++) {
+                            w49 w49Var = (w49) ((jke) objArr[i6]).get();
+                            if (w49Var != null && (inputConnection = w49Var.b) != null) {
+                                inputConnection.closeConnection();
+                                w49Var.b = null;
+                            }
+                        }
+                        og6Var.d.h();
+                        Unit unit = Unit.a;
+                    } catch (Throwable th) {
+                        throw th;
+                    }
+                }
+                y5d y5dVar = ((c) this.c).b;
+                y5dVar.b.set((Object) null);
+                y5dVar.a.b();
+                return Unit.a;
+            case 4:
+                rt rtVar = (rt) this.b;
+                st stVar = (st) this.c;
+                synchronized (rtVar.d) {
+                    rtVar.f.remove(stVar);
+                }
+                return Unit.a;
+            case 5:
+                ((tt) this.b).a.removeFrameCallback((st) this.c);
+                return Unit.a;
+            case 6:
+                me7 me7Var = (me7) obj;
+                me7Var.getClass();
+                me7.z0(me7Var, null, yvf.b, 3);
+                u7c u7cVar = (u7c) this.b;
+                if (((n81) u7cVar.getValue()).e) {
+                    me7.z0(me7Var, null, yvf.c, 3);
+                }
+                me7Var.A0(((n81) u7cVar.getValue()).a.size(), wq4.C, new androidx.compose.runtime.internal.a(-1960701294, true, new j81(u7cVar, i3)));
+                if (!((n81) u7cVar.getValue()).d && !((n81) u7cVar.getValue()).b) {
+                    me7.z0(me7Var, null, new androidx.compose.runtime.internal.a(-1577423525, true, new k81((o81) this.c, i3)), 3);
+                }
+                return Unit.a;
+            case 7:
+                KeyEvent keyEvent = ((ky6) obj).a;
+                if (((eg7) this.b).a() == HandleState.Selection && keyEvent.getKeyCode() == 4 && dl6.C(keyEvent) == 1) {
+                    ((h) this.c).h((sa9) null);
+                    z = true;
+                }
+                return Boolean.valueOf(z);
+            case 8:
+                jb7 jb7Var = (jb7) obj;
+                jb7Var.getClass();
+                u7c u7cVar2 = (u7c) this.b;
+                if (!((uw2) u7cVar2.getValue()).b.isEmpty()) {
+                    List list = ((uw2) u7cVar2.getValue()).b;
+                    jb7Var.A0(list.size(), (Function1) null, new pc(list, 3), new androidx.compose.runtime.internal.a(-1942245546, true, new zc0(list, 7, (Context) this.c)));
+                }
+                return Unit.a;
+            case 9:
+                me7 me7Var2 = (me7) obj;
+                me7Var2.getClass();
+                u7c u7cVar3 = (u7c) this.b;
+                if (((ax2) u7cVar3.getValue()).b.size() > 3) {
+                    List listSubList = ((ax2) u7cVar3.getValue()).b.subList(3, ((ax2) u7cVar3.getValue()).b.size());
+                    me7Var2.A0(listSubList.size(), new pc(listSubList, 4), new androidx.compose.runtime.internal.a(2039820996, true, new zpe(listSubList, (Function1) this.c, u7cVar3, i4)));
+                    me7.z0(me7Var2, null, c03.d, 3);
+                }
+                return Unit.a;
+            case 10:
+                bj2 bj2Var = (bj2) obj;
+                bj2Var.getClass();
+                dw0.R(bj2Var.e, ((cj2) this.b).e, 124.0f, 4);
+                v6.n(bj2Var.d, ((cj2) this.c).f, 78.0f, 4);
+                return Unit.a;
+            case 11:
+                me7 me7Var3 = (me7) obj;
+                me7Var3.getClass();
+                me7.z0(me7Var3, null, v00.c, 3);
+                u7c u7cVar4 = (u7c) this.b;
+                if (((cx2) u7cVar4.getValue()).e) {
+                    me7.z0(me7Var3, null, v00.d, 3);
+                }
+                me7Var3.A0(((cx2) u7cVar4.getValue()).a.size(), wq4.C, new androidx.compose.runtime.internal.a(-1984590446, true, new j81(u7cVar4, i4)));
+                if (!((cx2) u7cVar4.getValue()).d && !((cx2) u7cVar4.getValue()).b) {
+                    me7.z0(me7Var3, null, new androidx.compose.runtime.internal.a(-1126477975, true, new k81((dx2) this.c, i4)), 3);
+                }
+                return Unit.a;
+            case 12:
+                xh1 xh1Var = (xh1) this.b;
+                b bVar = (b) this.c;
+                ko0 ko0Var = bVar.l;
+                qx8 qx8Var = (qx8) obj;
+                qx8Var.getClass();
+                ProtoBuf$EnumEntry protoBuf$EnumEntry = (ProtoBuf$EnumEntry) ((LinkedHashMap) xh1Var.b).get(qx8Var);
+                if (protoBuf$EnumEntry != null) {
+                    return fi4.e0((fs7) ((yg2) ko0Var.b).b, bVar, qx8Var, (es7) xh1Var.d, new ih3((fs7) ((yg2) ko0Var.b).b, new u4(i2, bVar, protoBuf$EnumEntry)), x3c.T0);
+                }
+                return null;
+            case 13:
+                return ((wv1) this.b).invoke(((List) this.c).get(((Number) obj).intValue()));
+            case 14:
+                kotlin.reflect.jvm.internal.a aVar = (kotlin.reflect.jvm.internal.a) this.b;
+                aw6 aw6Var = (aw6) this.c;
+                String str3 = (String) obj;
+                str3.getClass();
+                if (Intrinsics.b(aVar.getName(), str3)) {
+                    return kotlin.collections.a.b(aVar);
+                }
+                List listA = kotlin.reflect.jvm.internal.c.a(aw6Var);
+                ArrayList arrayList2 = new ArrayList();
+                for (Object obj2 : listA) {
+                    if (Intrinsics.b(((kotlin.reflect.jvm.internal.a) obj2).getName(), str3)) {
+                        arrayList2.add(obj2);
+                    }
+                }
+                return arrayList2;
+            case 15:
+                nr3 nr3Var = (nr3) this.b;
+                Object obj3 = nr3Var.b;
+                wq1 wq1Var = (wq1) this.c;
+                synchronized (obj3) {
+                    nr3Var.c.remove(wq1Var);
+                }
+                return Unit.a;
+            case 16:
+                kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.a aVar2 = (kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.a) this.b;
+                xh1 xh1Var2 = (xh1) this.c;
+                qx8 qx8Var2 = (qx8) obj;
+                qx8Var2.getClass();
+                es7 es7Var = aVar2.r;
+                kl8 kl8Var = aVar2.n;
+                if (!((Set) es7Var.invoke()).contains(qx8Var2)) {
+                    if (!((Set) aVar2.s.invoke()).contains(qx8Var2)) {
+                        fja fjaVar = (fja) ((Map) aVar2.t.invoke()).get(qx8Var2);
+                        if (fjaVar == null) {
+                            return null;
+                        }
+                        fs7 fs7Var = (fs7) ((vp6) xh1Var2.b).a;
+                        return fi4.e0(fs7Var, aVar2.n, qx8Var2, new es7(fs7Var, new hc7(aVar2, i)), k8g.R(xh1Var2, fjaVar), alb.t(fjaVar));
+                    }
+                    ListBuilder listBuilderA = kotlin.collections.a.a();
+                    ((ce2) ((kxc) ((vp6) xh1Var2.b).o)).c(kl8Var, qx8Var2, listBuilderA, xh1Var2);
+                    List listBuild = listBuilderA.build();
+                    int size = listBuild.size();
+                    if (size == 0) {
+                        return null;
+                    }
+                    if (size == 1) {
+                        return (kl8) CollectionsKt.f0(listBuild);
+                    }
+                    df6.s(listBuild, "Multiple classes with same name are generated: ");
+                    return null;
+                }
+                kl2 kl2Var = (kl2) ((vp6) xh1Var2.b).b;
+                c02 c02VarF = kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.a.f(kl8Var);
+                c02VarF.getClass();
+                c02 c02VarD = c02VarF.d(qx8Var2);
+                za5 za5Var = c02VarD.a;
+                String strO = d.o(c02VarD.b.a.a, '.', '$');
+                if (!za5Var.a.c()) {
+                    strO = za5Var.a.a + '.' + strO;
+                }
+                Class clsQ3 = ile.Q(strO, kl2Var.a);
+                kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.a aVar3 = clsQ3 != null ? new kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.a(clsQ3) : null;
+                if (aVar3 != null) {
+                    return new fc7(xh1Var2, kl8Var, aVar3, null);
+                }
+                return null;
+            case 17:
+                rwb rwbVar = (rwb) this.b;
+                kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.a aVar4 = (kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.a) this.c;
+                qx8 qx8Var3 = (qx8) obj;
+                qx8Var3.getClass();
+                return Intrinsics.b(((v43) rwbVar).getName(), qx8Var3) ? kotlin.collections.a.b(rwbVar) : CollectionsKt.a0(aVar4.N(qx8Var3), aVar4.O(qx8Var3));
+            case 18:
+                qc7 qc7Var = (qc7) this.b;
+                xh1 xh1Var3 = (xh1) this.c;
+                mc7 mc7Var = (mc7) obj;
+                mc7Var.getClass();
+                kc7 kc7Var = qc7Var.o;
+                za5 za5Var2 = kc7Var.f;
+                c02 c02Var = new c02(za5Var2, mc7Var.a);
+                ab5 ab5Var = za5Var2.a;
+                kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.a aVar5 = mc7Var.b;
+                vp6 vp6Var = (vp6) xh1Var3.b;
+                if (aVar5 != null) {
+                    cu8 cu8Var = (cu8) vp6Var.c;
+                    qc7Var.w().getClass();
+                    za5 za5VarE = aVar5.e();
+                    hr5VarP = (za5VarE == null || (str2 = za5VarE.a.a) == null || (clsQ2 = ile.Q(str2, (ClassLoader) cu8Var.b)) == null || (vjaVarF2 = z5f.f(clsQ2)) == null) ? null : new hr5(vjaVarF2, 11);
+                } else {
+                    hr5VarP = ((cu8) vp6Var.c).P(c02Var, qc7Var.w());
+                }
+                vja vjaVar = hr5VarP != null ? (vja) hr5VarP.b : null;
+                c02 c02VarA = vjaVar != null ? uia.a(vjaVar.a) : null;
+                if (c02VarA != null && (c02VarA.g() || c02VarA.c)) {
+                    return null;
+                }
+                Object nc7Var = oc7.m;
+                if (vjaVar != null) {
+                    if (((KotlinClassHeader$Kind) vjaVar.b.d) == KotlinClassHeader$Kind.CLASS) {
+                        uh3 uh3Var = (uh3) ((vp6) qc7Var.b.b).d;
+                        uz1 uz1VarG = uh3Var.g(vjaVar);
+                        kl8 kl8VarA = uz1VarG == null ? null : ((b02) uh3Var.c().u).a(uia.a(vjaVar.a), uz1VarG);
+                        if (kl8VarA != null) {
+                            nc7Var = new nc7(kl8VarA);
+                        }
+                    } else {
+                        nc7Var = pc7.m;
+                    }
+                }
+                if (nc7Var instanceof nc7) {
+                    return ((nc7) nc7Var).m;
+                }
+                if (nc7Var instanceof pc7) {
+                    return null;
+                }
+                if (!(nc7Var instanceof oc7)) {
+                    bl2.c();
+                    return null;
+                }
+                if (aVar5 == null) {
+                    kl2 kl2Var2 = (kl2) vp6Var.b;
+                    String strO2 = d.o(c02Var.b.a.a, '.', '$');
+                    if (!ab5Var.c()) {
+                        strO2 = ab5Var.a + '.' + strO2;
+                    }
+                    Class clsQ4 = ile.Q(strO2, kl2Var2.a);
+                    aVar5 = clsQ4 != null ? new kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.a(clsQ4) : null;
+                }
+                if (LightClassOriginKind.BINARY != null) {
+                    za5 za5VarE2 = aVar5 != null ? aVar5.e() : null;
+                    if (za5VarE2 == null || za5VarE2.a.c() || !za5VarE2.b().equals(kc7Var.f)) {
+                        return null;
+                    }
+                    return new fc7(xh1Var3, kc7Var, aVar5, null);
+                }
+                StringBuilder sb = new StringBuilder("Couldn't find kotlin binary class for light class created by kotlin binary file\nJavaClass: ");
+                sb.append(aVar5);
+                sb.append("\nClassId: ");
+                sb.append(c02Var);
+                sb.append("\nfindKotlinClass(JavaClass) = ");
+                cu8 cu8Var2 = (cu8) vp6Var.c;
+                uh8 uh8VarW = qc7Var.w();
+                aVar5.getClass();
+                uh8VarW.getClass();
+                za5 za5VarE3 = aVar5.e();
+                hr5 hr5Var = (za5VarE3 == null || (str = za5VarE3.a.a) == null || (clsQ = ile.Q(str, (ClassLoader) cu8Var2.b)) == null || (vjaVarF = z5f.f(clsQ)) == null) ? null : new hr5(vjaVarF, 11);
+                sb.append(hr5Var != null ? (vja) hr5Var.b : null);
+                sb.append("\nfindKotlinClass(ClassId) = ");
+                sb.append(fb9.F((cu8) vp6Var.c, c02Var, qc7Var.w()));
+                sb.append('\n');
+                throw new IllegalStateException(sb.toString());
+            case 19:
+                ha2 ha2Var = (ha2) this.b;
+                androidx.camera.camera2.impl.d dVar = (androidx.camera.camera2.impl.d) this.c;
+                if (Intrinsics.b(ha2Var, dVar.h)) {
+                    dVar.h = null;
+                }
+                return Unit.a;
+            case 20:
+                pi1 pi1Var = (pi1) obj;
+                n5b n5bVar = (n5b) this.b;
+                pi1 pi1Var2 = (pi1) this.c;
+                pi1Var.getClass();
+                n5bVar.s(pi1Var2, pi1Var);
+                return Unit.a;
+            case 21:
+                int iIntValue2 = ((Number) obj).intValue();
+                return ((fc2) this.b).invoke(Integer.valueOf(iIntValue2), ((List) this.c).get(iIntValue2));
+            case 22:
+                KeyEvent keyEvent2 = ((ky6) obj).a;
+                g75 g75Var = (b75) this.b;
+                InputDevice device = keyEvent2.getDevice();
+                if (device != null && device.supportsSource(513) && ((!device.isVirtual() || keyEvent2.getSource() == 33554433) && dl6.C(keyEvent2) == 2 && keyEvent2.getSource() != 257)) {
+                    if (f18.m0(19, keyEvent2)) {
+                        zH = g75Var.h(5, true);
+                    } else if (f18.m0(20, keyEvent2)) {
+                        zH = g75Var.h(6, true);
+                    } else if (f18.m0(21, keyEvent2)) {
+                        zH = g75Var.h(3, true);
+                    } else if (f18.m0(22, keyEvent2)) {
+                        zH = g75Var.h(4, true);
+                    } else if (f18.m0(23, keyEvent2)) {
+                        qd3 qd3Var = ((eg7) this.c).c;
+                        if (qd3Var != null) {
+                            qd3Var.b();
+                        }
+                        zH = true;
+                    }
+                }
+                return Boolean.valueOf(zH);
+            default:
+                int iIntValue3 = ((Number) obj).intValue();
+                return ((tcb) this.b).invoke(Integer.valueOf(iIntValue3), ((List) this.c).get(iIntValue3));
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t45.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public abstract class t45 implements i35 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t5.java
+// ============================================================================
+package defpackage;
+
+import java.io.InterruptedIOException;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class t5 implements ho4 {
+    public final s5 a = new s5(null, 0, "audio/ac4", 1);
+    public final lm9 b = new lm9(16384);
+    public boolean c;
+
+    @Override // defpackage.ho4
+    public final int a(io4 io4Var, y05 y05Var) {
+        lm9 lm9Var = this.b;
+        int i = io4Var.read(lm9Var.a, 0, 16384);
+        if (i == -1) {
+            return -1;
+        }
+        lm9Var.M(0);
+        lm9Var.L(i);
+        boolean z = this.c;
+        s5 s5Var = this.a;
+        if (!z) {
+            s5Var.o = 0L;
+            this.c = true;
+        }
+        s5Var.c(lm9Var);
+        return 0;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.InterruptedIOException */
+    @Override // defpackage.ho4
+    public final boolean b(io4 io4Var) throws InterruptedIOException {
+        e83 e83Var;
+        int i;
+        lm9 lm9Var = new lm9(10);
+        int i2 = 0;
+        while (true) {
+            e83Var = (e83) io4Var;
+            e83Var.m(lm9Var.a, 0, 10, false);
+            lm9Var.M(0);
+            if (lm9Var.C() != 4801587) {
+                break;
+            }
+            lm9Var.N(3);
+            int iY = lm9Var.y();
+            i2 += iY + 10;
+            e83Var.a(iY, false);
+        }
+        e83Var.f = 0;
+        e83Var.a(i2, false);
+        int i3 = 0;
+        int i4 = i2;
+        while (true) {
+            int i5 = 7;
+            e83Var.m(lm9Var.a, 0, 7, false);
+            lm9Var.M(0);
+            int iG = lm9Var.G();
+            if (iG == 44096 || iG == 44097) {
+                i3++;
+                if (i3 >= 4) {
+                    return true;
+                }
+                byte[] bArr = lm9Var.a;
+                if (bArr.length < 7) {
+                    i = -1;
+                } else {
+                    int i6 = ((bArr[2] & 255) << 8) | (bArr[3] & 255);
+                    if (i6 == 65535) {
+                        i6 = ((bArr[4] & 255) << 16) | ((bArr[5] & 255) << 8) | (bArr[6] & 255);
+                    } else {
+                        i5 = 4;
+                    }
+                    if (iG == 44097) {
+                        i5 += 2;
+                    }
+                    i = i6 + i5;
+                }
+                if (i == -1) {
+                    break;
+                }
+                e83Var.a(i - 7, false);
+            } else {
+                e83Var.f = 0;
+                i4++;
+                if (i4 - i2 >= 8192) {
+                    break;
+                }
+                e83Var.a(i4, false);
+                i3 = 0;
+            }
+        }
+        return false;
+    }
+
+    @Override // defpackage.ho4
+    public final void c(long j, long j2) {
+        this.c = false;
+        this.a.e();
+    }
+
+    @Override // defpackage.ho4
+    public final void e(jo4 jo4Var) {
+        this.a.f(jo4Var, new nu(0, 1));
+        jo4Var.E();
+        jo4Var.u(new yq0(-9223372036854775807L));
+    }
+
+    @Override // defpackage.ho4
+    public final void release() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t6.java
+// ============================================================================
+package defpackage;
+
+import android.os.Bundle;
+import android.text.Spanned;
+import android.text.style.ClickableSpan;
+import android.util.Log;
+import android.util.SparseArray;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeProvider;
+import java.lang.ref.WeakReference;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public class t6 {
+    private static final View.AccessibilityDelegate DEFAULT_DELEGATE = new View.AccessibilityDelegate();
+    private final View.AccessibilityDelegate mBridge;
+    private final View.AccessibilityDelegate mOriginalDelegate;
+
+    public t6(View.AccessibilityDelegate accessibilityDelegate) {
+        this.mOriginalDelegate = accessibilityDelegate;
+        this.mBridge = new s6(this);
+    }
+
+    public static List<c7> getActionList(View view) {
+        List<c7> list = (List) view.getTag(2131364835);
+        return list == null ? Collections.EMPTY_LIST : list;
+    }
+
+    public boolean dispatchPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
+        return this.mOriginalDelegate.dispatchPopulateAccessibilityEvent(view, accessibilityEvent);
+    }
+
+    public m7 getAccessibilityNodeProvider(View view) {
+        AccessibilityNodeProvider accessibilityNodeProvider = this.mOriginalDelegate.getAccessibilityNodeProvider(view);
+        if (accessibilityNodeProvider != null) {
+            return new m7(accessibilityNodeProvider);
+        }
+        return null;
+    }
+
+    public View.AccessibilityDelegate getBridge() {
+        return this.mBridge;
+    }
+
+    public void onInitializeAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
+        this.mOriginalDelegate.onInitializeAccessibilityEvent(view, accessibilityEvent);
+    }
+
+    public void onInitializeAccessibilityNodeInfo(View view, j7 j7Var) {
+        this.mOriginalDelegate.onInitializeAccessibilityNodeInfo(view, j7Var.a);
+    }
+
+    public void onPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
+        this.mOriginalDelegate.onPopulateAccessibilityEvent(view, accessibilityEvent);
+    }
+
+    public boolean onRequestSendAccessibilityEvent(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
+        return this.mOriginalDelegate.onRequestSendAccessibilityEvent(viewGroup, view, accessibilityEvent);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.ClassCastException */
+    public boolean performAccessibilityAction(View view, int i, Bundle bundle) throws ClassCastException {
+        boolean zPerformAccessibilityAction;
+        WeakReference weakReference;
+        ClickableSpan clickableSpan;
+        List<c7> actionList = getActionList(view);
+        boolean z = false;
+        int i2 = 0;
+        while (true) {
+            if (i2 < actionList.size()) {
+                c7 c7Var = (c7) actionList.get(i2);
+                if (c7Var.a() == i) {
+                    Class cls = c7Var.c;
+                    x7 x7Var = c7Var.d;
+                    if (x7Var != null) {
+                        if (cls != null) {
+                            try {
+                                ric.y(cls.getDeclaredConstructor((Class[]) null).newInstance((Object[]) null));
+                                throw null;
+                            } catch (Exception e) {
+                                Log.e("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: ".concat(cls.getName()), e);
+                            }
+                        }
+                        zPerformAccessibilityAction = x7Var.perform(view, null);
+                        break;
+                    }
+                } else {
+                    i2++;
+                }
+            }
+            zPerformAccessibilityAction = false;
+            break;
+        }
+        if (!zPerformAccessibilityAction) {
+            zPerformAccessibilityAction = this.mOriginalDelegate.performAccessibilityAction(view, i, bundle);
+        }
+        if (zPerformAccessibilityAction || i != 2131361843 || bundle == null) {
+            return zPerformAccessibilityAction;
+        }
+        int i3 = bundle.getInt("ACCESSIBILITY_CLICKABLE_SPAN_ID", -1);
+        SparseArray sparseArray = (SparseArray) view.getTag(2131364836);
+        if (sparseArray != null && (weakReference = (WeakReference) sparseArray.get(i3)) != null && (clickableSpan = (ClickableSpan) weakReference.get()) != null) {
+            Spanned text = view.createAccessibilityNodeInfo().getText();
+            ClickableSpan[] clickableSpanArr = text instanceof Spanned ? (ClickableSpan[]) text.getSpans(0, text.length(), ClickableSpan.class) : null;
+            for (int i4 = 0; clickableSpanArr != null && i4 < clickableSpanArr.length; i4++) {
+                if (clickableSpan.equals(clickableSpanArr[i4])) {
+                    clickableSpan.onClick(view);
+                    z = true;
+                    break;
+                }
+            }
+        }
+        return z;
+    }
+
+    public void sendAccessibilityEvent(View view, int i) {
+        this.mOriginalDelegate.sendAccessibilityEvent(view, i);
+    }
+
+    public void sendAccessibilityEventUnchecked(View view, AccessibilityEvent accessibilityEvent) {
+        this.mOriginalDelegate.sendAccessibilityEventUnchecked(view, accessibilityEvent);
+    }
+
+    public t6() {
+        this(DEFAULT_DELEGATE);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t7.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class t7 extends p7 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t70.java
+// ============================================================================
+package defpackage;
+
+import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class t70 {
+    public static final AtomicIntegerFieldUpdater b = AtomicIntegerFieldUpdater.newUpdater(t70.class, "a");
+    public volatile int a;
+
+    public final int a() {
+        return b.decrementAndGet(this);
+    }
+
+    public final String toString() {
+        return String.valueOf(this.a);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t8.java
+// ============================================================================
+package defpackage;
+
+import android.app.Activity;
+import android.os.Handler;
+import com.facebook.accountkit.internal.a;
+import com.facebook.accountkit.ui.LoginFlowState;
+import com.facebook.accountkit.ui.LoginType;
+import com.facebook.accountkit.ui.b0;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class t8 extends sl2 {
+    public v8c b;
+    public lbd c;
+    public v8c d;
+    public v8c e;
+    public Handler f;
+    public njf g;
+
+    @Override // defpackage.sl2
+    public final vl2 b() {
+        if (this.b == null) {
+            l(q50.u(this.a.getUIManager(), LoginFlowState.ACCOUNT_VERIFIED));
+        }
+        return this.b;
+    }
+
+    @Override // defpackage.sl2
+    public final lbd c() {
+        lbd lbdVar = this.c;
+        if (lbdVar != null) {
+            return lbdVar;
+        }
+        lbd lbdVarR = f0g.r(this.a.getUIManager(), 2131952371, new String[0]);
+        this.c = lbdVarR;
+        return lbdVarR;
+    }
+
+    @Override // defpackage.sl2
+    public final LoginFlowState d() {
+        return LoginFlowState.ACCOUNT_VERIFIED;
+    }
+
+    @Override // defpackage.sl2
+    public final vl2 e() {
+        v8c v8cVar = this.d;
+        if (v8cVar != null) {
+            return v8cVar;
+        }
+        v8c v8cVarU = q50.u(this.a.getUIManager(), LoginFlowState.ACCOUNT_VERIFIED);
+        this.d = v8cVarU;
+        return v8cVarU;
+    }
+
+    @Override // defpackage.sl2
+    public final vl2 f() {
+        if (this.e == null) {
+            n(q50.u(this.a.getUIManager(), LoginFlowState.ACCOUNT_VERIFIED));
+        }
+        return this.e;
+    }
+
+    @Override // defpackage.sl2
+    public final void h() {
+        a.a.b().b("ak_account_verified_view", this.a.getLoginType().equals(LoginType.PHONE) ? "phone" : "email", a.g(), (JSONObject) null, true);
+    }
+
+    @Override // defpackage.sl2
+    public final void j(com.facebook.accountkit.ui.a aVar) {
+        njf njfVar;
+        Handler handler = this.f;
+        if (handler != null && (njfVar = this.g) != null) {
+            handler.removeCallbacks(njfVar);
+            this.g = null;
+            this.f = null;
+        }
+        b0.g(aVar);
+    }
+
+    @Override // defpackage.sl2
+    public final void k(Activity activity) {
+        njf njfVar;
+        h();
+        Handler handler = this.f;
+        if (handler != null && (njfVar = this.g) != null) {
+            handler.removeCallbacks(njfVar);
+            this.g = null;
+            this.f = null;
+        }
+        Handler handler2 = new Handler();
+        this.f = handler2;
+        njf njfVar2 = new njf(this, 1, activity, false);
+        this.g = njfVar2;
+        handler2.postDelayed(njfVar2, 2000L);
+    }
+
+    @Override // defpackage.sl2
+    public final void l(vl2 vl2Var) {
+        if (vl2Var instanceof v8c) {
+            this.b = (v8c) vl2Var;
+        }
+    }
+
+    @Override // defpackage.sl2
+    public final void m(lbd lbdVar) {
+        this.c = lbdVar;
+    }
+
+    @Override // defpackage.sl2
+    public final void n(vl2 vl2Var) {
+        if (vl2Var instanceof v8c) {
+            this.e = (v8c) vl2Var;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t81.java
+// ============================================================================
+package defpackage;
+
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class t81 extends k4a {
+    public boolean[] a;
+    public int b;
+
+    @Override // defpackage.k4a
+    public final Object a() {
+        return Arrays.copyOf(this.a, this.b);
+    }
+
+    @Override // defpackage.k4a
+    public final void b(int i) {
+        boolean[] zArr = this.a;
+        if (zArr.length < i) {
+            int length = zArr.length * 2;
+            if (i < length) {
+                i = length;
+            }
+            this.a = Arrays.copyOf(zArr, i);
+        }
+    }
+
+    @Override // defpackage.k4a
+    public final int d() {
+        return this.b;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/t9.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public interface t9 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/ta.java
+// ============================================================================
+package defpackage;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.databinding.DataBinderMapperImpl;
+import androidx.recyclerview.widget.RecyclerView;
+import com.juxiao.androidx.widget.AppToolBar;
+import com.juxiao.androidx.widget.DrawableTextView;
+import com.tongdaxing.xchat_core.view.VipNameView;
+import com.wooya.mobile.room.face.view.LocalFaceImageView;
+import com.wooya.mobile.ui.dynamic.view.DynamicImageGridView;
+import com.wooya.mobile.ui.dynamic.view.DynamicTextView;
+import com.wooya.mobile.ui.widget.view.CircleImageView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class ta extends hbe {
+    public final DrawableTextView a;
+    public final ConstraintLayout b;
+    public final DynamicImageGridView c;
+    public final LocalFaceImageView d;
+    public final AppCompatImageView e;
+    public final AppCompatImageView f;
+    public final AppCompatImageView g;
+    public final AppCompatImageView h;
+    public final CircleImageView i;
+    public final LinearLayout j;
+    public final RecyclerView k;
+    public final AppToolBar l;
+    public final TextView m;
+    public final TextView n;
+    public final TextView o;
+    public final VipNameView p;
+    public final DynamicTextView q;
+    public final TextView r;
+
+    public ta(q23 q23Var, View view, DrawableTextView drawableTextView, ConstraintLayout constraintLayout, DynamicImageGridView dynamicImageGridView, LocalFaceImageView localFaceImageView, AppCompatImageView appCompatImageView, AppCompatImageView appCompatImageView2, AppCompatImageView appCompatImageView3, AppCompatImageView appCompatImageView4, CircleImageView circleImageView, LinearLayout linearLayout, RecyclerView recyclerView, AppToolBar appToolBar, TextView textView, TextView textView2, TextView textView3, VipNameView vipNameView, DynamicTextView dynamicTextView, TextView textView4) {
+        super(view, 0, q23Var);
+        this.a = drawableTextView;
+        this.b = constraintLayout;
+        this.c = dynamicImageGridView;
+        this.d = localFaceImageView;
+        this.e = appCompatImageView;
+        this.f = appCompatImageView2;
+        this.g = appCompatImageView3;
+        this.h = appCompatImageView4;
+        this.i = circleImageView;
+        this.j = linearLayout;
+        this.k = recyclerView;
+        this.l = appToolBar;
+        this.m = textView;
+        this.n = textView2;
+        this.o = textView3;
+        this.p = vipNameView;
+        this.q = dynamicTextView;
+        this.r = textView4;
+    }
+
+    public static ta bind(View view) {
+        DataBinderMapperImpl dataBinderMapperImpl = r23.a;
+        return (ta) hbe.bind((Object) null, view, 2131558438);
+    }
+
+    public static ta inflate(LayoutInflater layoutInflater) {
+        DataBinderMapperImpl dataBinderMapperImpl = r23.a;
+        return (ta) hbe.inflateInternal(layoutInflater, 2131558438, (ViewGroup) null, false, (Object) null);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tb.java
+// ============================================================================
+package defpackage;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.cardview.widget.CardView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.recyclerview.widget.RecyclerView;
+import com.juxiao.androidx.widget.DrawableTextView;
+import com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView;
+import com.wooya.mobile.ui.club.view.DynamicClubMiniTagView;
+import com.wooya.mobile.ui.dynamic.view.DynamicBannerView;
+import com.wooya.mobile.ui.dynamic.view.DynamicEditView;
+import com.wooya.mobile.ui.dynamic.view.DynamicEmojiView;
+import com.wooya.mobile.ui.dynamic.view.DynamicShareClubView;
+import com.wooya.mobile.ui.dynamic.view.DynamicShareRoomView;
+import com.wooya.mobile.ui.dynamic.view.DynamicShareTopicView;
+import com.wooya.mobile.ui.family.view.FamilyShareCardView;
+import com.wooya.mobile.ui.widget.view.VideoPlayerView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class tb extends sb {
+    public static final SparseIntArray L;
+    public long K;
+
+    static {
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        L = sparseIntArray;
+        sparseIntArray.put(2131364556, 1);
+        sparseIntArray.put(2131363379, 2);
+        sparseIntArray.put(2131362206, 3);
+        sparseIntArray.put(2131363408, 4);
+        sparseIntArray.put(2131362508, 5);
+        sparseIntArray.put(2131364509, 6);
+        sparseIntArray.put(2131362872, 7);
+        sparseIntArray.put(2131362874, 8);
+        sparseIntArray.put(2131365759, 9);
+        sparseIntArray.put(2131362479, 10);
+        sparseIntArray.put(2131365642, 11);
+        sparseIntArray.put(2131363827, 12);
+        sparseIntArray.put(2131365571, 13);
+        sparseIntArray.put(2131364469, 14);
+        sparseIntArray.put(2131362601, 15);
+        sparseIntArray.put(2131362597, 16);
+        sparseIntArray.put(2131362595, 17);
+        sparseIntArray.put(2131362746, 18);
+        sparseIntArray.put(2131362189, 19);
+        sparseIntArray.put(2131365402, 20);
+        sparseIntArray.put(2131363586, 21);
+        sparseIntArray.put(2131362183, 22);
+        sparseIntArray.put(2131365369, 23);
+        sparseIntArray.put(2131362215, 24);
+        sparseIntArray.put(2131363748, 25);
+        sparseIntArray.put(2131365563, 26);
+        sparseIntArray.put(2131362359, 27);
+        sparseIntArray.put(2131363925, 28);
+        sparseIntArray.put(2131363347, 29);
+        sparseIntArray.put(2131363503, 30);
+        sparseIntArray.put(2131363348, 31);
+        sparseIntArray.put(2131363836, 32);
+        sparseIntArray.put(2131363409, 33);
+        sparseIntArray.put(2131363670, 34);
+        sparseIntArray.put(2131362009, 35);
+        sparseIntArray.put(2131362852, 36);
+        sparseIntArray.put(2131362650, 37);
+        sparseIntArray.put(2131363683, 38);
+        sparseIntArray.put(2131365498, 39);
+        sparseIntArray.put(2131364321, 40);
+        sparseIntArray.put(2131365497, 41);
+        sparseIntArray.put(2131364385, 42);
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public tb(View view) {
+        Object[] objArrMapBindings = hbe.mapBindings((q23) null, view, 43, (cbe) null, L);
+        CardView cardView = (CardView) objArrMapBindings[22];
+        CardView cardView2 = (CardView) objArrMapBindings[19];
+        DrawableTextView drawableTextView = (DrawableTextView) objArrMapBindings[3];
+        CardView cardView3 = (CardView) objArrMapBindings[24];
+        DynamicClubMiniTagView dynamicClubMiniTagView = (DynamicClubMiniTagView) objArrMapBindings[27];
+        CardView cardView4 = (CardView) objArrMapBindings[10];
+        DynamicEditView dynamicEditView = (DynamicEditView) objArrMapBindings[5];
+        DynamicBannerView dynamicBannerView = (DynamicBannerView) objArrMapBindings[17];
+        DynamicShareClubView dynamicShareClubView = (DynamicShareClubView) objArrMapBindings[16];
+        DynamicShareTopicView dynamicShareTopicView = (DynamicShareTopicView) objArrMapBindings[15];
+        DynamicEmojiView dynamicEmojiView = (DynamicEmojiView) objArrMapBindings[37];
+        FamilyShareCardView familyShareCardView = (FamilyShareCardView) objArrMapBindings[18];
+        FrameLayout frameLayout = (FrameLayout) objArrMapBindings[36];
+        FrameLayout frameLayout2 = (FrameLayout) objArrMapBindings[8];
+        AppCompatImageView appCompatImageView = (AppCompatImageView) objArrMapBindings[29];
+        AppCompatImageView appCompatImageView2 = (AppCompatImageView) objArrMapBindings[31];
+        AppCompatImageView appCompatImageView3 = (AppCompatImageView) objArrMapBindings[2];
+        View view2 = (View) objArrMapBindings[4];
+        AppCompatImageView appCompatImageView4 = (AppCompatImageView) objArrMapBindings[33];
+        AppCompatImageView appCompatImageView5 = (AppCompatImageView) objArrMapBindings[30];
+        AppCompatImageView appCompatImageView6 = (AppCompatImageView) objArrMapBindings[21];
+        AppCompatImageView appCompatImageView7 = (AppCompatImageView) objArrMapBindings[34];
+        DrawableTextView drawableTextView2 = (DrawableTextView) objArrMapBindings[38];
+        AppCompatImageView appCompatImageView8 = (AppCompatImageView) objArrMapBindings[25];
+        AppCompatImageView appCompatImageView9 = (AppCompatImageView) objArrMapBindings[12];
+        LinearLayout linearLayout = (LinearLayout) objArrMapBindings[28];
+        ProgressBar progressBar = (ProgressBar) objArrMapBindings[40];
+        View view3 = (View) objArrMapBindings[42];
+        DynamicShareRoomView dynamicShareRoomView = (DynamicShareRoomView) objArrMapBindings[14];
+        RecyclerView recyclerView = (RecyclerView) objArrMapBindings[6];
+        MarqueeAutoTextView marqueeAutoTextView = (MarqueeAutoTextView) objArrMapBindings[20];
+        TextView textView = (TextView) objArrMapBindings[41];
+        TextView textView2 = (TextView) objArrMapBindings[39];
+        MarqueeAutoTextView marqueeAutoTextView2 = (MarqueeAutoTextView) objArrMapBindings[26];
+        DrawableTextView drawableTextView3 = (DrawableTextView) objArrMapBindings[13];
+        super((q23) null, view, cardView, cardView2, drawableTextView, cardView3, dynamicClubMiniTagView, cardView4, dynamicEditView, dynamicBannerView, dynamicShareClubView, dynamicShareTopicView, dynamicEmojiView, familyShareCardView, frameLayout, frameLayout2, appCompatImageView, appCompatImageView2, appCompatImageView3, view2, appCompatImageView4, appCompatImageView5, appCompatImageView6, appCompatImageView7, drawableTextView2, appCompatImageView8, appCompatImageView9, linearLayout, progressBar, view3, dynamicShareRoomView, recyclerView, marqueeAutoTextView, textView, textView2, marqueeAutoTextView2, drawableTextView3, (VideoPlayerView) objArrMapBindings[9]);
+        this.K = -1L;
+        ((ConstraintLayout) objArrMapBindings[0]).setTag((Object) null);
+        setRootTag(view);
+        invalidateAll();
+    }
+
+    public final void executeBindings() {
+        synchronized (this) {
+            this.K = 0L;
+        }
+    }
+
+    public final boolean hasPendingBindings() {
+        synchronized (this) {
+            try {
+                return this.K != 0;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void invalidateAll() {
+        synchronized (this) {
+            this.K = 1L;
+        }
+        requestRebind();
+    }
+
+    public final boolean onFieldChange(int i, Object obj, int i2) {
+        return false;
+    }
+
+    public final boolean setVariable(int i, Object obj) {
+        return true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tc.java
+// ============================================================================
+package defpackage;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import androidx.constraintlayout.widget.ConstraintLayout;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class tc extends sc {
+    public static final SparseIntArray b;
+    public long a;
+
+    static {
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        b = sparseIntArray;
+        sparseIntArray.put(2131364942, 1);
+        sparseIntArray.put(2131365549, 2);
+        sparseIntArray.put(2131362680, 3);
+        sparseIntArray.put(2131365548, 4);
+        sparseIntArray.put(2131364730, 5);
+        sparseIntArray.put(2131364489, 6);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public tc(View view) {
+        super(view, 0, (Object) null);
+        Object[] objArrMapBindings = hbe.mapBindings((q23) null, view, 7, (cbe) null, b);
+        this.a = -1L;
+        ((ConstraintLayout) objArrMapBindings[0]).setTag((Object) null);
+        setRootTag(view);
+        invalidateAll();
+    }
+
+    public final void executeBindings() {
+        synchronized (this) {
+            this.a = 0L;
+        }
+    }
+
+    public final boolean hasPendingBindings() {
+        synchronized (this) {
+            try {
+                return this.a != 0;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void invalidateAll() {
+        synchronized (this) {
+            this.a = 1L;
+        }
+        requestRebind();
+    }
+
+    public final boolean onFieldChange(int i, Object obj, int i2) {
+        return false;
+    }
+
+    public final boolean setVariable(int i, Object obj) {
+        return true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tc5.java
+// ============================================================================
+package defpackage;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import net.mikaelzero.mojito.MojitoView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class tc5 implements y9e {
+    public final FrameLayout a;
+    public final FrameLayout b;
+    public final FrameLayout c;
+    public final MojitoView d;
+
+    public tc5(FrameLayout frameLayout, FrameLayout frameLayout2, FrameLayout frameLayout3, MojitoView mojitoView) {
+        this.a = frameLayout;
+        this.b = frameLayout2;
+        this.c = frameLayout3;
+        this.d = mojitoView;
+    }
+
+    public static tc5 bind(View view) {
+        int i = 2131363053;
+        FrameLayout frameLayoutFindViewById = view.findViewById(2131363053);
+        if (frameLayoutFindViewById != null) {
+            i = 2131363998;
+            FrameLayout frameLayoutFindViewById2 = view.findViewById(2131363998);
+            if (frameLayoutFindViewById2 != null) {
+                i = 2131364145;
+                MojitoView mojitoViewFindViewById = view.findViewById(2131364145);
+                if (mojitoViewFindViewById != null) {
+                    return new tc5((FrameLayout) view, frameLayoutFindViewById, frameLayoutFindViewById2, mojitoViewFindViewById);
+                }
+            }
+        }
+        eqc.i("Missing required view with ID: ".concat(view.getResources().getResourceName(i)));
+        return null;
+    }
+
+    public static tc5 inflate(LayoutInflater layoutInflater) {
+        return bind(layoutInflater.inflate(2131558797, (ViewGroup) null, false));
+    }
+
+    public final View getRoot() {
+        return this.a;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/td.java
+// ============================================================================
+package defpackage;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.viewpager2.widget.ViewPager2;
+import com.juxiao.androidx.widget.DrawableTextView;
+import com.tongdaxing.xchat_core.view.OnlineImageView;
+import com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView;
+import com.wooya.mobile.ui.family.view.FamilyLevelCardView;
+import com.wooya.mobile.ui.family.view.FamilyLogoView;
+import com.wooya.mobile.ui.widget.magicindicator.MagicIndicator;
+import com.wooya.mobile.ui.widget.view.StartIconTextView;
+import com.zhpan.bannerview.BannerViewPager;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class td implements y9e {
+    public final FrameLayout a;
+    public final BannerViewPager b;
+    public final DrawableTextView c;
+    public final StartIconTextView d;
+    public final DrawableTextView e;
+    public final DrawableTextView f;
+    public final StartIconTextView g;
+    public final ConstraintLayout h;
+    public final FamilyLevelCardView i;
+    public final AppCompatImageView j;
+    public final OnlineImageView k;
+    public final AppCompatImageView l;
+    public final FamilyLogoView m;
+    public final AppCompatImageView n;
+    public final AppCompatImageView o;
+    public final AppCompatImageView p;
+    public final AppCompatImageView q;
+    public final LinearLayout r;
+    public final MagicIndicator s;
+    public final TextView t;
+    public final MarqueeAutoTextView u;
+    public final TextView v;
+    public final View w;
+    public final View x;
+    public final ViewPager2 y;
+
+    public td(FrameLayout frameLayout, BannerViewPager bannerViewPager, DrawableTextView drawableTextView, StartIconTextView startIconTextView, DrawableTextView drawableTextView2, DrawableTextView drawableTextView3, StartIconTextView startIconTextView2, ConstraintLayout constraintLayout, FamilyLevelCardView familyLevelCardView, AppCompatImageView appCompatImageView, OnlineImageView onlineImageView, AppCompatImageView appCompatImageView2, FamilyLogoView familyLogoView, AppCompatImageView appCompatImageView3, AppCompatImageView appCompatImageView4, AppCompatImageView appCompatImageView5, AppCompatImageView appCompatImageView6, LinearLayout linearLayout, MagicIndicator magicIndicator, TextView textView, MarqueeAutoTextView marqueeAutoTextView, TextView textView2, View view, View view2, ViewPager2 viewPager2) {
+        this.a = frameLayout;
+        this.b = bannerViewPager;
+        this.c = drawableTextView;
+        this.d = startIconTextView;
+        this.e = drawableTextView2;
+        this.f = drawableTextView3;
+        this.g = startIconTextView2;
+        this.h = constraintLayout;
+        this.i = familyLevelCardView;
+        this.j = appCompatImageView;
+        this.k = onlineImageView;
+        this.l = appCompatImageView2;
+        this.m = familyLogoView;
+        this.n = appCompatImageView3;
+        this.o = appCompatImageView4;
+        this.p = appCompatImageView5;
+        this.q = appCompatImageView6;
+        this.r = linearLayout;
+        this.s = magicIndicator;
+        this.t = textView;
+        this.u = marqueeAutoTextView;
+        this.v = textView2;
+        this.w = view;
+        this.x = view2;
+        this.y = viewPager2;
+    }
+
+    public static td bind(View view) {
+        int i = 2131362005;
+        if (rja.o(2131362005, view) != null) {
+            i = 2131362013;
+            BannerViewPager bannerViewPagerO = rja.o(2131362013, view);
+            if (bannerViewPagerO != null) {
+                i = 2131362086;
+                DrawableTextView drawableTextViewO = rja.o(2131362086, view);
+                if (drawableTextViewO != null) {
+                    i = 2131362090;
+                    StartIconTextView startIconTextViewO = rja.o(2131362090, view);
+                    if (startIconTextViewO != null) {
+                        i = 2131362092;
+                        DrawableTextView drawableTextViewO2 = rja.o(2131362092, view);
+                        if (drawableTextViewO2 != null) {
+                            i = 2131362112;
+                            DrawableTextView drawableTextViewO3 = rja.o(2131362112, view);
+                            if (drawableTextViewO3 != null) {
+                                i = 2131362119;
+                                StartIconTextView startIconTextViewO2 = rja.o(2131362119, view);
+                                if (startIconTextViewO2 != null) {
+                                    i = 2131362310;
+                                    ConstraintLayout constraintLayoutO = rja.o(2131362310, view);
+                                    if (constraintLayoutO != null) {
+                                        i = 2131362311;
+                                        if (rja.o(2131362311, view) != null) {
+                                            i = 2131362747;
+                                            FamilyLevelCardView familyLevelCardViewO = rja.o(2131362747, view);
+                                            if (familyLevelCardViewO != null) {
+                                                i = 2131363379;
+                                                AppCompatImageView appCompatImageViewO = rja.o(2131363379, view);
+                                                if (appCompatImageViewO != null) {
+                                                    i = 2131363383;
+                                                    OnlineImageView onlineImageViewO = rja.o(2131363383, view);
+                                                    if (onlineImageViewO != null) {
+                                                        i = 2131363171;
+                                                        if (rja.o(2131363171, view) != null) {
+                                                            i = 2131363193;
+                                                            AppCompatImageView appCompatImageViewO2 = rja.o(2131363193, view);
+                                                            if (appCompatImageViewO2 != null) {
+                                                                i = 2131363244;
+                                                                FamilyLogoView familyLogoViewO = rja.o(2131363244, view);
+                                                                if (familyLogoViewO != null) {
+                                                                    i = 2131363248;
+                                                                    AppCompatImageView appCompatImageViewO3 = rja.o(2131363248, view);
+                                                                    if (appCompatImageViewO3 != null) {
+                                                                        i = 2131363287;
+                                                                        AppCompatImageView appCompatImageViewO4 = rja.o(2131363287, view);
+                                                                        if (appCompatImageViewO4 != null) {
+                                                                            i = 2131363309;
+                                                                            AppCompatImageView appCompatImageViewO5 = rja.o(2131363309, view);
+                                                                            if (appCompatImageViewO5 != null) {
+                                                                                i = 2131363318;
+                                                                                AppCompatImageView appCompatImageViewO6 = rja.o(2131363318, view);
+                                                                                if (appCompatImageViewO6 != null) {
+                                                                                    i = 2131363930;
+                                                                                    LinearLayout linearLayoutO = rja.o(2131363930, view);
+                                                                                    if (linearLayoutO != null) {
+                                                                                        i = 2131364051;
+                                                                                        MagicIndicator magicIndicatorO = rja.o(2131364051, view);
+                                                                                        if (magicIndicatorO != null) {
+                                                                                            i = 2131364556;
+                                                                                            if (rja.o(2131364556, view) != null) {
+                                                                                                i = 2131364557;
+                                                                                                if (rja.o(2131364557, view) != null) {
+                                                                                                    i = 2131365077;
+                                                                                                    TextView textViewO = rja.o(2131365077, view);
+                                                                                                    if (textViewO != null) {
+                                                                                                        i = 2131365097;
+                                                                                                        MarqueeAutoTextView marqueeAutoTextViewO = rja.o(2131365097, view);
+                                                                                                        if (marqueeAutoTextViewO != null) {
+                                                                                                            i = 2131365101;
+                                                                                                            TextView textViewO2 = rja.o(2131365101, view);
+                                                                                                            if (textViewO2 != null) {
+                                                                                                                i = 2131365728;
+                                                                                                                View viewO = rja.o(2131365728, view);
+                                                                                                                if (viewO != null) {
+                                                                                                                    i = 2131365729;
+                                                                                                                    View viewO2 = rja.o(2131365729, view);
+                                                                                                                    if (viewO2 != null) {
+                                                                                                                        i = 2131365839;
+                                                                                                                        ViewPager2 viewPager2O = rja.o(2131365839, view);
+                                                                                                                        if (viewPager2O != null) {
+                                                                                                                            return new td((FrameLayout) view, bannerViewPagerO, drawableTextViewO, startIconTextViewO, drawableTextViewO2, drawableTextViewO3, startIconTextViewO2, constraintLayoutO, familyLevelCardViewO, appCompatImageViewO, onlineImageViewO, appCompatImageViewO2, familyLogoViewO, appCompatImageViewO3, appCompatImageViewO4, appCompatImageViewO5, appCompatImageViewO6, linearLayoutO, magicIndicatorO, textViewO, marqueeAutoTextViewO, textViewO2, viewO, viewO2, viewPager2O);
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                }
+                                                                                                            }
+                                                                                                        }
+                                                                                                    }
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        eqc.i("Missing required view with ID: ".concat(view.getResources().getResourceName(i)));
+        return null;
+    }
+
+    public static td inflate(LayoutInflater layoutInflater) {
+        return bind(layoutInflater.inflate(2131558466, (ViewGroup) null, false));
+    }
+
+    public final View getRoot() {
+        return this.a;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/te.java
+// ============================================================================
+package defpackage;
+
+import android.os.Bundle;
+import android.util.SparseArray;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.a0;
+import com.tongdaxing.xchat_core.home.CountryInfo;
+import com.tongdaxing.xchat_core.home.TabInfo;
+import com.wooya.mobile.room.blindbox.BlindBoxRankDialog;
+import com.wooya.mobile.room.custommic.CustomMicSelectDialog;
+import com.wooya.mobile.room.dialog.ShareRoomTabDialog;
+import com.wooya.mobile.room.gift.fragment.GiftTabPagerFragment;
+import com.wooya.mobile.room.roomlevel.activity.RoomContributionActivity;
+import com.wooya.mobile.room.roompk.AudioRoomPkSenderListTabDialog;
+import com.wooya.mobile.room.roompk.AudioRoomPkUserListTabDialog;
+import com.wooya.mobile.room.roompk.AudioRoomQuizRankListTabDialog;
+import com.wooya.mobile.ui.active.activity.ActivityListActivity;
+import com.wooya.mobile.ui.active.fragment.ActivityListFragment;
+import com.wooya.mobile.ui.active.fragment.MyActivityListFragment;
+import com.wooya.mobile.ui.broadcast.activity.BroadCastActivity;
+import com.wooya.mobile.ui.broadcast.fragment.BroadCastBaseFragment;
+import com.wooya.mobile.ui.celebritygift.CelebrityGiftActivity;
+import com.wooya.mobile.ui.club.activity.DynamicClubManagerActivity;
+import com.wooya.mobile.ui.club.activity.DynamicClubMembersActivity;
+import com.wooya.mobile.ui.club.dialog.ShareUserSelectTabDialog;
+import com.wooya.mobile.ui.dynamic.activity.DynamicMyActivity;
+import com.wooya.mobile.ui.dynamic.fragment.DynamicHotTopicFragment;
+import com.wooya.mobile.ui.dynamic.fragment.DynamicSquareFragment;
+import com.wooya.mobile.ui.dynamic.fragment.DynamicVideoLoopFragment;
+import com.wooya.mobile.ui.family.FamilyHomePageActivity;
+import com.wooya.mobile.ui.family.FamilyInvateMemberActivity;
+import com.wooya.mobile.ui.home.fragment.discover.DiscoverActivityListFragment;
+import com.wooya.mobile.ui.home.fragment.discover.DiscoverFragment;
+import com.wooya.mobile.ui.home.fragment.discover.DiscoverMainFragment;
+import com.wooya.mobile.ui.home.fragment.live.LivePagerGameTabFragment;
+import com.wooya.mobile.ui.home.fragment.live.LivePagerPKTabFragment;
+import com.wooya.mobile.ui.me.setting.activity.BindPhoneOrResetPswActivity;
+import com.wooya.mobile.ui.me.shopping.activity.RoomBgStoreActivity;
+import com.wooya.mobile.ui.me.user.activity.CpSpaceActivity;
+import com.wooya.mobile.ui.me.user.activity.MedalWallActivity;
+import com.wooya.mobile.ui.me.user.fragment.BlackVideoTabFragment;
+import com.wooya.mobile.ui.rank.activity.HourRankActivity;
+import com.wooya.mobile.ui.rank.activity.HourRankTabFragment;
+import java.util.ArrayList;
+import java.util.Iterator;
+import kotlin.text.StringsKt;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class te extends ag5 {
+    public final /* synthetic */ int j;
+    public final /* synthetic */ Object k;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ te(AppCompatActivity appCompatActivity, int i) {
+        super(appCompatActivity);
+        this.j = i;
+        this.k = appCompatActivity;
+    }
+
+    public boolean d(long j) {
+        int i = this.j;
+        Object obj = this.k;
+        switch (i) {
+            case 11:
+                return ((DiscoverMainFragment) obj).g.contains(Long.valueOf(j));
+            case 22:
+                ArrayList arrayList = ((LivePagerGameTabFragment) obj).d;
+                if (arrayList == null || !arrayList.isEmpty()) {
+                    Iterator it = arrayList.iterator();
+                    while (it.hasNext()) {
+                        Long lA0 = StringsKt.a0((String) it.next());
+                        if ((lA0 != null ? lA0.longValue() : 0L) == j) {
+                            return true;
+                        }
+                    }
+                }
+                return false;
+            default:
+                return super.d(j);
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    public final Fragment e(int i) throws IllegalStateException {
+        MyActivityListFragment myActivityListFragment;
+        ActivityListFragment activityListFragment;
+        Fragment fragment;
+        ActivityListFragment activityListFragment2;
+        int i2 = this.j;
+        Object obj = this.k;
+        switch (i2) {
+            case 0:
+                SparseArray sparseArray = ((ActivityListActivity) obj).d;
+                if (i == 0) {
+                    myActivityListFragment = (Fragment) sparseArray.get(i);
+                    if (myActivityListFragment == null) {
+                        Bundle bundleF = gs7.f(1, "type");
+                        activityListFragment = new ActivityListFragment();
+                        activityListFragment.setArguments(bundleF);
+                        sparseArray.put(i, activityListFragment);
+                        return activityListFragment;
+                    }
+                    return myActivityListFragment;
+                }
+                if (i != 1) {
+                    if (i != 2) {
+                        return new Fragment();
+                    }
+                    myActivityListFragment = (Fragment) sparseArray.get(i);
+                    if (myActivityListFragment == null) {
+                        myActivityListFragment = new MyActivityListFragment();
+                        sparseArray.put(i, myActivityListFragment);
+                    }
+                    return myActivityListFragment;
+                }
+                activityListFragment = (Fragment) sparseArray.get(i);
+                if (activityListFragment == null) {
+                    Bundle bundleF2 = gs7.f(2, "type");
+                    activityListFragment = new ActivityListFragment();
+                    activityListFragment.setArguments(bundleF2);
+                    sparseArray.put(i, activityListFragment);
+                }
+                return activityListFragment;
+            case 1:
+                Object obj2 = ((ArrayList) ((AudioRoomPkSenderListTabDialog) obj).n.getValue()).get(i);
+                obj2.getClass();
+                return (Fragment) obj2;
+            case 2:
+                Object obj3 = ((AudioRoomPkUserListTabDialog) obj).j.get(i);
+                obj3.getClass();
+                return (Fragment) obj3;
+            case 3:
+                Object obj4 = ((ArrayList) ((AudioRoomQuizRankListTabDialog) obj).l.getValue()).get(i);
+                obj4.getClass();
+                return (Fragment) obj4;
+            case 4:
+                Object obj5 = ((BindPhoneOrResetPswActivity) obj).h.get(i);
+                obj5.getClass();
+                return (Fragment) obj5;
+            case 5:
+                Object obj6 = ((BlackVideoTabFragment) obj).b.get(i);
+                obj6.getClass();
+                return (Fragment) obj6;
+            case 6:
+                Object obj7 = ((BlindBoxRankDialog) obj).k.get(i);
+                obj7.getClass();
+                return (Fragment) obj7;
+            case 7:
+                BroadCastActivity broadCastActivity = (BroadCastActivity) obj;
+                SparseArray sparseArray2 = broadCastActivity.f;
+                BroadCastBaseFragment broadCastBaseFragment = (BroadCastBaseFragment) sparseArray2.get(i);
+                if (broadCastBaseFragment != null) {
+                    return broadCastBaseFragment;
+                }
+                int id = ((TabInfo) broadCastActivity.L0().get(i)).getId();
+                boolean z = broadCastActivity.c;
+                Bundle bundle = new Bundle();
+                bundle.putInt("type", id);
+                bundle.putBoolean("BUNDLE_IS_BACKPACK", z);
+                BroadCastBaseFragment broadCastBaseFragment2 = new BroadCastBaseFragment();
+                broadCastBaseFragment2.setArguments(bundle);
+                sparseArray2.put(i, broadCastBaseFragment2);
+                return broadCastBaseFragment2;
+            case 8:
+                Object obj8 = ((CelebrityGiftActivity) obj).f.get(i);
+                obj8.getClass();
+                return (Fragment) obj8;
+            case 9:
+                Object obj9 = ((CpSpaceActivity) obj).h.get(i);
+                obj9.getClass();
+                return (Fragment) obj9;
+            case 10:
+                return (Fragment) ((CustomMicSelectDialog) obj).k.get(i);
+            case 11:
+                DiscoverMainFragment discoverMainFragment = (DiscoverMainFragment) obj;
+                Object obj10 = discoverMainFragment.g.get(i);
+                obj10.getClass();
+                long jLongValue = ((Number) obj10).longValue();
+                if (jLongValue == 0) {
+                    return new DiscoverFragment();
+                }
+                if (jLongValue == 1) {
+                    return new DiscoverActivityListFragment();
+                }
+                if (jLongValue == 2) {
+                    CountryInfo countryInfo = discoverMainFragment.c;
+                    Bundle bundleC = z6d.c("country", countryInfo != null ? countryInfo.getCountryShort() : null);
+                    DynamicSquareFragment dynamicSquareFragment = new DynamicSquareFragment();
+                    dynamicSquareFragment.setArguments(bundleC);
+                    return dynamicSquareFragment;
+                }
+                if (jLongValue != 3) {
+                    throw new IllegalStateException(("Unknown discover page id: " + jLongValue).toString());
+                }
+                DynamicVideoLoopFragment dynamicVideoLoopFragment = new DynamicVideoLoopFragment();
+                Bundle bundle2 = new Bundle();
+                bundle2.putBoolean("isPrefecture", true);
+                dynamicVideoLoopFragment.setArguments(bundle2);
+                return dynamicVideoLoopFragment;
+            case 12:
+                Object obj11 = ((DynamicClubManagerActivity) obj).h.get(i);
+                obj11.getClass();
+                return (Fragment) obj11;
+            case 13:
+                Object obj12 = ((DynamicClubMembersActivity) obj).h.get(i);
+                obj12.getClass();
+                return (Fragment) obj12;
+            case 14:
+                Object obj13 = ((DynamicHotTopicFragment) obj).d.get(i);
+                obj13.getClass();
+                return (Fragment) obj13;
+            case 15:
+                Object obj14 = ((DynamicMyActivity) obj).d.get(i);
+                obj14.getClass();
+                return (Fragment) obj14;
+            case 16:
+                Object obj15 = ((DynamicSquareFragment) obj).b.get(i);
+                obj15.getClass();
+                return (Fragment) obj15;
+            case 17:
+                Object obj16 = ((FamilyHomePageActivity) obj).e.get(i);
+                obj16.getClass();
+                return (Fragment) obj16;
+            case 18:
+                Object obj17 = ((FamilyInvateMemberActivity) obj).g.get(i);
+                obj17.getClass();
+                return (Fragment) obj17;
+            case 19:
+                Object obj18 = ((GiftTabPagerFragment) obj).q.get(i);
+                obj18.getClass();
+                return (Fragment) obj18;
+            case 20:
+                Object obj19 = ((HourRankActivity) obj).h.get(i);
+                obj19.getClass();
+                return (Fragment) obj19;
+            case 21:
+                Object obj20 = ((HourRankTabFragment) obj).a.get(i);
+                obj20.getClass();
+                return (Fragment) obj20;
+            case 22:
+                return (Fragment) ((LivePagerGameTabFragment) obj).b.get(i);
+            case 23:
+                return (Fragment) ((LivePagerPKTabFragment) obj).b.get(i);
+            case 24:
+                Object obj21 = ((MedalWallActivity) obj).h.get(i);
+                obj21.getClass();
+                return (Fragment) obj21;
+            case 25:
+                SparseArray sparseArray3 = ((MyActivityListFragment) obj).b;
+                if (i == 0) {
+                    fragment = (Fragment) sparseArray3.get(i);
+                    if (fragment == null) {
+                        Bundle bundleF3 = gs7.f(3, "type");
+                        activityListFragment2 = new ActivityListFragment();
+                        activityListFragment2.setArguments(bundleF3);
+                        sparseArray3.put(i, activityListFragment2);
+                        return activityListFragment2;
+                    }
+                    return fragment;
+                }
+                if (i != 1) {
+                    return new Fragment();
+                }
+                fragment = (Fragment) sparseArray3.get(i);
+                if (fragment == null) {
+                    Bundle bundleF4 = gs7.f(4, "type");
+                    activityListFragment2 = new ActivityListFragment();
+                    activityListFragment2.setArguments(bundleF4);
+                    sparseArray3.put(i, activityListFragment2);
+                    return activityListFragment2;
+                }
+                return fragment;
+            case 26:
+                Object obj22 = ((RoomBgStoreActivity) obj).e.get(i);
+                obj22.getClass();
+                return (Fragment) obj22;
+            case 27:
+                int i3 = RoomContributionActivity.g;
+                Object obj23 = ((ArrayList) ((RoomContributionActivity) obj).e.getValue()).get(i);
+                obj23.getClass();
+                return (Fragment) obj23;
+            case 28:
+                Object obj24 = ((ShareRoomTabDialog) obj).k.get(i);
+                obj24.getClass();
+                return (Fragment) obj24;
+            default:
+                Object obj25 = ((ShareUserSelectTabDialog) obj).n.get(i);
+                obj25.getClass();
+                return (Fragment) obj25;
+        }
+    }
+
+    public final int getItemCount() {
+        int i = this.j;
+        Object obj = this.k;
+        switch (i) {
+            case 0:
+                return 3;
+            case 1:
+                return ((ArrayList) ((AudioRoomPkSenderListTabDialog) obj).n.getValue()).size();
+            case 2:
+                return ((AudioRoomPkUserListTabDialog) obj).j.size();
+            case 3:
+                return ((ArrayList) ((AudioRoomQuizRankListTabDialog) obj).l.getValue()).size();
+            case 4:
+                return ((BindPhoneOrResetPswActivity) obj).h.size();
+            case 5:
+                return ((BlackVideoTabFragment) obj).b.size();
+            case 6:
+                return ((BlindBoxRankDialog) obj).k.size();
+            case 7:
+                int i2 = BroadCastActivity.h;
+                return ((BroadCastActivity) obj).L0().size();
+            case 8:
+                return ((CelebrityGiftActivity) obj).f.size();
+            case 9:
+                return ((CpSpaceActivity) obj).h.size();
+            case 10:
+                return ((CustomMicSelectDialog) obj).k.size();
+            case 11:
+                return ((DiscoverMainFragment) obj).g.size();
+            case 12:
+                return ((DynamicClubManagerActivity) obj).h.size();
+            case 13:
+                return ((DynamicClubMembersActivity) obj).h.size();
+            case 14:
+                return ((DynamicHotTopicFragment) obj).d.size();
+            case 15:
+                return ((DynamicMyActivity) obj).d.size();
+            case 16:
+                return ((DynamicSquareFragment) obj).b.size();
+            case 17:
+                return ((FamilyHomePageActivity) obj).e.size();
+            case 18:
+                return ((FamilyInvateMemberActivity) obj).g.size();
+            case 19:
+                return ((GiftTabPagerFragment) obj).q.size();
+            case 20:
+                return ((HourRankActivity) obj).h.size();
+            case 21:
+                return ((HourRankTabFragment) obj).a.size();
+            case 22:
+                return ((LivePagerGameTabFragment) obj).b.size();
+            case 23:
+                return ((LivePagerPKTabFragment) obj).b.size();
+            case 24:
+                return ((MedalWallActivity) obj).h.size();
+            case 25:
+                return 2;
+            case 26:
+                return ((RoomBgStoreActivity) obj).e.size();
+            case 27:
+                int i3 = RoomContributionActivity.g;
+                return ((ArrayList) ((RoomContributionActivity) obj).e.getValue()).size();
+            case 28:
+                return ((ShareRoomTabDialog) obj).k.size();
+            default:
+                return ((ShareUserSelectTabDialog) obj).n.size();
+        }
+    }
+
+    public long getItemId(int i) {
+        int i2 = this.j;
+        Object obj = this.k;
+        switch (i2) {
+            case 11:
+                Object obj2 = ((DiscoverMainFragment) obj).g.get(i);
+                obj2.getClass();
+                return ((Number) obj2).longValue();
+            case 22:
+                Long lA0 = StringsKt.a0((String) ((LivePagerGameTabFragment) obj).d.get(i));
+                if (lA0 != null) {
+                    return lA0.longValue();
+                }
+                return 0L;
+            default:
+                return super.getItemId(i);
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ te(Fragment fragment, int i) {
+        super(fragment);
+        this.j = i;
+        this.k = fragment;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ te(Fragment fragment, a0 a0Var, zg7 zg7Var, int i) {
+        super(a0Var, zg7Var);
+        this.j = i;
+        this.k = fragment;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tf.java
+// ============================================================================
+package defpackage;
+
+import com.facebook.accountkit.ui.AccountKitActivity;
+import com.facebook.accountkit.ui.LoginFlowState;
+import com.facebook.accountkit.ui.g;
+import com.facebook.accountkit.ui.h;
+import com.facebook.accountkit.ui.v;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class tf implements r8c {
+    public final /* synthetic */ AccountKitActivity a;
+    public final /* synthetic */ v b;
+    public final /* synthetic */ qs9 c;
+    public final /* synthetic */ h d;
+
+    public tf(h hVar, AccountKitActivity accountKitActivity, v vVar, qs9 qs9Var) {
+        this.d = hVar;
+        this.a = accountKitActivity;
+        this.b = vVar;
+        this.c = qs9Var;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.RuntimeException */
+    @Override // defpackage.r8c
+    public final void a() throws RuntimeException {
+        this.a.o1(LoginFlowState.SENT_CODE, new g(this));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tg.java
+// ============================================================================
+package defpackage;
+
+import android.content.Context;
+import android.content.Intent;
+import android.os.Bundle;
+import android.util.Log;
+import androidx.fragment.app.a0;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import kotlin.Pair;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.b;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class tg extends lg {
+    public final /* synthetic */ int a;
+
+    public /* synthetic */ tg(int i) {
+        this.a = i;
+    }
+
+    @Override // defpackage.lg
+    public final Intent a(Context context, Object obj) {
+        Bundle bundleExtra;
+        switch (this.a) {
+            case 0:
+                String[] strArr = (String[]) obj;
+                strArr.getClass();
+                Intent intentPutExtra = new Intent("androidx.activity.result.contract.action.REQUEST_PERMISSIONS").putExtra("androidx.activity.result.contract.extra.PERMISSIONS", strArr);
+                intentPutExtra.getClass();
+                return intentPutExtra;
+            case 1:
+                Intent intent = (Intent) obj;
+                intent.getClass();
+                return intent;
+            case 2:
+                fj6 fj6Var = (fj6) obj;
+                fj6Var.getClass();
+                Intent intentPutExtra2 = new Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST").putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", fj6Var);
+                intentPutExtra2.getClass();
+                return intentPutExtra2;
+            default:
+                fj6 fj6VarH = (fj6) obj;
+                Intent intent2 = new Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST");
+                Intent fillInIntent = fj6VarH.getFillInIntent();
+                if (fillInIntent != null && (bundleExtra = fillInIntent.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) != null) {
+                    intent2.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundleExtra);
+                    fillInIntent.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+                    if (fillInIntent.getBooleanExtra("androidx.fragment.extra.ACTIVITY_OPTIONS_BUNDLE", false)) {
+                        sa1 sa1Var = new sa1(fj6VarH.getIntentSender());
+                        sa1Var.D((Intent) null);
+                        sa1Var.E(fj6VarH.getFlagsValues(), fj6VarH.getFlagsMask());
+                        fj6VarH = sa1Var.h();
+                    }
+                }
+                intent2.putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", fj6VarH);
+                if (a0.M(2)) {
+                    Log.v("FragmentManager", "CreateIntent created the following intent: " + intent2);
+                }
+                return intent2;
+        }
+    }
+
+    @Override // defpackage.lg
+    public chf b(Context context, Object obj) {
+        switch (this.a) {
+            case 0:
+                String[] strArr = (String[]) obj;
+                strArr.getClass();
+                if (strArr.length == 0) {
+                    return new chf(b.c());
+                }
+                for (String str : strArr) {
+                    if (nq.c(context, str) != 0) {
+                        return null;
+                    }
+                }
+                int iA = p38.a(strArr.length);
+                if (iA < 16) {
+                    iA = 16;
+                }
+                LinkedHashMap linkedHashMap = new LinkedHashMap(iA);
+                for (String str2 : strArr) {
+                    Pair pair = new Pair(str2, Boolean.TRUE);
+                    linkedHashMap.put(pair.getFirst(), pair.getSecond());
+                }
+                return new chf(linkedHashMap);
+            default:
+                return super.b(context, obj);
+        }
+    }
+
+    @Override // defpackage.lg
+    public final Object c(int i, Intent intent) {
+        switch (this.a) {
+            case 0:
+                if (i != -1) {
+                    return b.c();
+                }
+                if (intent == null) {
+                    return b.c();
+                }
+                String[] stringArrayExtra = intent.getStringArrayExtra("androidx.activity.result.contract.extra.PERMISSIONS");
+                int[] intArrayExtra = intent.getIntArrayExtra("androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS");
+                if (intArrayExtra == null || stringArrayExtra == null) {
+                    return b.c();
+                }
+                ArrayList arrayList = new ArrayList(intArrayExtra.length);
+                for (int i2 : intArrayExtra) {
+                    arrayList.add(Boolean.valueOf(i2 == 0));
+                }
+                return b.k(CollectionsKt.x0(n50.u(stringArrayExtra), arrayList));
+            case 1:
+                return new jg(i, intent);
+            case 2:
+                return new jg(i, intent);
+            default:
+                return new jg(i, intent);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/th.java
+// ============================================================================
+package defpackage;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import androidx.constraintlayout.widget.ConstraintLayout;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class th extends sh {
+    public static final SparseIntArray b;
+    public long a;
+
+    static {
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        b = sparseIntArray;
+        sparseIntArray.put(2131364942, 1);
+        sparseIntArray.put(2131365279, 2);
+        sparseIntArray.put(2131364730, 3);
+        sparseIntArray.put(2131365601, 4);
+        sparseIntArray.put(2131364489, 5);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public th(View view) {
+        super(view, 0, (Object) null);
+        Object[] objArrMapBindings = hbe.mapBindings((q23) null, view, 6, (cbe) null, b);
+        this.a = -1L;
+        ((ConstraintLayout) objArrMapBindings[0]).setTag((Object) null);
+        setRootTag(view);
+        invalidateAll();
+    }
+
+    public final void executeBindings() {
+        synchronized (this) {
+            this.a = 0L;
+        }
+    }
+
+    public final boolean hasPendingBindings() {
+        synchronized (this) {
+            try {
+                return this.a != 0;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void invalidateAll() {
+        synchronized (this) {
+            this.a = 1L;
+        }
+        requestRebind();
+    }
+
+    public final boolean onFieldChange(int i, Object obj, int i2) {
+        return false;
+    }
+
+    public final boolean setVariable(int i, Object obj) {
+        return true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/th5.java
+// ============================================================================
+package defpackage;
+
+import java.util.Iterator;
+import kotlin.Unit;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class th5 implements AutoCloseable {
+    public final Object a = new Object();
+    public final a40 b = new a40();
+    public boolean c;
+
+    public final void a(poa poaVar) {
+        poaVar.getClass();
+        synchronized (this.a) {
+            try {
+                if (this.c) {
+                    return;
+                }
+                Iterator it = this.b.iterator();
+                if (it.hasNext()) {
+                    if (it.next() != null) {
+                        throw new ClassCastException();
+                    }
+                    throw null;
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.ClassCastException */
+    public final void close() throws ClassCastException {
+        synchronized (this.a) {
+            if (this.c) {
+                return;
+            }
+            this.c = true;
+            Unit unit = Unit.a;
+            Iterator it = this.b.iterator();
+            if (it.hasNext()) {
+                throw ric.a(it);
+            }
+            this.b.clear();
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/ti.java
+// ============================================================================
+package defpackage;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.viewpager2.widget.ViewPager2;
+import com.wooya.mobile.ui.widget.magicindicator.MagicIndicator;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class ti implements y9e {
+    public final ConstraintLayout a;
+    public final AppCompatImageView b;
+    public final MagicIndicator c;
+    public final ViewPager2 d;
+
+    public ti(ConstraintLayout constraintLayout, AppCompatImageView appCompatImageView, MagicIndicator magicIndicator, ViewPager2 viewPager2) {
+        this.a = constraintLayout;
+        this.b = appCompatImageView;
+        this.c = magicIndicator;
+        this.d = viewPager2;
+    }
+
+    public static ti bind(View view) {
+        int i = 2131363379;
+        AppCompatImageView appCompatImageViewO = rja.o(2131363379, view);
+        if (appCompatImageViewO != null) {
+            i = 2131364051;
+            MagicIndicator magicIndicatorO = rja.o(2131364051, view);
+            if (magicIndicatorO != null) {
+                i = 2131364556;
+                if (rja.o(2131364556, view) != null) {
+                    i = 2131365839;
+                    ViewPager2 viewPager2O = rja.o(2131365839, view);
+                    if (viewPager2O != null) {
+                        return new ti((ConstraintLayout) view, appCompatImageViewO, magicIndicatorO, viewPager2O);
+                    }
+                }
+            }
+        }
+        eqc.i("Missing required view with ID: ".concat(view.getResources().getResourceName(i)));
+        return null;
+    }
+
+    public static ti inflate(LayoutInflater layoutInflater) {
+        return bind(layoutInflater.inflate(2131558535, (ViewGroup) null, false));
+    }
+
+    public final View getRoot() {
+        return this.a;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/ti1.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class ti1 {
+    public String a;
+    public gs0 b;
+    public hr5 c;
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tj.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract class tj {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tk.java
+// ============================================================================
+package defpackage;
+
+import android.content.Context;
+import android.os.Build;
+import android.os.Environment;
+import android.os.StatFs;
+import android.os.storage.StorageManager;
+import android.text.TextUtils;
+import android.text.format.Formatter;
+import com.netease.nim.uikit.NimUIKit;
+import com.netease.nimlib.c;
+import com.tongdaxing.xchat_core.auth.AccountInfo;
+import com.tongdaxing.xchat_core.auth.IAuthCore;
+import com.tongdaxing.xchat_core.manager.branch.BranchTrackManager;
+import com.tongdaxing.xchat_core.ninepatch.NinePatchBitmapLoader;
+import com.tongdaxing.xchat_core.utils.FirebaseStatisticManager;
+import com.tongdaxing.xchat_core.utils.adid.AdvIdUtils;
+import com.tongdaxing.xchat_framework.util.avd.SimulatorCheckUtil;
+import com.tongdaxing.xchat_framework.util.config.BasicConfig;
+import com.tongdaxing.xchat_framework.util.util.VersionUtil;
+import java.io.File;
+import java.util.Locale;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final /* synthetic */ class tk implements Runnable {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ Context b;
+
+    public /* synthetic */ tk(Context context, int i) {
+        this.a = i;
+        this.b = context;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.RuntimeException */
+    public final void run() throws RuntimeException {
+        boolean zEquals;
+        boolean zEquals2;
+        AccountInfo currentAccount;
+        int i = this.a;
+        Context context = this.b;
+        switch (i) {
+            case 0:
+                AdvIdUtils.initAdvId$lambda$0(context);
+                break;
+            case 1:
+                SimulatorCheckUtil.checkSimulatorEnv(context);
+                NinePatchBitmapLoader companion = NinePatchBitmapLoader.Companion.getInstance();
+                context.getClass();
+                companion.init(context);
+                IAuthCore iAuthCore = (IAuthCore) fo2.c(IAuthCore.class);
+                if (iAuthCore != null && (currentAccount = iAuthCore.getCurrentAccount()) != null) {
+                    long uid = currentAccount.getUid();
+                    BranchTrackManager.setIdentity(uid);
+                    FirebaseStatisticManager.setUserId(String.valueOf(uid));
+                    NimUIKit.setAccount(String.valueOf(uid));
+                }
+                ((ui3) ui3.b.getValue()).getClass();
+                Context appContext = BasicConfig.INSTANCE.getAppContext();
+                appContext.getClass();
+                int i2 = appContext.getResources().getDisplayMetrics().widthPixels;
+                int i3 = appContext.getResources().getDisplayMetrics().heightPixels;
+                try {
+                    zEquals = Environment.getExternalStorageState().equals("mounted");
+                } catch (Exception e) {
+                    e.printStackTrace();
+                    zEquals = false;
+                }
+                StorageManager storageManager = (StorageManager) appContext.getSystemService("storage");
+                CharSequence charSequence = null;
+                try {
+                    CharSequence[] charSequenceArr = (String[]) storageManager.getClass().getMethod("getVolumePaths", (Class[]) null).invoke(storageManager, (Object[]) null);
+                    if (charSequenceArr.length > 1) {
+                        charSequence = charSequenceArr[1];
+                    }
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+                try {
+                    zEquals2 = Environment.getExternalStorageState().equals("mounted");
+                } catch (Exception e3) {
+                    e3.printStackTrace();
+                    zEquals2 = false;
+                }
+                String str = "无外置SD卡";
+                if (zEquals2 && !TextUtils.isEmpty(charSequence) && charSequence != null) {
+                    try {
+                        StatFs statFs = new StatFs(new File(charSequence).getPath());
+                        long blockCountLong = statFs.getBlockCountLong();
+                        long blockSizeLong = statFs.getBlockSizeLong();
+                        str = "可用/总共：" + Formatter.formatFileSize(appContext, statFs.getAvailableBlocksLong() * blockSizeLong) + "/" + Formatter.formatFileSize(appContext, blockCountLong * blockSizeLong);
+                        break;
+                    } catch (Exception unused) {
+                    }
+                }
+                String language = Locale.getDefault().getLanguage();
+                String str2 = Build.SERIAL;
+                String str3 = Build.MODEL;
+                String str4 = Build.MANUFACTURER;
+                String str5 = Build.FINGERPRINT;
+                String str6 = Build.VERSION.RELEASE;
+                int i4 = Build.VERSION.SDK_INT;
+                String str7 = Build.TYPE;
+                String str8 = Build.USER;
+                String str9 = Build.PRODUCT;
+                String str10 = Build.ID;
+                String str11 = Build.DISPLAY;
+                String str12 = Build.HARDWARE;
+                String str13 = Build.DEVICE;
+                String str14 = Build.BOOTLOADER;
+                String str15 = Build.BOARD;
+                String str16 = Build.VERSION.CODENAME;
+                String localName = VersionUtil.getLocalName();
+                StringBuilder sbQ = ric.q(i2, i3, "\n               设备宽度: ", "\n               设备高度: ", "\n               是否有内置SD卡: ");
+                sbQ.append(zEquals);
+                sbQ.append("\n               SD卡 信息: ");
+                sbQ.append(str);
+                sbQ.append("\n               系统默认语言: ");
+                ric.C(sbQ, language, "\n               硬件序列号(设备名): ", str2, "\n               手机型号: ");
+                ric.C(sbQ, str3, "\n               生产厂商: ", str4, "\n               手机Fingerprint标识: ");
+                ric.C(sbQ, str5, "\n               Android 版本: ", str6, "\n               Android SDK版本: ");
+                sbQ.append(i4);
+                sbQ.append("\n               版本类型: ");
+                sbQ.append(str7);
+                sbQ.append("\n               用户名: ");
+                ric.C(sbQ, str8, "\n               产品名: ", str9, "\n               ID: ");
+                ric.C(sbQ, str10, "\n               显示ID: ", str11, "\n               硬件名: ");
+                ric.C(sbQ, str12, "\n               产品名: ", str13, "\n               Bootloader: ");
+                ric.C(sbQ, str14, "\n               主板名: ", str15, "\n               CodeName: ");
+                ric.C(sbQ, str16, "\n               appVersionName: ", localName, "\n               appVersionCode: ");
+                sbQ.append(str16);
+                sbQ.append("\n               ");
+                wt6.Y("DeviceInfoUtils", fdc.c(sbQ.toString()), 702);
+                break;
+            default:
+                c.d(context);
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tl.java
+// ============================================================================
+package defpackage;
+
+import android.content.Context;
+import android.content.DialogInterface;
+import android.graphics.drawable.Drawable;
+import android.view.ContextThemeWrapper;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
+import androidx.appcompat.app.AlertController$RecycleListView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public class tl {
+    public final ql a;
+    public final int b;
+
+    public tl(Context context, int i) {
+        this.a = new ql(new ContextThemeWrapper(context, ul.f(context, i)));
+        this.b = i;
+    }
+
+    public final void a() {
+        ql qlVar = this.a;
+        qlVar.f = qlVar.a.getText(2131954942);
+    }
+
+    public final void b(String str, DialogInterface.OnClickListener onClickListener) {
+        ql qlVar = this.a;
+        qlVar.i = str;
+        qlVar.j = onClickListener;
+    }
+
+    public final void c(String str, DialogInterface.OnClickListener onClickListener) {
+        ql qlVar = this.a;
+        qlVar.g = str;
+        qlVar.h = onClickListener;
+    }
+
+    public ul create() {
+        ql qlVar = this.a;
+        ul ulVar = new ul(qlVar.a, this.b);
+        View view = qlVar.e;
+        sl slVar = ulVar.g;
+        if (view != null) {
+            slVar.w = view;
+        } else {
+            CharSequence charSequence = qlVar.d;
+            if (charSequence != null) {
+                slVar.d = charSequence;
+                TextView textView = slVar.u;
+                if (textView != null) {
+                    textView.setText(charSequence);
+                }
+            }
+            Drawable drawable = qlVar.c;
+            if (drawable != null) {
+                slVar.s = drawable;
+                ImageView imageView = slVar.t;
+                if (imageView != null) {
+                    imageView.setVisibility(0);
+                    slVar.t.setImageDrawable(drawable);
+                }
+            }
+        }
+        CharSequence charSequence2 = qlVar.f;
+        if (charSequence2 != null) {
+            slVar.e = charSequence2;
+            TextView textView2 = slVar.v;
+            if (textView2 != null) {
+                textView2.setText(charSequence2);
+            }
+        }
+        CharSequence charSequence3 = qlVar.g;
+        if (charSequence3 != null) {
+            slVar.c(-1, charSequence3, qlVar.h);
+        }
+        CharSequence charSequence4 = qlVar.i;
+        if (charSequence4 != null) {
+            slVar.c(-2, charSequence4, qlVar.j);
+        }
+        if (qlVar.l != null) {
+            AlertController$RecycleListView alertController$RecycleListViewInflate = qlVar.b.inflate(slVar.A, (ViewGroup) null);
+            int i = qlVar.o ? slVar.B : slVar.C;
+            rl rlVar = qlVar.l;
+            if (rlVar == null) {
+                rlVar = new rl(qlVar.a, i);
+            }
+            slVar.x = rlVar;
+            slVar.y = qlVar.p;
+            if (qlVar.m != null) {
+                alertController$RecycleListViewInflate.setOnItemClickListener(new pl(0, qlVar, slVar));
+            }
+            if (qlVar.o) {
+                alertController$RecycleListViewInflate.setChoiceMode(1);
+            }
+            slVar.f = alertController$RecycleListViewInflate;
+        }
+        View view2 = qlVar.n;
+        if (view2 != null) {
+            slVar.g = view2;
+            slVar.h = false;
+        }
+        ulVar.setCancelable(true);
+        ulVar.setCanceledOnTouchOutside(true);
+        ulVar.setOnCancelListener((DialogInterface.OnCancelListener) null);
+        ulVar.setOnDismissListener((DialogInterface.OnDismissListener) null);
+        ic8 ic8Var = qlVar.k;
+        if (ic8Var != null) {
+            ulVar.setOnKeyListener(ic8Var);
+        }
+        return ulVar;
+    }
+
+    public Context getContext() {
+        return this.a.a;
+    }
+
+    public tl setNegativeButton(int i, DialogInterface.OnClickListener onClickListener) {
+        ql qlVar = this.a;
+        qlVar.i = qlVar.a.getText(i);
+        qlVar.j = onClickListener;
+        return this;
+    }
+
+    public tl setPositiveButton(int i, DialogInterface.OnClickListener onClickListener) {
+        ql qlVar = this.a;
+        qlVar.g = qlVar.a.getText(i);
+        qlVar.h = onClickListener;
+        return this;
+    }
+
+    public tl setTitle(CharSequence charSequence) {
+        this.a.d = charSequence;
+        return this;
+    }
+
+    public tl setView(View view) {
+        this.a.n = view;
+        return this;
+    }
+
+    public tl(Context context) {
+        this(context, ul.f(context, 0));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tm.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public interface tm {
+    void a();
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tn.java
+// ============================================================================
+package defpackage;
+
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.Region;
+import kotlin.Unit;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class tn implements fr1 {
+    public Canvas a = un.a;
+    public Rect b;
+    public Rect c;
+
+    @Override // defpackage.fr1
+    public final void a(float f, float f2) {
+        this.a.scale(f, f2);
+    }
+
+    @Override // defpackage.fr1
+    public final void b(float f, long j, lr lrVar) {
+        this.a.drawCircle(Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)), f, (Paint) lrVar.c);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.fr1
+    public final void c(qq qqVar, long j, long j2, long j3, long j4, lr lrVar) throws UnsupportedOperationException {
+        if (this.b == null) {
+            this.b = new Rect();
+            this.c = new Rect();
+        }
+        Canvas canvas = this.a;
+        Bitmap bitmapA = ryd.a(qqVar);
+        Rect rect = this.b;
+        rect.getClass();
+        int i = (int) (j >> 32);
+        rect.left = i;
+        int i2 = (int) (j & 4294967295L);
+        rect.top = i2;
+        rect.right = i + ((int) (j2 >> 32));
+        rect.bottom = i2 + ((int) (j2 & 4294967295L));
+        Unit unit = Unit.a;
+        Rect rect2 = this.c;
+        rect2.getClass();
+        int i3 = (int) (j3 >> 32);
+        rect2.left = i3;
+        int i4 = (int) (j3 & 4294967295L);
+        rect2.top = i4;
+        rect2.right = i3 + ((int) (j4 >> 32));
+        rect2.bottom = i4 + ((int) (j4 & 4294967295L));
+        canvas.drawBitmap(bitmapA, rect, rect2, (Paint) lrVar.c);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.fr1
+    public final void d(xn9 xn9Var, lr lrVar) throws UnsupportedOperationException {
+        Canvas canvas = this.a;
+        if (xn9Var instanceof rr) {
+            canvas.drawPath(((rr) xn9Var).e(), nt2.r(lrVar));
+        } else {
+            l10.o("Unable to obtain android.graphics.Path");
+        }
+    }
+
+    @Override // defpackage.fr1
+    public final void e(float f, float f2, float f3, float f4, float f5, float f6, lr lrVar) {
+        this.a.drawRoundRect(f, f2, f3, f4, f5, f6, (Paint) lrVar.c);
+    }
+
+    @Override // defpackage.fr1
+    public final void f(long j, long j2, lr lrVar) {
+        this.a.drawLine(Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)), Float.intBitsToFloat((int) (j2 >> 32)), Float.intBitsToFloat((int) (j2 & 4294967295L)), (Paint) lrVar.c);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.fr1
+    public final void g(xn9 xn9Var) throws UnsupportedOperationException {
+        Canvas canvas = this.a;
+        if (xn9Var instanceof rr) {
+            canvas.clipPath(((rr) xn9Var).e(), Region.Op.INTERSECT);
+        } else {
+            l10.o("Unable to obtain android.graphics.Path");
+        }
+    }
+
+    @Override // defpackage.fr1
+    public final void h(float f, float f2, float f3, float f4, int i) {
+        this.a.clipRect(f, f2, f3, f4, i == 0 ? Region.Op.DIFFERENCE : Region.Op.INTERSECT);
+    }
+
+    @Override // defpackage.fr1
+    public final void i(float f, float f2) {
+        this.a.translate(f, f2);
+    }
+
+    @Override // defpackage.fr1
+    public final void j(qq qqVar, long j, lr lrVar) {
+        this.a.drawBitmap(ryd.a(qqVar), Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)), (Paint) lrVar.c);
+    }
+
+    @Override // defpackage.fr1
+    public final void k() {
+        this.a.restore();
+    }
+
+    @Override // defpackage.fr1
+    public final void l(bia biaVar, lr lrVar) {
+        this.a.saveLayer(biaVar.a, biaVar.b, biaVar.c, biaVar.d, (Paint) lrVar.c, 31);
+    }
+
+    @Override // defpackage.fr1
+    public final void m() {
+        fb9.D(this.a, true);
+    }
+
+    @Override // defpackage.fr1
+    public final void n(float f) {
+        this.a.rotate(f);
+    }
+
+    @Override // defpackage.fr1
+    public final void o(float f, float f2, float f3, float f4, float f5, float f6, boolean z, lr lrVar) {
+        this.a.drawArc(f, f2, f3, f4, f5, f6, z, (Paint) lrVar.c);
+    }
+
+    @Override // defpackage.fr1
+    public final void p() {
+        this.a.save();
+    }
+
+    @Override // defpackage.fr1
+    public final void q() {
+        fb9.D(this.a, false);
+    }
+
+    @Override // defpackage.fr1
+    public final void r(float f, float f2, float f3, float f4, lr lrVar) {
+        this.a.drawRect(f, f2, f3, f4, nt2.r(lrVar));
+    }
+
+    @Override // defpackage.fr1
+    public final void s(float[] fArr) {
+        if (y00.I(fArr)) {
+            return;
+        }
+        Matrix matrix = new Matrix();
+        ml2.H(matrix, fArr);
+        this.a.concat(matrix);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/tnc.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public interface tnc {
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/ll"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_88ccb4_c5"
+    android:maxWidth="@dimen/dp_100">
+  <TextView
+      android:id="@id/tvUserInfo"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:padding="@dimen/dp_8"
+      android:maxWidth="@dimen/dp_100"
+      android:text="@string/user_info_card"
+      android:includeFontPadding="false"
+      android:drawablePadding="@dimen/dp_8"
+      android:drawableStart="@mipmap/ic_send_gift_user_info_enter2" />
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:background="@color/white"
+      android:layout_marginLeft="@dimen/dp_8"
+      android:layout_marginRight="@dimen/dp_8"
+      android:layout_marginHorizontal="@dimen/dp_8" />
+  <TextView
+      android:id="@id/tvKickOut"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:padding="@dimen/dp_8"
+      android:visibility="gone"
+      android:maxWidth="@dimen/dp_100"
+      android:text="@string/sud_ludo_user_more_kick"
+      android:drawablePadding="@dimen/dp_8"
+      android:drawableStart="@mipmap/ic_sud_ludu_game_dialog_user_more_kick" />
+  <TextView
+      android:id="@id/tvLeader"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:padding="@dimen/dp_8"
+      android:maxWidth="@dimen/dp_100"
+      android:text="@string/sud_ludo_user_more_leader"
+      android:includeFontPadding="false"
+      android:drawablePadding="@dimen/dp_8"
+      android:drawableStart="@mipmap/ic_sud_ludu_game_dialog_user_more_leader" />
+</LinearLayout>

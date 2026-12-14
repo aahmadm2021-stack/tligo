@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:tag="layout/dialog_party_room_pk_start_match_0">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_audo_room_pk_start_match_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:388"
+      app:layout_constraintTop_toBottomOf="@id/sp_top" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_audo_room_pk_mode_select_title"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:144"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_top"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:103"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.LtRImageView
+      android:id="@id/iv_back"
+      android:layout_width="@dimen/dp_36"
+      android:layout_height="@dimen/dp_36"
+      android:src="@mipmap/ic_audio_pk_room_back"
+      android:layout_marginStart="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="@id/sp_top"
+      app:layout_constraintStart_toStartOf="parent"
+      app:strokeColor="@null" />
+  <com.wooya.mobile.ui.widget.view.ShadowTextView
+      android:id="@id/tv_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_20"
+      android:textStyle="bold"
+      android:layout_marginTop="@dimen/dp_46"
+      android:text="@string/room_more_audio_pk_random_ing"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sp_top" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/svga"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+      app:layout_constraintDimensionRatio="750:736"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="72dp"
+      android:layout_height="72dp"
+      android:padding="2dp"
+      app:layout_constraintBottom_toBottomOf="@id/svga"
+      app:layout_constraintEnd_toEndOf="@id/svga"
+      app:layout_constraintStart_toStartOf="@id/svga"
+      app:layout_constraintTop_toTopOf="@id/svga"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffffff90"
+      app:strokeWidth="@dimen/dp_2" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_time"
+      android:layout_width="@dimen/dp_81"
+      android:layout_height="@dimen/dp_27"
+      android:textSize="20sp"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/dp_54"
+      android:text="5:00"
+      android:includeFontPadding="false"
+      app:angle="TOP_BOTTOM"
+      app:d_radius="@dimen/dp_14"
+      app:drawableType="gradient"
+      app:endColor="#fff65600"
+      app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+      app:layout_constraintStart_toStartOf="@id/iv_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar"
+      app:startColor="#fffefea5" />
+  <TextView
+      android:id="@id/iv_cancel"
+      android:layout_width="@dimen/dp_150"
+      android:layout_height="@dimen/dp_46"
+      android:textSize="15sp"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:background="@mipmap/ic_audo_room_pk_bt_bg1"
+      android:layout_marginBottom="@dimen/dp_32"
+      android:text="@string/cancel"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

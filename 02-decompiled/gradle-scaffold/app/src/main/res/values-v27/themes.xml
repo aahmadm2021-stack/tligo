@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes extracted from resources.arsc (values-v27: 4 entries) -->
+<resources>
+  <style name="Base.Theme.SplashScreen" parent="Base.v27.Theme.SplashScreen">
+  </style>
+  <style name="Base.Theme.SplashScreen.Light" parent="Base.v27.Theme.SplashScreen.Light">
+  </style>
+  <style name="Base.v27.Theme.SplashScreen" parent="Base.v21.Theme.SplashScreen">
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+  </style>
+  <style name="Base.v27.Theme.SplashScreen.Light" parent="Base.v21.Theme.SplashScreen.Light">
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+  </style>
+</resources>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <ConstraintSet android:id="@id/start">
+    <Constraint
+        android:id="@id/ivIndicator"
+        android:layout_width="@dimen/dp_170"
+        android:layout_height="@dimen/dp_40"
+        android:src="@mipmap/ic_cb_gift_tab_select_bg1"
+        android:scaleType="fillCenter"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="0dp"
+        app:altSrc="@mipmap/ic_cb_gift_tab_select_bg2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+      <CustomAttribute app:attributeName="crossfade" app:customFloatValue="0" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvTab1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#ffffffff"
+        android:text="@string/cb_gift_tab1"
+        app:layout_constraintBottom_toTopOf="@id/tvUnlock1"
+        app:layout_constraintEnd_toEndOf="@id/glCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffffffff" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvUnlock1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffffffff"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/glCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTab1">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffffffff" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvTab2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#ffb3b3b3"
+        android:text="@string/cb_gift_tab2"
+        app:layout_constraintBottom_toTopOf="@id/tvUnlock2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/glCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffb3b3b3" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvUnlock2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffcccccc"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/glCenter"
+        app:layout_constraintTop_toBottomOf="@id/tvTab2">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffcccccc" />
+    </Constraint>
+  </ConstraintSet>
+  <ConstraintSet android:id="@id/end">
+    <Constraint
+        android:id="@id/ivIndicator"
+        android:layout_width="@dimen/dp_170"
+        android:layout_height="@dimen/dp_40"
+        android:src="@mipmap/ic_cb_gift_tab_select_bg1"
+        android:scaleType="fillCenter"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="2dp"
+        app:altSrc="@mipmap/ic_cb_gift_tab_select_bg2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+      <CustomAttribute app:attributeName="crossfade" app:customFloatValue="1" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvTab1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#ffb3b3b3"
+        android:text="@string/cb_gift_tab1"
+        app:layout_constraintBottom_toTopOf="@id/tvUnlock1"
+        app:layout_constraintEnd_toEndOf="@id/glCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffb3b3b3" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvUnlock1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffcccccc"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/glCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTab1">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffcccccc" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvTab2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#ffffffff"
+        android:text="@string/cb_gift_tab2"
+        app:layout_constraintBottom_toTopOf="@id/tvUnlock2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/glCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffffffff" />
+    </Constraint>
+    <Constraint
+        android:id="@id/tvUnlock2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffffffff"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/glCenter"
+        app:layout_constraintTop_toBottomOf="@id/tvTab2">
+      <CustomAttribute app:attributeName="textColor" app:customColorValue="#ffffffff" />
+    </Constraint>
+  </ConstraintSet>
+  <Transition app:constraintSetEnd="@id/end" app:constraintSetStart="@id/start" />
+</MotionScene>

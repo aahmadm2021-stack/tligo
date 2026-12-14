@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_275"
+    android:layout_height="@dimen/dp_210"
+    android:layout_gravity="center_horizontal"
+    android:visibility="gone">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:tag="layout/layout_lucky_gift_mini_view_0"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/svga"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:tag="layout/layout_lucky_gift_mini_view_1"
+      app:clearsAfterDetached="true"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_get"
+      android:layout_width="@dimen/dp_80"
+      android:layout_height="@dimen/dp_20"
+      android:tag="layout/layout_lucky_gift_mini_view_2"
+      android:layout_marginBottom="@dimen/dp_5"
+      android:src="@mipmap/ic_lucky_gift_get"
+      android:layout_above="@id/tv_low_output_gold"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toTopOf="@id/tv_low_output_gold"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_low_output_gold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_18"
+      android:textStyle="bold"
+      android:textColor="@color/color_ffffee45"
+      android:tag="layout/layout_lucky_gift_mini_view_3"
+      android:layout_marginBottom="@dimen/dp_72"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_low_proportion"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textStyle="bold"
+      android:textColor="@color/color_ff0e00b5"
+      android:gravity="center"
+      android:tag="layout/layout_lucky_gift_mini_view_4"
+      android:layout_marginLeft="@dimen/dp_65"
+      android:layout_marginRight="@dimen/dp_65"
+      android:layout_marginBottom="@dimen/dp_45"
+      android:text="@string/congratulations_on_getting"
+      android:textDirection="locale"
+      android:layout_marginHorizontal="@dimen/dp_65"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_low_proportion1"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textStyle="bold"
+      android:textColor="@color/color_ff0e00b5"
+      android:gravity="center"
+      android:tag="layout/layout_lucky_gift_mini_view_5"
+      android:layout_marginLeft="@dimen/dp_65"
+      android:layout_marginRight="@dimen/dp_65"
+      android:textDirection="locale"
+      android:layout_marginHorizontal="@dimen/dp_65"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_low_proportion" />
+</merge>

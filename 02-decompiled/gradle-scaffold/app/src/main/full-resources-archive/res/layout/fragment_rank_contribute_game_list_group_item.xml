@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/srl_base_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/fragment_rank_contribute_game_list_group_item_0">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@color/transparent">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_countdown"
+        android:layout_width="@dimen/dp_300"
+        android:layout_height="@dimen/dp_18"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/dp_6"
+        android:includeFontPadding="false"
+        android:textDirection="locale"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_base_list"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:orientation="vertical"
+        android:scrollbars="0x0"
+        android:layout_marginTop="@dimen/dp_6"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_countdown" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>

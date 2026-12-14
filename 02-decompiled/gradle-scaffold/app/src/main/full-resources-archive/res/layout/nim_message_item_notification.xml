@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/message_item_notification_label"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff999999"
+      android:gravity="center"
+      android:paddingLeft="16dp"
+      android:paddingTop="@dimen/dp_15"
+      android:paddingRight="16dp"
+      android:paddingBottom="@dimen/dp_15"
+      android:layout_marginLeft="26dp"
+      android:layout_marginRight="26dp"
+      android:textDirection="locale"
+      android:layout_marginHorizontal="26dp"
+      android:paddingHorizontal="16dp"
+      android:paddingVertical="@dimen/dp_15"
+      app:d_radius="@dimen/dp_16"
+      app:drawableType="shape"
+      app:solidColor="#ffeeeeee" />
+</merge>

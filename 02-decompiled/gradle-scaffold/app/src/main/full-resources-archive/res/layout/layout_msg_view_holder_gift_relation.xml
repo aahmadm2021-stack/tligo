@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="301dp"
+    android:layout_height="254dp"
+    android:layout_gravity="center"
+    android:clipChildren="false">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:src="@mipmap/ic_msg_gift_relation_friend_bg"
+      android:scaleType="fillCenter" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_container"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+    <com.netease.nim.uikit.team.ui.SquareImageView
+        android:id="@id/iv_left_avatar"
+        android:layout_width="49dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="24dp"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="45dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.netease.nim.uikit.team.ui.SquareImageView
+        android:id="@id/iv_right_avatar"
+        android:layout_width="49dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="24dp"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="45dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_medal"
+        android:layout_width="31dp"
+        android:layout_height="31dp"
+        android:layout_marginTop="33dp"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_left_name"
+        android:layout_width="96dp"
+        android:layout_height="12dp"
+        android:textSize="10sp"
+        android:textColor="#ff48ace1"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_marginTop="4dp"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_marginStart="25dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_left_avatar" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_right_name"
+        android:layout_width="96dp"
+        android:layout_height="12dp"
+        android:textSize="10sp"
+        android:textColor="#ff48ace1"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_marginTop="4dp"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_marginEnd="25dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_right_avatar" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_gift"
+        android:layout_width="71dp"
+        android:layout_height="71dp"
+        android:layout_marginTop="40dp"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_left_avatar" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_desc"
+        android:layout_width="269dp"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ff1d279f"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_gift" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

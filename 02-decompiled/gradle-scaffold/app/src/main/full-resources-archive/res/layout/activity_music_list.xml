@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:barBackColor="@color/transparent"
+      app:hasLine="true"
+      app:hasRightImg="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftImgRes="@drawable/arrow_left_black"
+      app:lineColor="@color/white_alpha_10"
+      app:rightImageState="visible"
+      app:title="@string/music"
+      app:titleColor="@color/color_333333"
+      app:titleSize="@dimen/dp_18" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:orientation="vertical"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:overScrollMode="never" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btUpload"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_50"
+      android:textSize="@dimen/sp_14"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:visibility="gone"
+      android:layout_marginLeft="@dimen/dp_30"
+      android:layout_marginRight="@dimen/dp_30"
+      android:layout_marginBottom="@dimen/dp_54"
+      android:text="@string/upload_music"
+      android:layout_marginHorizontal="@dimen/dp_30"
+      app:d_radius="@dimen/dp_25"
+      app:drawableType="gradient"
+      app:endColor="#fffe525e"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:startColor="#fffb7154" />
+</androidx.constraintlayout.widget.ConstraintLayout>

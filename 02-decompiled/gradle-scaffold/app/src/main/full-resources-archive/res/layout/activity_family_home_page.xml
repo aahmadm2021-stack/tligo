@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+    <com.tongdaxing.xchat_core.view.OnlineImageView
+        android:id="@id/ivBg"
+        android:layout_width="match_parent"
+        android:layout_height="265dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="parent"
+        app:oiv_id="@string/ic_family_home_bg" />
+    <com.zhpan.bannerview.BannerViewPager
+        android:id="@id/banner"
+        android:layout_width="match_parent"
+        android:layout_height="265dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="139dp"
+        app:angle="TOP_BOTTOM"
+        app:drawableType="gradient"
+        app:endColor="#cc000000"
+        app:layout_constraintBottom_toBottomOf="@id/vLine1"
+        app:startColor="#01000000" />
+    <com.tongdaxing.erban.libcommon.common.widget.StatusbarView
+        android:id="@id/sbv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_back"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:padding="@dimen/dp_12"
+        android:src="@mipmap/ic_title_back_arrow_white"
+        android:tint="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sbv"
+        app:tint="@color/white" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivReport"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:padding="@dimen/dp_12"
+        android:visibility="gone"
+        android:src="@drawable/ic_dynamic_report"
+        android:tint="@color/white"
+        app:layout_constraintEnd_toStartOf="@id/ivShare"
+        app:layout_constraintTop_toBottomOf="@id/sbv"
+        app:tint="@color/white" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivShare"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:padding="@dimen/dp_7"
+        android:src="@drawable/ic_family_team_chat_share"
+        android:contentDescription="@null"
+        android:layout_marginEnd="@dimen/dp_7"
+        app:layout_constraintEnd_toStartOf="@id/ivMore"
+        app:layout_constraintTop_toBottomOf="@id/sbv" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivMore"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:padding="@dimen/dp_12"
+        android:visibility="gone"
+        android:src="@drawable/ic_family_team_chat_more"
+        android:tint="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sbv"
+        app:tint="@color/white" />
+    <View
+        android:id="@id/vLine1"
+        android:layout_width="match_parent"
+        android:layout_height="2.5dp"
+        android:background="#ffe5cf8b"
+        android:layout_marginTop="175dp"
+        app:layout_constraintTop_toBottomOf="@id/iv_back" />
+    <View
+        android:id="@id/vLine2"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="#ffe5cf8b"
+        app:layout_constraintTop_toBottomOf="@id/vLine1" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:drawableType="shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/vLine1"
+        app:solidColor="@color/white" />
+    <com.wooya.mobile.ui.family.view.FamilyLogoView
+        android:id="@id/ivHead"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="@dimen/dp_40"
+        android:layout_marginStart="@dimen/dp_26"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_back" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivHeadwear"
+        android:layout_width="122dp"
+        android:layout_height="122dp"
+        android:scaleType="fillCenter"
+        app:layout_constraintBottom_toBottomOf="@id/ivHead"
+        app:layout_constraintEnd_toEndOf="@id/ivHead"
+        app:layout_constraintStart_toStartOf="@id/ivHead"
+        app:layout_constraintTop_toTopOf="@id/ivHead" />
+    <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+        android:id="@id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:maxWidth="200dp"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/dp_36"
+        app:layout_constraintStart_toEndOf="@id/ivHead"
+        app:layout_constraintTop_toTopOf="@id/ivHead" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivCountry"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_18"
+        app:layout_constraintBottom_toBottomOf="@id/tvId"
+        app:layout_constraintStart_toStartOf="@id/tvName"
+        app:layout_constraintTop_toTopOf="@id/tvId" />
+    <TextView
+        android:id="@id/tvId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="4dp"
+        android:alpha="0.5"
+        android:layout_marginStart="@dimen/dp_6"
+        app:layout_constraintStart_toEndOf="@id/ivCountry"
+        app:layout_constraintTop_toBottomOf="@id/tvName" />
+    <TextView
+        android:id="@id/tvNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffcccccc"
+        android:layout_marginTop="4dp"
+        android:drawablePadding="4dp"
+        android:drawableTint="#ffcccccc"
+        app:drawableStartCompat="@mipmap/ic_family_card_peple"
+        app:layout_constraintStart_toStartOf="@id/tvName"
+        app:layout_constraintTop_toBottomOf="@id/tvId" />
+    <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+        android:id="@id/magicIndicator"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/vLine1" />
+    <com.wooya.mobile.ui.family.view.FamilyLevelCardView
+        android:id="@id/familyCardView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_back" />
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@id/vp"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:layout_marginBottom="@dimen/sp_12"
+        app:layout_constraintBottom_toBottomOf="@id/bBottom"
+        app:layout_constraintTop_toBottomOf="@id/magicIndicator" />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@id/bBottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:barrierDirection="top"
+        app:constraint_referenced_ids="btConfim,btInvate,llChat" />
+    <LinearLayout
+        android:id="@id/llChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/dp_24"
+        app:layout_constraintBottom_toBottomOf="parent">
+      <com.wooya.mobile.ui.widget.view.StartIconTextView
+          android:id="@id/btChat"
+          android:layout_width="118dp"
+          android:layout_height="46dp"
+          android:gravity="center"
+          android:background="@mipmap/ic_family_home_bt_chat"
+          android:paddingLeft="@dimen/dp_14"
+          android:paddingRight="@dimen/dp_14"
+          android:paddingHorizontal="@dimen/dp_14"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent"
+          app:sitv_icon="@mipmap/ic_family_home_bt_chat_start"
+          app:sitv_icon_margin="@dimen/dp_7"
+          app:sitv_icon_size="@dimen/dp_22"
+          app:sitv_text="@string/family_group_chat"
+          app:sitv_text_color="@color/white"
+          app:sitv_text_size="@dimen/sp_12" />
+      <com.wooya.mobile.ui.widget.view.StartIconTextView
+          android:id="@id/btMission"
+          android:layout_width="118dp"
+          android:layout_height="46dp"
+          android:gravity="center"
+          android:background="@mipmap/ic_family_home_bt_mission"
+          android:paddingLeft="@dimen/dp_14"
+          android:paddingRight="@dimen/dp_14"
+          android:layout_marginStart="50dp"
+          android:paddingHorizontal="@dimen/dp_14"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent"
+          app:sitv_icon="@mipmap/ic_family_home_bt_mission_start"
+          app:sitv_icon_margin="@dimen/dp_7"
+          app:sitv_icon_size="@dimen/dp_22"
+          app:sitv_text="@string/family_mission"
+          app:sitv_text_color="@color/white"
+          app:sitv_text_size="@dimen/sp_12" />
+    </LinearLayout>
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/btConfim"
+        android:layout_width="323dp"
+        android:layout_height="46dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/dp_22"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:solidColor="#33000000" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/btInvate"
+        android:layout_width="323dp"
+        android:layout_height="46dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/dp_22"
+        android:text="@string/family_invite_member"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:solidColor="#ffff5e54" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl2"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+    <com.tongdaxing.erban.libcommon.common.widget.StatusbarView
+        android:id="@id/sbv2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.tongdaxing.xchat_core.view.OnlineImageView
+        android:id="@id/iv_ban"
+        android:layout_width="match_parent"
+        android:layout_height="83dp"
+        android:visibility="gone"
+        android:layout_marginTop="125dp"
+        app:layout_constraintTop_toBottomOf="@id/sbv2"
+        app:oiv_id="@string/ic_family_ban" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/btBanOp"
+        android:layout_width="323dp"
+        android:layout_height="46dp"
+        android:textColor="#fffe525e"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/dp_22"
+        android:text="@string/family_exit"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:solidColor="@color/white"
+        app:strikeColor="#fffe525e"
+        app:strikeWidth="1dp" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

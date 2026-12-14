@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_container"
+    android:layout_width="242dp"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="@dimen/dp_12">
+  <com.netease.nim.uikit.common.ui.widget.MarqueeTextView
+      android:id="@id/tv_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff333333"
+      android:ellipsize="end"
+      android:layout_marginLeft="@dimen/dp_16"
+      android:layout_marginRight="@dimen/dp_16"
+      android:lines="1"
+      android:layout_marginHorizontal="@dimen/dp_16" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/bt"
+      android:layout_width="match_parent"
+      android:layout_height="32dp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/dp_18"
+      android:text="@string/see"
+      app:d_radius="@dimen/dp_16"
+      app:drawableType="gradient"
+      app:endColor="#ffff5284"
+      app:startColor="#ffff7e73" />
+</LinearLayout>

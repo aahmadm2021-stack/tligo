@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ConstraintSet xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/transition_audio_mic_empty">
+  <Constraint
+      android:id="@id/amv0"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv1"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv2"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv3"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv4"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv5"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv6"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv7"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv8"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv9"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv10"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv11"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv12"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv13"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv14"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv15"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv16"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv17"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv18"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv19"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv20"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv21"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv22"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv23"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv24"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv25"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv26"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv27"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv28"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv29"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv30"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+</ConstraintSet>

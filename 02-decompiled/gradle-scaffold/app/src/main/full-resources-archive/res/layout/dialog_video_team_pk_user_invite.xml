@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:tag="layout/dialog_video_team_pk_user_invite_0">
+  <FrameLayout
+      android:id="@id/fl_bg"
+      android:layout_width="@dimen/dp_315"
+      android:layout_height="323dp"
+      android:layout_marginTop="@dimen/dp_83"
+      app:d_radius="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@mipmap/ic_pks_dialog_bg2" />
+  </FrameLayout>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="@dimen/dp_375"
+      android:layout_height="145dp"
+      android:src="@mipmap/ic_pks_enter_title"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/leftAvatar1"
+      android:layout_width="46dp"
+      android:layout_height="46dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="@dimen/dp_51"
+      android:layout_marginStart="@dimen/dp_63"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffef5352"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/leftAvatar2"
+      android:layout_width="30dp"
+      android:layout_height="30dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="@dimen/dp_51"
+      android:layout_marginStart="@dimen/dp_24"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffef5352"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/leftAvatar3"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="87dp"
+      android:layout_marginStart="@dimen/dp_29"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffef5352"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/leftAvatar4"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="105dp"
+      android:layout_marginStart="@dimen/dp_65"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffef5352"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/rightAvatar1"
+      android:layout_width="46dp"
+      android:layout_height="46dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="@dimen/dp_65"
+      android:layout_marginEnd="@dimen/dp_63"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ff598ff5"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/rightAvatar2"
+      android:layout_width="30dp"
+      android:layout_height="30dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="@dimen/dp_66"
+      android:layout_marginEnd="@dimen/dp_24"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ff598ff5"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/rightAvatar3"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="101dp"
+      android:layout_marginEnd="@dimen/dp_29"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ff598ff5"
+      app:strokeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/rightAvatar4"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginTop="119dp"
+      android:layout_marginEnd="@dimen/dp_65"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="@id/fl_bg"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ff598ff5"
+      app:strokeWidth="1dp" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="@dimen/dp_13"
+      android:layout_height="@dimen/dp_13"
+      android:src="@mipmap/ic_pks_team_red_captain2"
+      app:layout_constraintBottom_toBottomOf="@id/leftAvatar1"
+      app:layout_constraintEnd_toEndOf="@id/leftAvatar1" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="@dimen/dp_13"
+      android:layout_height="@dimen/dp_13"
+      android:src="@mipmap/ic_pks_team_blue_captain2"
+      app:layout_constraintBottom_toBottomOf="@id/rightAvatar1"
+      app:layout_constraintStart_toStartOf="@id/rightAvatar1" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/clBody"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:paddingBottom="@dimen/dp_20"
+      android:layout_marginTop="@dimen/dp_73"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="parent">
+    <TextView
+        android:id="@id/tv_tip"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_14"
+        android:textColor="#fffdae01"
+        android:gravity="center_horizontal"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="174dp"
+        android:layout_marginRight="@dimen/dp_16"
+        android:text="@string/pks_time"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_tip2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_14"
+        android:textColor="#ffffff90"
+        android:gravity="center_horizontal"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_6"
+        android:layout_marginRight="@dimen/dp_16"
+        android:text="@string/pks_invite_tip2"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_tip" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/bt_cancel"
+      android:layout_width="89dp"
+      android:layout_height="32dp"
+      android:textSize="@dimen/dp_12"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:background="@mipmap/ic_audo_room_dialog_bt1"
+      android:layout_marginBottom="@dimen/dp_31"
+      android:text="@string/reject"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/bt_ok"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toBottomOf="@id/clBody" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/bt_ok"
+      android:layout_width="89dp"
+      android:layout_height="32dp"
+      android:textSize="@dimen/dp_12"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:background="@mipmap/ic_audo_room_dialog_bt2"
+      android:text="@string/agree"
+      app:layout_constraintBottom_toBottomOf="@id/bt_cancel"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintStart_toEndOf="@id/bt_cancel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

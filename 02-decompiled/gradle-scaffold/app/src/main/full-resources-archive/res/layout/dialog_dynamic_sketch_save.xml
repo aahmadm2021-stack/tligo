@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:tag="layout/dialog_dynamic_sketch_save_0"
+    android:elevation="0dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/dp_16"
+    app:cardElevation="0dp">
+  <LinearLayout
+      android:layout_width="@dimen/dp_315"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:orientation="vertical">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#ff3a3a3a"
+        android:layout_marginTop="@dimen/dp_18"
+        android:text="@string/dynamic_sketch_save_tip1" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#ff494949"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_8"
+        android:layout_marginRight="@dimen/dp_12"
+        android:text="@string/dynamic_sketch_save_tip2"
+        android:layout_marginHorizontal="@dimen/dp_12" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/bt_save"
+        android:layout_width="@dimen/dp_240"
+        android:layout_height="46dp"
+        android:textSize="15sp"
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/dp_32"
+        android:text="@string/save_and_exit"
+        app:angle="LEFT_RIGHT"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="gradient"
+        app:endColor="#fff52863"
+        app:startColor="#ffff6d51" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/bt_exit"
+        android:layout_width="@dimen/dp_240"
+        android:layout_height="46dp"
+        android:textSize="15sp"
+        android:textColor="#ffc0bfbf"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/dp_24"
+        android:layout_marginBottom="@dimen/dp_26"
+        android:text="@string/not_save_and_exit"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="shape"
+        app:solidColor="#fff7f2f2" />
+  </LinearLayout>
+</androidx.cardview.widget.CardView>

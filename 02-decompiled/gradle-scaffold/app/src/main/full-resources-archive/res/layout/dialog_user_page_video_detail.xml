@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+  <androidx.cardview.widget.CardView
+      android:id="@id/cvVideo"
+      android:layout_width="315dp"
+      android:layout_height="376dp"
+      android:elevation="0dp"
+      app:cardCornerRadius="@dimen/dp_16"
+      app:cardElevation="0dp"
+      app:cardUseCompatPadding="false"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:d_radius="@dimen/dp_16">
+      <androidx.media3.ui.PlayerView
+          android:id="@id/playerView"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          app:surface_type="texture_view" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/ivLogo"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scaleType="centerCrop" />
+    </FrameLayout>
+  </androidx.cardview.widget.CardView>
+  <com.google.android.material.progressindicator.LinearProgressIndicator
+      android:id="@id/progressBar"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_4"
+      android:layout_marginLeft="@dimen/dp_16"
+      android:layout_marginRight="@dimen/dp_16"
+      android:layout_marginBottom="14dp"
+      android:indeterminate="false"
+      android:layout_marginHorizontal="@dimen/dp_16"
+      app:indicatorColor="#ffff5e54"
+      app:indicatorDirectionLinear="startToEnd"
+      app:layout_constraintBottom_toBottomOf="@id/cvVideo"
+      app:layout_constraintEnd_toEndOf="@id/cvVideo"
+      app:layout_constraintStart_toStartOf="@id/cvVideo"
+      app:trackColor="#80ffffff"
+      app:trackCornerRadius="2dp"
+      app:trackThickness="@dimen/dp_4" />
+  <com.wooya.mobile.ui.widget.view.VideoLoadingBottomView
+      android:id="@id/loadingView"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_2"
+      android:visibility="gone"
+      android:layout_marginLeft="@dimen/dp_16"
+      android:layout_marginRight="@dimen/dp_16"
+      android:indeterminate="false"
+      android:layout_marginHorizontal="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="@id/cvVideo"
+      app:layout_constraintEnd_toEndOf="@id/cvVideo"
+      app:layout_constraintStart_toStartOf="@id/cvVideo" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivState"
+      android:layout_width="@dimen/dp_67"
+      android:layout_height="@dimen/dp_67"
+      android:src="@mipmap/ic_user_video_play"
+      app:layout_constraintBottom_toBottomOf="@id/cvVideo"
+      app:layout_constraintEnd_toEndOf="@id/cvVideo"
+      app:layout_constraintStart_toStartOf="@id/cvVideo"
+      app:layout_constraintTop_toTopOf="@id/cvVideo" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivClose"
+      android:layout_width="51dp"
+      android:layout_height="51dp"
+      android:padding="@dimen/dp_8"
+      android:src="@mipmap/ic_user_video_close"
+      app:layout_constraintEnd_toEndOf="@id/cvVideo"
+      app:layout_constraintTop_toTopOf="@id/cvVideo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

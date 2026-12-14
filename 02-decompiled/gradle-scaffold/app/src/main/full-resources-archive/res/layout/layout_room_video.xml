@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.tongdaxing.erban.libcommon.common.widget.StatusbarView
+      android:id="@id/statusbar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spHeader"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/team_pk_head_height"
+      app:layout_constraintTop_toBottomOf="@id/statusbar" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spBodyCenter"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="8:6"
+      app:layout_constraintTop_toBottomOf="@id/statusbar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain1"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain2"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/spHeader" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain2"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="@dimen/dp_1"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain5"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain1"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain1" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain5"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="@dimen/dp_1"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain6"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain2"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain1" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain6"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="@dimen/dp_1"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain5"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain1" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain3"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/dp_1"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain4"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/spVideoMain1" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain4"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="1dp"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain7"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain3"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain3" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain7"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="1dp"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toStartOf="@id/spVideoMain8"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain4"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain3" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spVideoMain8"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginStart="1dp"
+      app:layout_constraintDimensionRatio="2:3"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/spVideoMain7"
+      app:layout_constraintTop_toTopOf="@id/spVideoMain3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

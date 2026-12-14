@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/ivBg"
+      android:layout_width="match_parent"
+      android:layout_height="189dp"
+      android:src="@mipmap/ic_dynamic_topic_bg2"
+      android:scaleType="fillCenter"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusbarView
+      android:id="@id/sbv"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/iv_back"
+      android:layout_width="@dimen/dp_44"
+      android:layout_height="@dimen/dp_44"
+      android:padding="@dimen/dp_12"
+      android:src="@mipmap/ic_title_back_arrow_white"
+      android:tint="@color/black"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv"
+      app:tint="@color/color_black_ff333333" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivHelp"
+      android:layout_width="@dimen/dp_44"
+      android:layout_height="@dimen/dp_44"
+      android:padding="@dimen/dp_7"
+      android:src="@mipmap/ic_dynamic_hot_help_bt"
+      android:tint="@color/black"
+      android:layout_marginEnd="@dimen/dp_7"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv"
+      app:tint="@color/color_black_ff333333" />
+  <TextView
+      android:id="@id/tvTopic1"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_32"
+      android:textStyle="bold"
+      android:textColor="#ff4472f5"
+      android:layout_marginTop="@dimen/dp_18"
+      android:text="@string/hot_room"
+      android:lines="1"
+      android:layout_marginStart="@dimen/dp_16"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_back" />
+  <TextView
+      android:id="@id/tvTopic2"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_32"
+      android:textStyle="bold"
+      android:textColor="#ff333333"
+      android:text="@string/dynamic_club"
+      android:lines="1"
+      android:layout_marginStart="8dp"
+      app:layout_constraintBottom_toBottomOf="@id/tvTopic1"
+      app:layout_constraintStart_toEndOf="@id/tvTopic1"
+      app:layout_constraintTop_toTopOf="@id/tvTopic1" />
+  &gt;
+  <TextView
+      android:id="@id/tvTopic3"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_14"
+      android:textColor="#ffaeaccf"
+      android:text="@string/dynamic_club_hot_tip"
+      app:layout_constraintStart_toStartOf="@id/tvTopic1"
+      app:layout_constraintTop_toBottomOf="@id/tvTopic1" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:id="@id/sl"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:orientation="vertical"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/ivBg">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:overScrollMode="never" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

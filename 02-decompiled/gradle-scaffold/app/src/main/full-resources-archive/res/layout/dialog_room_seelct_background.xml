@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="460dp"
+      android:orientation="vertical">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:drawableType="shape"
+        app:leftTopRadius="@dimen/dp_16"
+        app:rightTopRadius="@dimen/dp_16"
+        app:solidColor="@color/white" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_back"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:padding="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_10"
+        android:src="@drawable/uilib_arrow_left"
+        android:tint="@color/color_333333"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_20"
+        android:textColor="@color/color_333333"
+        android:text="@string/room_bg"
+        app:layout_constraintBottom_toBottomOf="@id/iv_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_back" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/tv_custom"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:padding="@dimen/dp_12"
+        android:src="@mipmap/ic_room_bg_select_custom"
+        app:layout_constraintBottom_toBottomOf="@id/iv_back"
+        app:layout_constraintStart_toEndOf="@id/iv_back"
+        app:layout_constraintTop_toTopOf="@id/iv_back" />
+    <TextView
+        android:id="@id/bt_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_14"
+        android:textColor="#ffff495c"
+        android:padding="@dimen/dp_12"
+        android:text="@string/save"
+        android:layout_marginEnd="@dimen/dp_12"
+        app:layout_constraintBottom_toBottomOf="@id/iv_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_back" />
+    <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_back">
+      <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+          android:id="@id/srl_base_refresh"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/rv_base_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/dp_6"
+            android:overScrollMode="never" />
+      </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+    </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

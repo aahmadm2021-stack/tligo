@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:tag="layout/dialog_store_product_detail_0">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="319dp"
+      android:layout_height="480dp"
+      android:layout_marginLeft="@dimen/dp_28"
+      android:layout_marginRight="@dimen/dp_28"
+      android:layout_marginHorizontal="@dimen/dp_28"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_iv"
+      android:layout_width="297dp"
+      android:layout_height="@dimen/dp_440"
+      android:layout_marginTop="@dimen/dp_30"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <androidx.cardview.widget.CardView
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_margin="1px"
+      android:elevation="0dp"
+      app:cardBackgroundColor="@color/transparent"
+      app:cardCornerRadius="@dimen/dp_6"
+      app:cardElevation="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/sp_iv"
+      app:layout_constraintEnd_toEndOf="@id/sp_iv"
+      app:layout_constraintStart_toStartOf="@id/sp_iv"
+      app:layout_constraintTop_toTopOf="@id/sp_iv">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scaleType="fitStart" />
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svga"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scaleType="fitStart"
+          app:clearsAfterDetached="true" />
+      <com.tencent.qgame.animplayer.AnimView
+          android:id="@id/vap"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scaleType="fitStart" />
+      <com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView
+          android:id="@id/iv_big"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent" />
+      <com.wooya.mobile.ui.me.user.widget.FloatingScreenView
+          android:id="@id/iv_float"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent" />
+      <com.wooya.mobile.ui.widget.user.UserHeadView
+          android:id="@id/user_head_view"
+          android:layout_width="@dimen/dp_160"
+          android:layout_height="@dimen/dp_160"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.wooya.mobile.room.avroom.widget.enter.ComingMsgView
+          android:id="@id/coming_view"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:visibility="gone"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.wooya.mobile.ui.widget.view.AutoPrintAnimTextView
+          android:id="@id/tv_msg"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="@color/white"
+          android:paddingLeft="@dimen/dp_8"
+          android:paddingTop="@dimen/dp_8"
+          android:paddingRight="@dimen/dp_8"
+          android:paddingBottom="@dimen/dp_8"
+          android:minHeight="@dimen/dp_36"
+          android:includeFontPadding="false"
+          android:lineSpacingExtra="@dimen/dp_1"
+          android:layout_marginStart="@dimen/dp_8"
+          android:paddingHorizontal="@dimen/dp_8"
+          android:paddingVertical="@dimen/dp_8"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.wooya.mobile.room.avroom.widget.micro.SvgaMicroWaveView
+          android:id="@id/mic_wave_view"
+          android:layout_width="@dimen/dp_160"
+          android:layout_height="@dimen/dp_160"
+          app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+          app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+          app:layout_constraintStart_toStartOf="@id/iv_avatar"
+          app:layout_constraintTop_toTopOf="@id/iv_avatar" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv_seat"
+          android:layout_width="184dp"
+          android:layout_height="184dp"
+          android:visibility="gone"
+          android:scaleType="fitStart"
+          app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+          app:layout_constraintDimensionRatio="1"
+          app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+          app:layout_constraintStart_toStartOf="@id/iv_avatar"
+          app:layout_constraintTop_toTopOf="@id/iv_avatar"
+          app:layout_constraintWidth_percent="1.15" />
+      <com.google.android.material.imageview.ShapeableImageView
+          android:id="@id/iv_avatar"
+          android:layout_width="@dimen/dp_104"
+          android:layout_height="@dimen/dp_104"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent"
+          app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+          app:strokeColor="@null" />
+      <TextView
+          android:id="@id/tv_progress"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/dp_16"
+          android:textColor="@color/white"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.wooya.mobile.ui.widget.view.VipIdView
+          android:id="@id/vip_id"
+          android:layout_width="wrap_content"
+          android:layout_height="@dimen/dp_25"
+          android:visibility="gone"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.wooya.mobile.room.avroom.widget.barrage.BarrageView
+          android:id="@id/barrage_view"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:visibility="gone" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_close"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:layout_marginTop="@dimen/dp_23"
+      android:src="@mipmap/ic_store_dialog_close"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_bg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

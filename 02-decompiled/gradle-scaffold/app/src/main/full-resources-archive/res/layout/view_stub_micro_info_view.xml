@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.wooya.mobile.room.avroom.widget.link.MicroUserInfoView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_46"
+    android:maxWidth="@dimen/dp_170"
+    android:minWidth="@dimen/dp_140" />

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_32">
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_send"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_13"
+      android:textColor="@color/color_ff595957"
+      android:tag="layout/layout_widget_gift_avatar_0"
+      android:text="@string/send"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_12"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/avatar_list"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_32"
+      android:tag="layout/layout_widget_gift_avatar_1"
+      android:layout_centerVertical="true"
+      android:overScrollMode="never"
+      android:layout_marginStart="@dimen/dp_6"
+      android:layout_marginEnd="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/ivUserInfo"
+      app:layout_constraintStart_toEndOf="@id/tv_send"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivUserInfo"
+      android:layout_width="@dimen/dp_30"
+      android:layout_height="@dimen/dp_30"
+      android:tag="layout/layout_widget_gift_avatar_2"
+      android:visibility="gone"
+      android:src="@mipmap/ic_send_gift_user_info_enter"
+      android:layout_marginEnd="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/tv_gift_all"
+      app:layout_constraintStart_toEndOf="@id/avatar_list"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/group_check"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:tag="layout/layout_widget_gift_avatar_3"
+      android:visibility="gone"
+      app:constraint_referenced_ids="cb_gift_all, tv_gift_all" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/tv_gift_all"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:tag="layout/layout_widget_gift_avatar_4"
+      android:src="@mipmap/ic_room_gift_select_all2"
+      android:layout_marginEnd="@dimen/dp_18"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvEmpty"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="13sp"
+      android:textColor="#ff595957"
+      android:tag="layout/layout_widget_gift_avatar_5"
+      android:visibility="gone"
+      android:text="@string/search_no_data"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</merge>

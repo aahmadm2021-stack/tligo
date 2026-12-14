@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ConstraintSet
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/transition_audio_mic_meet_3">
+  <Constraint
+      android:id="@id/amv1"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginTop="@dimen/dp_20"
+      app:layout_constraintEnd_toStartOf="@id/amv2"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <Constraint
+      android:id="@id/amv2"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginTop="@dimen/dp_20"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/amv1"
+      app:layout_constraintTop_toTopOf="parent" />
+  <Constraint
+      android:id="@id/amv0"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginStart="@dimen/dp_5"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <Constraint
+      android:id="@id/amv3"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginTop="@dimen/dp_40"
+      android:layout_marginStart="@dimen/dp_5"
+      app:layout_constraintEnd_toEndOf="@id/amv0"
+      app:layout_constraintStart_toStartOf="@id/amv0"
+      app:layout_constraintTop_toBottomOf="@id/amv0" />
+  <Constraint
+      android:id="@id/amv4"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintStart_toEndOf="@id/amv3"
+      app:layout_constraintTop_toTopOf="@id/amv3" />
+  <Constraint
+      android:id="@id/amv5"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintEnd_toStartOf="@id/amv6"
+      app:layout_constraintTop_toTopOf="@id/amv6" />
+  <Constraint
+      android:id="@id/amv6"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      android:layout_marginEnd="@dimen/dp_5"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/amv3" />
+  <Constraint
+      android:id="@id/amv7"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv3"
+      app:layout_constraintStart_toStartOf="@id/amv3"
+      app:layout_constraintTop_toBottomOf="@id/amv3" />
+  <Constraint
+      android:id="@id/amv8"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv4"
+      app:layout_constraintStart_toStartOf="@id/amv4"
+      app:layout_constraintTop_toBottomOf="@id/amv4" />
+  <Constraint
+      android:id="@id/amv9"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv5"
+      app:layout_constraintStart_toStartOf="@id/amv5"
+      app:layout_constraintTop_toBottomOf="@id/amv5" />
+  <Constraint
+      android:id="@id/amv10"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv6"
+      app:layout_constraintStart_toStartOf="@id/amv6"
+      app:layout_constraintTop_toBottomOf="@id/amv6" />
+  <Constraint
+      android:id="@id/amv11"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv7"
+      app:layout_constraintStart_toStartOf="@id/amv7"
+      app:layout_constraintTop_toBottomOf="@id/amv7" />
+  <Constraint
+      android:id="@id/amv12"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv8"
+      app:layout_constraintStart_toStartOf="@id/amv8"
+      app:layout_constraintTop_toBottomOf="@id/amv8" />
+  <Constraint
+      android:id="@id/amv13"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv9"
+      app:layout_constraintStart_toStartOf="@id/amv9"
+      app:layout_constraintTop_toBottomOf="@id/amv9" />
+  <Constraint
+      android:id="@id/amv14"
+      android:layout_width="71dp"
+      android:layout_height="97dp"
+      app:layout_constraintEnd_toEndOf="@id/amv10"
+      app:layout_constraintStart_toStartOf="@id/amv10"
+      app:layout_constraintTop_toBottomOf="@id/amv10" />
+  <Constraint
+      android:id="@id/amv15"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv16"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv17"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv18"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv19"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+  <Constraint
+      android:id="@id/amv20"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="gone" />
+</ConstraintSet>

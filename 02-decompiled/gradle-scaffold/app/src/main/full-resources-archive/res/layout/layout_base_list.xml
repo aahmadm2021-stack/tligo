@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/srl_base_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="vertical">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_base_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="0x0"
+        android:overScrollMode="never" />
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>

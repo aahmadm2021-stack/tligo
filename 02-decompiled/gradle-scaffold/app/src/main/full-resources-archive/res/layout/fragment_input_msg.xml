@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/ll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+  <FrameLayout
+      android:id="@id/input_tool_panel"
+      android:layout_width="match_parent"
+      android:layout_height="56dp">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:drawableType="shape"
+        app:leftTopRadius="@dimen/dp_16"
+        app:rightTopRadius="@dimen/dp_16"
+        app:solidColor="@color/white" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:orientation="horizontal">
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/ivImage"
+          android:layout_width="46dp"
+          android:layout_height="46dp"
+          android:padding="8dp"
+          android:src="@mipmap/ic_room_input_image"
+          android:layout_marginStart="4dp" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/ivFace"
+          android:layout_width="46dp"
+          android:layout_height="46dp"
+          android:padding="8dp"
+          android:src="@mipmap/ic_room_input_face"
+          android:layout_marginStart="4dp" />
+      <View
+          android:layout_width="1dp"
+          android:layout_height="16dp"
+          android:background="#ffe6e6e6"
+          android:layout_marginStart="4dp" />
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv"
+          android:layout_width="match_parent"
+          android:layout_height="56dp"
+          android:layout_marginStart="12dp" />
+    </LinearLayout>
+  </FrameLayout>
+  <LinearLayout
+      android:id="@id/ll_send_text"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:background="@color/white">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/input_barrage_iv"
+        android:layout_width="49dp"
+        android:layout_height="26dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginRight="10dp"
+        android:src="@mipmap/icon_barrage_close"
+        android:contentDescription="@null" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/tv_wish_count"
+        android:layout_width="49dp"
+        android:layout_height="26dp"
+        android:textSize="@dimen/dp_14"
+        android:textColor="#ff7d0e00"
+        android:gravity="center"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:contentDescription="@null"
+        app:angle="TOP_BOTTOM"
+        app:d_radius="@dimen/dp_14"
+        app:drawableType="gradient"
+        app:endColor="#ffff7b5c"
+        app:startColor="#ffffbc6f" />
+    <com.wooya.mobile.room.avroom.widget.msg.KeyBoardEditText
+        android:id="@id/input_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/text_size_16"
+        android:textColor="#ff888889"
+        android:textColorHint="#ffc8c8c8"
+        android:background="@color/white"
+        android:paddingLeft="@dimen/dp_8"
+        android:paddingTop="@dimen/dp_6"
+        android:paddingRight="@dimen/dp_8"
+        android:paddingBottom="@dimen/dp_6"
+        android:minHeight="@dimen/dp_50"
+        android:hint="@string/input_send_msg_content"
+        android:maxLines="4"
+        android:layout_weight="1"
+        android:textDirection="locale"
+        android:textAlignment="viewStart"
+        android:paddingStart="10dp"
+        android:paddingHorizontal="@dimen/dp_8"
+        android:paddingVertical="@dimen/dp_6" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/input_send"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/click_white_gray_selector"
+        android:padding="@dimen/dp_12"
+        android:src="@drawable/bitmap_ic_public_message_send"
+        android:contentDescription="@null" />
+  </LinearLayout>
+  <com.netease.nim.uikit.session.emoji.NImFaceEmojiSelectView
+      android:id="@id/flFace"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="#fff6f7f9"
+      android:visibility="gone"
+      app:nfesv_tab_color="@color/white"
+      app:nfesv_tab_emoji="false"
+      app:nfesv_tab_room="true" />
+</LinearLayout>

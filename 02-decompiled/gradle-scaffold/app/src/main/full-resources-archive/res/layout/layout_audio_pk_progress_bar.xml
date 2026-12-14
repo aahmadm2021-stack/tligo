@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_212"
+    android:layout_height="wrap_content"
+    app:layoutDescription="@xml/scene_audio_pk_progress_bar"
+    app:motionProgress="0.5">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="30dp"
+      android:tag="layout/layout_audio_pk_progress_bar_0"
+      android:src="@mipmap/ic_audio_pk_room_progress_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <FrameLayout
+      android:id="@id/fl_punish"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_19"
+      android:tag="layout/layout_audio_pk_progress_bar_1"
+      android:clipChildren="true"
+      android:clipToPadding="true"
+      android:layout_marginLeft="@dimen/dp_4"
+      android:layout_marginTop="@dimen/dp_5"
+      android:layout_marginRight="@dimen/dp_4"
+      android:layout_marginHorizontal="@dimen/dp_4"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_bg">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svga_progress_punish"
+          android:layout_width="208dp"
+          android:layout_height="@dimen/dp_19"
+          android:layout_gravity="center"
+          android:scaleType="fillCenter" />
+    </FrameLayout>
+  </FrameLayout>
+  <FrameLayout
+      android:id="@id/fl_left"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:tag="layout/layout_audio_pk_progress_bar_2"
+      android:clipChildren="true"
+      android:clipToPadding="true"
+      android:layout_marginTop="@dimen/dp_5"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintEnd_toEndOf="@id/gl_pg"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_bg">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svga_progress_left"
+          android:layout_width="208dp"
+          android:layout_height="@dimen/dp_19"
+          android:layout_gravity="end"
+          android:scaleType="fillCenter" />
+    </FrameLayout>
+  </FrameLayout>
+  <FrameLayout
+      android:id="@id/fl_right"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:tag="layout/layout_audio_pk_progress_bar_3"
+      android:clipChildren="true"
+      android:clipToPadding="true"
+      android:layout_marginTop="@dimen/dp_5"
+      android:layout_marginEnd="@dimen/dp_4"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/gl_pg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svga_progress_right"
+          android:layout_width="208dp"
+          android:layout_height="@dimen/dp_19"
+          android:layout_gravity="start"
+          android:scaleType="fillCenter" />
+    </FrameLayout>
+  </FrameLayout>
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_pg"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:tag="layout/layout_audio_pk_progress_bar_4"
+      app:layout_constraintGuide_percent="0.5" />
+  <com.wooya.mobile.ui.widget.view.VapAnimView
+      android:id="@id/iv_center_progress"
+      android:layout_width="150dp"
+      android:layout_height="67dp"
+      android:tag="layout/layout_audio_pk_progress_bar_5"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="@id/gl_pg"
+      app:layout_constraintStart_toStartOf="@id/gl_pg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_center_progress2"
+      android:layout_width="73dp"
+      android:layout_height="0dp"
+      android:tag="layout/layout_audio_pk_progress_bar_6"
+      android:visibility="gone"
+      android:src="@mipmap/ic_audio_pk_room_progress_center"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="222:228"
+      app:layout_constraintEnd_toEndOf="@id/gl_pg"
+      app:layout_constraintStart_toStartOf="@id/gl_pg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_left"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:gravity="center_vertical"
+      android:tag="layout/layout_audio_pk_progress_bar_7"
+      android:text="0"
+      android:layout_marginStart="@dimen/dp_7"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <TextView
+      android:id="@id/tv_right"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:gravity="center_vertical"
+      android:tag="layout/layout_audio_pk_progress_bar_8"
+      android:text="0"
+      android:layout_marginEnd="@dimen/dp_7"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+      app:layout_constraintEnd_toEndOf="@id/iv_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/tv_settled"
+      android:layout_width="138dp"
+      android:layout_height="@dimen/dp_30"
+      android:textSize="@dimen/sp_12"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:tag="layout/layout_audio_pk_progress_bar_9"
+      android:background="@mipmap/ic_audio_pk_result_has_settled"
+      android:paddingLeft="@dimen/dp_35"
+      android:paddingRight="@dimen/dp_35"
+      android:visibility="gone"
+      android:text="@string/room_audio_pk_has_settled"
+      android:paddingHorizontal="@dimen/dp_35"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</merge>

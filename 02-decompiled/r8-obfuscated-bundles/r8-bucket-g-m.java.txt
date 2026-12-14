@@ -1,0 +1,12 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [g-m] (1 classes)
+// Quarantined outside gradle-scaffold/app/src/main/java/ to eliminate short-folder noise.
+
+// ============================================================================
+// ORIGINAL PATH: H/Sudnew.java
+// ============================================================================
+package H;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class Sudnew extends RuntimeException {
+}

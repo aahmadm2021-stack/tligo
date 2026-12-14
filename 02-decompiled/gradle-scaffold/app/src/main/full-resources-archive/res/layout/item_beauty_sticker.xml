@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_72"
+    android:layout_height="wrap_content">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/item_avatar_riv"
+      android:layout_width="@dimen/dp_42"
+      android:layout_height="@dimen/dp_42"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_chainStyle="packed" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/item_avatar_select_iv2"
+      android:layout_width="@dimen/dp_42"
+      android:layout_height="@dimen/dp_42"
+      android:layout_gravity="center"
+      android:src="@mipmap/ic_face_beauty_select1"
+      app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv"
+      app:layout_constraintEnd_toEndOf="@id/item_avatar_riv"
+      app:layout_constraintStart_toStartOf="@id/item_avatar_riv"
+      app:layout_constraintTop_toTopOf="@id/item_avatar_riv" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/item_avatar_select_iv"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center"
+      android:src="@mipmap/icon_filter_select"
+      app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv"
+      app:layout_constraintEnd_toEndOf="@id/item_avatar_riv"
+      app:layout_constraintStart_toStartOf="@id/item_avatar_riv"
+      app:layout_constraintTop_toTopOf="@id/item_avatar_riv" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_download"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:src="@mipmap/ic_room_sticker_download"
+      app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv"
+      app:layout_constraintEnd_toEndOf="@id/item_avatar_riv" />
+  <com.google.android.material.progressindicator.LinearProgressIndicator
+      android:id="@id/progress_circular"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_4"
+      android:layout_marginLeft="@dimen/dp_4"
+      android:layout_marginRight="@dimen/dp_4"
+      android:layout_marginBottom="@dimen/dp_4"
+      android:max="100"
+      android:indeterminate="false"
+      android:min="0"
+      android:layout_marginHorizontal="@dimen/dp_4"
+      app:indicatorColor="@color/white"
+      app:indicatorDirectionLinear="startToEnd"
+      app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv"
+      app:layout_constraintEnd_toEndOf="@id/item_avatar_riv"
+      app:layout_constraintStart_toStartOf="@id/item_avatar_riv"
+      app:trackColor="#80000000"
+      app:trackCornerRadius="2dp"
+      app:trackThickness="@dimen/dp_3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

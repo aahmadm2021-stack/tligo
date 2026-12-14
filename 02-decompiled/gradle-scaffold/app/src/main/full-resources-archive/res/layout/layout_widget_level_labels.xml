@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_19"
+    android:orientation="horizontal">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_user_level"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_19"
+      android:tag="layout/layout_widget_level_labels_0"
+      android:visibility="gone"
+      android:scaleType="fitStart"
+      android:adjustViewBounds="true"
+      android:contentDescription="@null" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_exper_level"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_19"
+      android:tag="layout/layout_widget_level_labels_1"
+      android:visibility="gone"
+      android:scaleType="fitStart"
+      android:adjustViewBounds="true"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_8" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_charm_level"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_19"
+      android:tag="layout/layout_widget_level_labels_2"
+      android:visibility="gone"
+      android:scaleType="fitStart"
+      android:adjustViewBounds="true"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_8" />
+</merge>

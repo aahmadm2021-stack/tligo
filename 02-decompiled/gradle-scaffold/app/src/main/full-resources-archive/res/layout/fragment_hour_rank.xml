@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+  <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+      android:id="@id/srl_base_refresh"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+      <LinearLayout
+          android:id="@id/llDown"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:gravity="center_vertical"
+          android:orientation="horizontal"
+          android:layout_marginTop="@dimen/dp_12">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_rank_count_down" />
+        <com.wooya.mobile.ui.widget.view.GradientTextView
+            android:id="@id/tv_countdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#ffffffff"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:layout_marginStart="4dp"
+            app:gtv_angle="90"
+            app:gtv_endColor="#ffff8946"
+            app:gtv_startColor="#fffeffa3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tab_user" />
+      </LinearLayout>
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="0dp"
+          android:scrollbars="0x0"
+          android:layout_marginTop="@dimen/dp_16"
+          android:layout_weight="1"
+          android:overScrollMode="never" />
+    </LinearLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+</com.tongdaxing.erban.libcommon.common.widget.StatusLayout>

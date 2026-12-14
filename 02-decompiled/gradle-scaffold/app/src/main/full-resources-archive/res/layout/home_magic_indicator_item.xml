@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/indicator_bg_ll"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_50"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/dp_5"
+    android:paddingEnd="@dimen/dp_4">
+  <androidx.legacy.widget.Space
+      android:id="@id/spTvEnd"
+      android:layout_width="@dimen/dp_7"
+      android:layout_height="@dimen/dp_7"
+      app:layout_constraintStart_toEndOf="@id/tv_name_ind"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivStart"
+      android:layout_width="20dp"
+      android:layout_height="20dp"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="@id/tv_name_ind"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_name_ind" />
+  <com.wooya.mobile.ui.widget.view.GradientTextView
+      android:id="@id/tv_name_ind"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="20sp"
+      android:textStyle="bold"
+      android:textColor="@color/color_383950"
+      android:gravity="center"
+      android:paddingBottom="3dp"
+      android:includeFontPadding="false"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/ivStart"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_goneMarginStart="@dimen/dp_0" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/view_ind"
+      android:layout_width="@dimen/dp_14"
+      android:layout_height="@dimen/dp_14"
+      android:src="@mipmap/ic_home_tab_ind"
+      app:layout_constraintBottom_toBottomOf="@id/tv_name_ind"
+      app:layout_constraintEnd_toEndOf="@id/spTvEnd" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_arrow"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:src="@mipmap/ic_home_magic_indicator_arrow_normal"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/tv_name_ind"
+      app:layout_constraintStart_toEndOf="@id/tv_name_ind"
+      app:layout_constraintTop_toTopOf="@id/tv_name_ind" />
+</androidx.constraintlayout.widget.ConstraintLayout>

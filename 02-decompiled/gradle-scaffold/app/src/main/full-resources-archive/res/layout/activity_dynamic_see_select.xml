@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_dynamic_see_select_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:hasLine="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:title="@string/dynamic_see_title" />
+  <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="59dp"
+      android:paddingLeft="@dimen/dp_20"
+      android:paddingRight="@dimen/dp_20"
+      android:paddingHorizontal="@dimen/dp_20">
+    <LinearLayout
+        android:id="@id/ll1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+      <TextView
+          android:id="@id/tv1"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_16"
+          android:textColor="@color/color_333333"
+          android:text="@string/dynamic_see1" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/color_ffadadad"
+          android:layout_marginTop="@dimen/dp_6"
+          android:text="@string/dynamic_see_select1" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_select1"
+        android:layout_width="@dimen/dp_18"
+        android:layout_height="@dimen/dp_18"
+        android:layout_gravity="end|top"
+        android:layout_marginTop="@dimen/dp_11"
+        android:src="@mipmap/ic_share_item_state_normal" />
+  </FrameLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="1dp"
+      android:background="#fff6f7f9"
+      android:layout_marginStart="@dimen/dp_88"
+      android:layout_marginEnd="@dimen/dp_20" />
+  <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="59dp"
+      android:paddingLeft="@dimen/dp_20"
+      android:paddingRight="@dimen/dp_20"
+      android:paddingHorizontal="@dimen/dp_20">
+    <LinearLayout
+        android:id="@id/ll2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+      <TextView
+          android:id="@id/tv2"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_16"
+          android:textColor="@color/color_333333"
+          android:text="@string/dynamic_see2" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/color_ffadadad"
+          android:layout_marginTop="@dimen/dp_6"
+          android:text="@string/dynamic_see_select2" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_select2"
+        android:layout_width="@dimen/dp_18"
+        android:layout_height="@dimen/dp_18"
+        android:layout_gravity="end|top"
+        android:layout_marginTop="@dimen/dp_11"
+        android:src="@mipmap/ic_share_item_state_normal" />
+  </FrameLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="1dp"
+      android:background="#fff6f7f9"
+      android:layout_marginStart="@dimen/dp_88"
+      android:layout_marginEnd="@dimen/dp_20" />
+  <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="59dp"
+      android:paddingLeft="@dimen/dp_20"
+      android:paddingRight="@dimen/dp_20"
+      android:paddingHorizontal="@dimen/dp_20">
+    <LinearLayout
+        android:id="@id/ll3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+      <TextView
+          android:id="@id/tv3"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_16"
+          android:textColor="@color/color_333333"
+          android:text="@string/dynamic_see3" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/color_ffadadad"
+          android:layout_marginTop="@dimen/dp_6"
+          android:text="@string/dynamic_see_select3" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_select3"
+        android:layout_width="@dimen/dp_18"
+        android:layout_height="@dimen/dp_18"
+        android:layout_gravity="end|top"
+        android:layout_marginTop="@dimen/dp_11"
+        android:src="@mipmap/ic_share_item_state_normal" />
+  </FrameLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="1dp"
+      android:background="#fff6f7f9"
+      android:layout_marginStart="@dimen/dp_88"
+      android:layout_marginEnd="@dimen/dp_20" />
+</LinearLayout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="2dp"
+    android:paddingRight="8dp"
+    android:paddingBottom="2dp"
+    android:paddingEnd="8dp">
+  <LinearLayout
+      android:id="@id/line1"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:paddingTop="6dp"
+      android:layout_marginLeft="@dimen/notification_content_margin_start"
+      android:layout_marginStart="@dimen/notification_content_margin_start">
+    <TextView
+        android:id="@id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Compat.Notification.Title.Media"
+        android:ellipsize="marquee"
+        android:fadingEdge="0x1000"
+        android:singleLine="true"
+        android:layout_weight="1" />
+    <DateTimeView
+        android:id="@id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Compat.Notification.Time.Media"
+        android:layout_gravity="center"
+        android:paddingLeft="8dp"
+        android:visibility="gone"
+        android:singleLine="true"
+        android:layout_weight="0"
+        android:paddingStart="8dp" />
+    <Chronometer
+        android:id="@id/chronometer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Compat.Notification.Time.Media"
+        android:layout_gravity="center"
+        android:paddingLeft="8dp"
+        android:visibility="gone"
+        android:singleLine="true"
+        android:layout_weight="0"
+        android:paddingStart="8dp" />
+  </LinearLayout>
+  <TextView
+      android:id="@id/text2"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textAppearance="@style/TextAppearance.Compat.Notification.Line2.Media"
+      android:ellipsize="marquee"
+      android:visibility="gone"
+      android:fadingEdge="0x1000"
+      android:layout_marginLeft="@dimen/notification_content_margin_start"
+      android:layout_marginTop="-2dp"
+      android:layout_marginBottom="-2dp"
+      android:singleLine="true"
+      android:layout_marginStart="@dimen/notification_content_margin_start" />
+  <LinearLayout
+      android:id="@id/line3"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:layout_marginLeft="@dimen/notification_content_margin_start"
+      android:layout_marginStart="@dimen/notification_content_margin_start">
+    <TextView
+        android:id="@id/text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Compat.Notification.Media"
+        android:ellipsize="marquee"
+        android:layout_gravity="center"
+        android:fadingEdge="0x1000"
+        android:singleLine="true"
+        android:layout_weight="1" />
+    <TextView
+        android:id="@id/info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Compat.Notification.Info.Media"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:paddingLeft="8dp"
+        android:singleLine="true"
+        android:layout_weight="0"
+        android:paddingStart="8dp" />
+  </LinearLayout>
+</LinearLayout>

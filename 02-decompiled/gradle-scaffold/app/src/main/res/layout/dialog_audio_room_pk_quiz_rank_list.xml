@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/dialog_audio_room_pk_quiz_rank_list_0">
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toTopOf="@id/iv_bottom"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scrollbars="0x0"
+          android:overScrollMode="never" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bottom"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_82"
+      android:src="@mipmap/ic_audio_pk_quiz_rank_my_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintBottom_toBottomOf="parent" />
+  <TextView
+      android:id="@id/tv_not_time_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16sp"
+      android:textColor="#ffffff90"
+      android:visibility="gone"
+      android:text="@string/audio_pk_quiz_not_time_tip"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bottom"
+      app:layout_constraintEnd_toEndOf="@id/iv_bottom"
+      app:layout_constraintStart_toStartOf="@id/iv_bottom"
+      app:layout_constraintTop_toTopOf="@id/iv_bottom" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_my"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:paddingLeft="@dimen/dp_16"
+      android:paddingRight="@dimen/dp_16"
+      android:visibility="gone"
+      android:paddingHorizontal="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bottom"
+      app:layout_constraintEnd_toEndOf="@id/iv_bottom"
+      app:layout_constraintStart_toStartOf="@id/iv_bottom"
+      app:layout_constraintTop_toTopOf="@id/iv_bottom">
+    <TextView
+        android:id="@id/tv_index"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/iv_avatar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:padding="1dp"
+        android:layout_marginStart="@dimen/dp_30"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+        app:strokeColor="#ffffff90"
+        app:strokeWidth="@dimen/dp_1" />
+    <com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView
+        android:id="@id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/white"
+        android:ellipsize="marquee"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:maxWidth="@dimen/dp_140"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:marqueeRepeatLimit="-1"
+        android:layout_marginStart="@dimen/dp_16"
+        app:layout_constraintBottom_toTopOf="@id/tv_id"
+        app:layout_constraintStart_toEndOf="@id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@id/iv_avatar"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_level"
+        android:layout_width="@dimen/dp_33"
+        android:layout_height="@dimen/dp_14"
+        android:scaleType="fitStart"
+        app:layout_constraintBottom_toBottomOf="@id/tv_name"
+        app:layout_constraintStart_toEndOf="@id/tv_name"
+        app:layout_constraintTop_toTopOf="@id/tv_name" />
+    <TextView
+        android:id="@id/tv_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="@dimen/dp_2"
+        android:alpha="0.5"
+        android:layout_marginStart="@dimen/dp_16"
+        app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+        app:layout_constraintStart_toEndOf="@id/iv_avatar"
+        app:layout_constraintTop_toBottomOf="@id/tv_name" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="13dp"
+        android:layout_height="13dp"
+        android:src="@mipmap/ic_wallet_gold"
+        android:layout_marginEnd="@dimen/dp_4"
+        app:layout_constraintBottom_toBottomOf="@id/tv_score"
+        app:layout_constraintEnd_toStartOf="@id/tv_score"
+        app:layout_constraintTop_toTopOf="@id/tv_score" />
+    <TextView
+        android:id="@id/tv_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_12"
+        android:textColor="#ffffff90"
+        android:includeFontPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

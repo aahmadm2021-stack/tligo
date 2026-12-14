@@ -1,0 +1,1198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <ConstraintSet android:id="@id/transition_wall_medals_start">
+    <Constraint
+        android:id="@id/m1"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m2"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m3"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m4"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m5"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m6"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m7"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m8"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m9"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m10"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m11"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m12"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m13"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m14"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m15"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m16"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m17"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m18"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m19"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m20"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m21"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m22"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m23"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m24"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m25"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+  </ConstraintSet>
+  <ConstraintSet android:id="@id/transition_wall_medals_end">
+    <Constraint
+        android:id="@id/m1"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m2"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m2"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m3"
+        app:layout_constraintStart_toEndOf="@id/m1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m3"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m4"
+        app:layout_constraintStart_toEndOf="@id/m2"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m4"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m5"
+        app:layout_constraintStart_toEndOf="@id/m3"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m5"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m6"
+        app:layout_constraintStart_toEndOf="@id/m4"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m6"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m7"
+        app:layout_constraintStart_toEndOf="@id/m5"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m7"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m8"
+        app:layout_constraintStart_toEndOf="@id/m6"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m8"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m9"
+        app:layout_constraintStart_toEndOf="@id/m7"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m9"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toStartOf="@id/m10"
+        app:layout_constraintStart_toEndOf="@id/m8"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m10"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/m9"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m11"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m12"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m12"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m13"
+        app:layout_constraintStart_toEndOf="@id/m11"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m13"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m14"
+        app:layout_constraintStart_toEndOf="@id/m12"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m14"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m15"
+        app:layout_constraintStart_toEndOf="@id/m13"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m15"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m16"
+        app:layout_constraintStart_toEndOf="@id/m14"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m16"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m17"
+        app:layout_constraintStart_toEndOf="@id/m15"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m17"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m18"
+        app:layout_constraintStart_toEndOf="@id/m16"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m18"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m19"
+        app:layout_constraintStart_toEndOf="@id/m17"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m19"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toStartOf="@id/m20"
+        app:layout_constraintStart_toEndOf="@id/m18"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m20"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toTopOf="@id/sp_bottom1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/m19"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m21"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:layout_marginTop="@dimen/dp_8"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/m22"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m22"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:layout_marginTop="@dimen/dp_8"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/m23"
+        app:layout_constraintStart_toEndOf="@id/m21"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m23"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:layout_marginTop="@dimen/dp_8"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/m24"
+        app:layout_constraintStart_toEndOf="@id/m22"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m24"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:layout_marginTop="@dimen/dp_8"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/m25"
+        app:layout_constraintStart_toEndOf="@id/m23"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+    <Constraint
+        android:id="@id/m25"
+        android:layout_width="@dimen/dp_27"
+        android:layout_height="@dimen/dp_27"
+        android:layout_marginTop="@dimen/dp_8"
+        android:alpha="1"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/m24"
+        app:layout_constraintTop_toTopOf="@id/sp_bottom1"
+        app:visibilityMode="ignore" />
+  </ConstraintSet>
+  <Transition
+      android:id="@id/transition_wall_medals"
+      app:constraintSetEnd="@id/transition_wall_medals_end"
+      app:constraintSetStart="@id/transition_wall_medals_start"
+      app:duration="4000">
+    <KeyFrameSet>
+      <KeyPosition
+          app:framePosition="0"
+          app:motionTarget="@id/m1"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="5"
+          app:motionTarget="@id/m1"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="0"
+          app:motionTarget="@id/m1" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="5"
+          app:motionTarget="@id/m1" />
+      <KeyPosition
+          app:framePosition="20"
+          app:motionTarget="@id/m1"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="3"
+          app:motionTarget="@id/m2"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="8"
+          app:motionTarget="@id/m2"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="3"
+          app:motionTarget="@id/m2" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="8"
+          app:motionTarget="@id/m2" />
+      <KeyPosition
+          app:framePosition="23"
+          app:motionTarget="@id/m2"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="6"
+          app:motionTarget="@id/m3"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="11"
+          app:motionTarget="@id/m3"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="6"
+          app:motionTarget="@id/m3" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="11"
+          app:motionTarget="@id/m3" />
+      <KeyPosition
+          app:framePosition="26"
+          app:motionTarget="@id/m3"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="9"
+          app:motionTarget="@id/m4"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="14"
+          app:motionTarget="@id/m4"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="9"
+          app:motionTarget="@id/m4" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="14"
+          app:motionTarget="@id/m4" />
+      <KeyPosition
+          app:framePosition="29"
+          app:motionTarget="@id/m4"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="12"
+          app:motionTarget="@id/m5"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="17"
+          app:motionTarget="@id/m5"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="12"
+          app:motionTarget="@id/m5" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="17"
+          app:motionTarget="@id/m5" />
+      <KeyPosition
+          app:framePosition="32"
+          app:motionTarget="@id/m5"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="15"
+          app:motionTarget="@id/m6"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="20"
+          app:motionTarget="@id/m6"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="15"
+          app:motionTarget="@id/m6" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="20"
+          app:motionTarget="@id/m6" />
+      <KeyPosition
+          app:framePosition="35"
+          app:motionTarget="@id/m6"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="18"
+          app:motionTarget="@id/m7"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="23"
+          app:motionTarget="@id/m7"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="18"
+          app:motionTarget="@id/m7" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="23"
+          app:motionTarget="@id/m7" />
+      <KeyPosition
+          app:framePosition="38"
+          app:motionTarget="@id/m7"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="21"
+          app:motionTarget="@id/m8"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="26"
+          app:motionTarget="@id/m8"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="21"
+          app:motionTarget="@id/m8" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="26"
+          app:motionTarget="@id/m8" />
+      <KeyPosition
+          app:framePosition="41"
+          app:motionTarget="@id/m8"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="24"
+          app:motionTarget="@id/m9"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="29"
+          app:motionTarget="@id/m9"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="24"
+          app:motionTarget="@id/m9" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="29"
+          app:motionTarget="@id/m9" />
+      <KeyPosition
+          app:framePosition="44"
+          app:motionTarget="@id/m9"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="27"
+          app:motionTarget="@id/m10"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="32"
+          app:motionTarget="@id/m10"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="27"
+          app:motionTarget="@id/m10" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="32"
+          app:motionTarget="@id/m10" />
+      <KeyPosition
+          app:framePosition="47"
+          app:motionTarget="@id/m10"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="30"
+          app:motionTarget="@id/m11"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="35"
+          app:motionTarget="@id/m11"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="30"
+          app:motionTarget="@id/m11" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="35"
+          app:motionTarget="@id/m11" />
+      <KeyPosition
+          app:framePosition="50"
+          app:motionTarget="@id/m11"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="33"
+          app:motionTarget="@id/m12"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="38"
+          app:motionTarget="@id/m12"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="33"
+          app:motionTarget="@id/m12" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="38"
+          app:motionTarget="@id/m12" />
+      <KeyPosition
+          app:framePosition="53"
+          app:motionTarget="@id/m12"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="36"
+          app:motionTarget="@id/m13"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="41"
+          app:motionTarget="@id/m13"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="36"
+          app:motionTarget="@id/m13" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="41"
+          app:motionTarget="@id/m13" />
+      <KeyPosition
+          app:framePosition="56"
+          app:motionTarget="@id/m13"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="39"
+          app:motionTarget="@id/m14"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="44"
+          app:motionTarget="@id/m14"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="39"
+          app:motionTarget="@id/m14" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="44"
+          app:motionTarget="@id/m14" />
+      <KeyPosition
+          app:framePosition="59"
+          app:motionTarget="@id/m14"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="42"
+          app:motionTarget="@id/m15"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="47"
+          app:motionTarget="@id/m15"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="42"
+          app:motionTarget="@id/m15" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="47"
+          app:motionTarget="@id/m15" />
+      <KeyPosition
+          app:framePosition="62"
+          app:motionTarget="@id/m15"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="45"
+          app:motionTarget="@id/m16"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="50"
+          app:motionTarget="@id/m16"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="45"
+          app:motionTarget="@id/m16" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="50"
+          app:motionTarget="@id/m16" />
+      <KeyPosition
+          app:framePosition="65"
+          app:motionTarget="@id/m16"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="48"
+          app:motionTarget="@id/m17"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="53"
+          app:motionTarget="@id/m17"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="48"
+          app:motionTarget="@id/m17" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="53"
+          app:motionTarget="@id/m17" />
+      <KeyPosition
+          app:framePosition="68"
+          app:motionTarget="@id/m17"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="51"
+          app:motionTarget="@id/m18"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="56"
+          app:motionTarget="@id/m18"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="51"
+          app:motionTarget="@id/m18" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="56"
+          app:motionTarget="@id/m18" />
+      <KeyPosition
+          app:framePosition="71"
+          app:motionTarget="@id/m18"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="54"
+          app:motionTarget="@id/m19"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="59"
+          app:motionTarget="@id/m19"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="54"
+          app:motionTarget="@id/m19" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="59"
+          app:motionTarget="@id/m19" />
+      <KeyPosition
+          app:framePosition="74"
+          app:motionTarget="@id/m19"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="57"
+          app:motionTarget="@id/m20"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="62"
+          app:motionTarget="@id/m20"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="57"
+          app:motionTarget="@id/m20" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="62"
+          app:motionTarget="@id/m20" />
+      <KeyPosition
+          app:framePosition="77"
+          app:motionTarget="@id/m20"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="60"
+          app:motionTarget="@id/m21"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="65"
+          app:motionTarget="@id/m21"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="60"
+          app:motionTarget="@id/m21" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="65"
+          app:motionTarget="@id/m21" />
+      <KeyPosition
+          app:framePosition="80"
+          app:motionTarget="@id/m21"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="63"
+          app:motionTarget="@id/m22"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="68"
+          app:motionTarget="@id/m22"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="63"
+          app:motionTarget="@id/m22" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="68"
+          app:motionTarget="@id/m22" />
+      <KeyPosition
+          app:framePosition="83"
+          app:motionTarget="@id/m22"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="66"
+          app:motionTarget="@id/m23"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="71"
+          app:motionTarget="@id/m23"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="66"
+          app:motionTarget="@id/m23" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="71"
+          app:motionTarget="@id/m23" />
+      <KeyPosition
+          app:framePosition="86"
+          app:motionTarget="@id/m23"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="69"
+          app:motionTarget="@id/m24"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="74"
+          app:motionTarget="@id/m24"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="69"
+          app:motionTarget="@id/m24" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="74"
+          app:motionTarget="@id/m24" />
+      <KeyPosition
+          app:framePosition="89"
+          app:motionTarget="@id/m24"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+      <KeyPosition
+          app:framePosition="72"
+          app:motionTarget="@id/m25"
+          app:pathMotionArc="startVertical"
+          app:percentX="0"
+          app:percentY="0" />
+      <KeyPosition
+          app:framePosition="77"
+          app:motionTarget="@id/m25"
+          app:pathMotionArc="startVertical"
+          app:percentX="0.1"
+          app:percentY="0.6" />
+      <KeyAttribute
+          android:alpha="0"
+          app:framePosition="72"
+          app:motionTarget="@id/m25" />
+      <KeyAttribute
+          android:alpha="1"
+          app:framePosition="77"
+          app:motionTarget="@id/m25" />
+      <KeyPosition
+          app:framePosition="92"
+          app:motionTarget="@id/m25"
+          app:pathMotionArc="startVertical"
+          app:percentX="1"
+          app:percentY="1" />
+    </KeyFrameSet>
+  </Transition>
+</MotionScene>

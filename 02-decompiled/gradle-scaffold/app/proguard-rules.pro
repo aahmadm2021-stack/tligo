@@ -1,0 +1,3 @@
+-keep class com.wooya.mobile.** { *; }
+-dontwarn kotlin.**
+-dontwarn kotlinx.**

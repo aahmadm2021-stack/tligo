@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:tag="layout/popup_family_more_0"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/dp_6"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="@dimen/dp_0">
+  <androidx.appcompat.widget.LinearLayoutCompat
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:orientation="vertical"
+      app:divider="@drawable/divider_dynamic_more"
+      app:dividerPadding="@dimen/dp_12"
+      app:showDividers="middle">
+    <TextView
+        android:id="@id/btManager"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/family_more_member_manager"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/btChange"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/family_manager_change"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/btExit"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="#ffff546a"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/family_exit"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/btSetting"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="#ffff546a"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/family_more_set"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/btCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/cancel"
+        android:paddingHorizontal="@dimen/dp_30" />
+  </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.cardview.widget.CardView>

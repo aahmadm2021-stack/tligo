@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+  <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginRight="@dimen/dp_16"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        app:drawableType="shape"
+        app:leftTopRadius="@dimen/dp_16"
+        app:rightTopRadius="@dimen/dp_16"
+        app:solidColor="#ff413632"
+        app:strikeColor="#ff5a4645"
+        app:strikeWidth="2dp" />
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:paddingLeft="@dimen/dp_26"
+          android:paddingTop="@dimen/dp_2"
+          android:paddingRight="@dimen/dp_26"
+          android:scrollbars="0x0"
+          android:overScrollMode="never"
+          android:paddingHorizontal="@dimen/dp_26" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </FrameLayout>
+</com.tongdaxing.erban.libcommon.common.widget.StatusLayout>

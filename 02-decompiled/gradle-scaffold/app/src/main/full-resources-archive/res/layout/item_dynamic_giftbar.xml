@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/ivGiftBg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:d_radius="@dimen/dp_8"
+      app:drawableType="shape"
+      app:solidColor="#1aff5e54" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftAvatar3"
+      android:layout_width="@dimen/dp_22"
+      android:layout_height="@dimen/dp_22"
+      android:src="@drawable/nim_avatar_default"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null"
+      android:layout_marginStart="34dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="@id/ivGiftAvatar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftAvatarWear3"
+      android:layout_width="22dp"
+      android:layout_height="26dp"
+      android:src="@mipmap/ic_dynamic_gift_user_wear3"
+      android:scaleType="fillCenter"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftAvatar3"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftAvatar3"
+      app:layout_constraintStart_toStartOf="@id/ivGiftAvatar3" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftAvatar2"
+      android:layout_width="@dimen/dp_22"
+      android:layout_height="@dimen/dp_22"
+      android:src="@drawable/nim_avatar_default"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null"
+      android:layout_marginStart="17dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="@id/ivGiftAvatar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftAvatarWear2"
+      android:layout_width="22dp"
+      android:layout_height="26dp"
+      android:src="@mipmap/ic_dynamic_gift_user_wear2"
+      android:scaleType="fillCenter"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftAvatar2"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftAvatar2"
+      app:layout_constraintStart_toStartOf="@id/ivGiftAvatar2" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftAvatar"
+      android:layout_width="@dimen/dp_22"
+      android:layout_height="@dimen/dp_22"
+      android:src="@drawable/nim_avatar_default"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_12"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftAvatarWear"
+      android:layout_width="22dp"
+      android:layout_height="26dp"
+      android:src="@mipmap/ic_dynamic_gift_user_wear1"
+      android:scaleType="fillCenter"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftAvatar"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftAvatar"
+      app:layout_constraintStart_toStartOf="@id/ivGiftAvatar" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGift"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:src="@mipmap/ic_dynamic_gift_default"
+      android:scaleType="fitStart"
+      android:contentDescription="@null"
+      android:layout_marginEnd="@dimen/dp_3"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/tv_gift_size"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_gift_size"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ffff5e54"
+      android:layout_marginStart="@dimen/dp_8"
+      android:layout_marginEnd="@dimen/dp_3"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/ivGiftArrow"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/ivGiftArrow"
+      android:layout_width="@dimen/dp_16"
+      android:layout_height="@dimen/dp_16"
+      android:src="@mipmap/ic_dynamic_gift_default_arrow"
+      android:contentDescription="@null"
+      android:layout_marginEnd="@dimen/dp_10"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</merge>

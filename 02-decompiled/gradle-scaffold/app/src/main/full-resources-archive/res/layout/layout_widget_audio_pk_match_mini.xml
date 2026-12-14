@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_connecting"
+      android:layout_width="@dimen/dp_105"
+      android:layout_height="153dp"
+      android:src="@mipmap/ic_audo_room_pk_start_match_min_bg"
+      android:contentDescription="@null"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textColor="#ffffff90"
+      android:layout_marginTop="@dimen/dp_46"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_avatar_inviter"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:padding="1dp"
+      android:layout_marginTop="4dp"
+      android:src="@mipmap/ic_pk_match_random_avatar_default"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_title"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffffff90"
+      app:strokeWidth="@dimen/dp_1" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/tv_countdown"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_10"
+      android:textColor="#ffffff90"
+      android:layout_marginTop="@dimen/dp_2"
+      android:text="@string/online_matching"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_avatar_inviter" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/dt_cancel"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_25"
+      android:textSize="@dimen/dp_12"
+      android:textColor="@color/white"
+      android:ellipsize="end"
+      android:gravity="center"
+      android:paddingLeft="@dimen/dp_18"
+      android:paddingRight="@dimen/dp_18"
+      android:layout_marginBottom="@dimen/dp_9"
+      android:text="@string/cancel"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:paddingHorizontal="@dimen/dp_18"
+      app:d_radius="@dimen/dp_15"
+      app:drawableType="shape"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:solidColor="#ff888a8b" />
+</merge>

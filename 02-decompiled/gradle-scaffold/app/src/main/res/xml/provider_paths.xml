@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+  <external-path name="beta_external_path" path="Download/" />
+  <external-path name="beta_external_files_path" path="Android/data/" />
+  <files-path name="beta_file_path" path="Download/" />
+  <root-path name="camera_photos" path="" />
+</paths>

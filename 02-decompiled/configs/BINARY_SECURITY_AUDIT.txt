@@ -1,0 +1,41 @@
+# Binary Security Audit — com.wooya.mobile
+PACKAGE: com.wooya.mobile
+SIGNING_SCHEMES: v2 (APK Signature Scheme), v3 (Key Rotation), v4
+SIGNING_STATUS: RELEASE_VERIFIED_V2_V3
+
+# Native ELF Shared Libraries Audited (30 unique / 30 total ABI entries)
+ELF_LIB: lib/arm64-v8a/libBugly.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libBugly_Native.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libCNamaSDK.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN EC PRIVATE KEY-----
+ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN PRIVATE KEY-----
+ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN RSA PRIVATE KEY-----
+ELF_LIB: lib/arm64-v8a/libagora-fdkaac.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora-ffmpeg.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora-rtc-sdk.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_HTTP_URL[libagora-rtc-sdk.so]: http://agoratest
+ELF_LIB: lib/arm64-v8a/libagora-soundtouch.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora_ai_noise_suppression_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora_audio_beauty_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora_content_inspect_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libagora_video_encoder_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libandroidx.graphics.path.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libaosl.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libc++_shared.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libdatastore_shared_counter.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libfuai.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libhigh_available_android.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libhttpdns.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libimage_processing_util_jni.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libligoandroid.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libmarsxlog.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libmmkv.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libndklib-common.so [ELF64] NX=true RELRO=full PIE=true CANARY=false
+ELF_NO_CANARY: lib/arm64-v8a/libndklib-common.so (No __stack_chk_fail stack protector symbol detected)
+ELF_LIB: lib/arm64-v8a/libne_audio.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libsud.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libsurface_util_jni.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libtraceroute.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libturingpri_mini.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libvideo_dec.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libvideo_enc.so [ELF64] NX=true RELRO=full PIE=true CANARY=true

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <View
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:background="@mipmap/icon_blind_box_room_msg_bg"
+      android:alpha="0.5"
+      app:layout_constraintBottom_toBottomOf="@id/sp_bottom"
+      app:layout_constraintEnd_toEndOf="@id/b"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.Barrier
+      android:id="@id/b"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      app:barrierDirection="end"
+      app:barrierMargin="@dimen/dp_8"
+      app:constraint_referenced_ids="tv_content,tv_gift_num" />
+  <com.juxiao.androidx.widget.EmojiTextView
+      android:id="@id/tv_content"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_12"
+      android:textStyle="bold"
+      android:textColor="@color/color_FFA8A8"
+      android:ellipsize="end"
+      android:paddingLeft="@dimen/dp_8"
+      android:paddingTop="@dimen/dp_8"
+      android:paddingRight="@dimen/dp_8"
+      android:lines="1"
+      android:lineSpacingExtra="@dimen/dp_1"
+      android:textDirection="locale"
+      android:paddingHorizontal="@dimen/dp_8"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_blind_box"
+      android:layout_width="@dimen/dp_40"
+      android:layout_height="@dimen/dp_40"
+      android:layout_marginTop="@dimen/dp_1"
+      android:layout_marginBottom="@dimen/dp_8"
+      android:layout_marginStart="@dimen/dp_8"
+      android:layout_marginEnd="31dp"
+      app:layout_constraintStart_toStartOf="@id/tv_content"
+      app:layout_constraintTop_toBottomOf="@id/tv_content" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_blind_arrow"
+      android:layout_width="@dimen/dp_55"
+      android:layout_height="@dimen/dp_36"
+      android:src="@mipmap/icon_blind_box_gift_fangx"
+      android:layout_marginStart="@dimen/dp_37"
+      app:layout_constraintBottom_toBottomOf="@id/iv_blind_box"
+      app:layout_constraintStart_toStartOf="@id/iv_blind_box"
+      app:layout_constraintTop_toTopOf="@id/iv_blind_box" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_gift"
+      android:layout_width="@dimen/dp_40"
+      android:layout_height="@dimen/dp_40"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_88"
+      app:layout_constraintBottom_toBottomOf="@id/iv_blind_box"
+      app:layout_constraintStart_toStartOf="@id/iv_blind_box"
+      app:layout_constraintTop_toTopOf="@id/iv_blind_box" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_gift_num"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="#fffffe36"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_6"
+      android:layout_toEndOf="@id/iv_gift"
+      app:layout_constraintBottom_toBottomOf="@id/iv_gift"
+      app:layout_constraintStart_toEndOf="@id/iv_gift"
+      app:layout_constraintTop_toTopOf="@id/iv_gift" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_bottom"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_8"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_gift" />
+</androidx.constraintlayout.widget.ConstraintLayout>

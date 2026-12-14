@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:tag="layout/dialog_blind_box_rule_0">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="375:445"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/bt_back"
+      android:layout_width="@dimen/dp_30"
+      android:layout_height="@dimen/dp_30"
+      android:layout_marginTop="@dimen/dp_18"
+      android:src="@mipmap/icon_dialog_blind_box__back"
+      android:layout_marginStart="@dimen/dp_14"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/bt_help"
+      android:layout_width="@dimen/dp_30"
+      android:layout_height="@dimen/dp_30"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_18"
+      android:layout_marginRight="@dimen/dp_14"
+      android:src="@mipmap/icon_dialog_blind_box__help"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textColor="@color/white"
+      android:text="@string/blindbox_rule_title"
+      app:layout_constraintBottom_toBottomOf="@id/bt_back"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/bt_back" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:textSize="@dimen/sp_14"
+      android:textColor="@color/white"
+      android:paddingLeft="@dimen/dp_15"
+      android:paddingTop="@dimen/dp_22"
+      android:paddingRight="@dimen/dp_15"
+      android:layout_marginLeft="@dimen/dp_14"
+      android:layout_marginTop="@dimen/dp_68"
+      android:layout_marginRight="@dimen/dp_14"
+      android:layout_marginBottom="@dimen/dp_19"
+      android:text="@string/blindbox_rule_info"
+      android:layout_marginHorizontal="@dimen/dp_14"
+      android:paddingHorizontal="@dimen/dp_15"
+      app:d_radius="@dimen/dp_8"
+      app:drawableType="shape"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:solidColor="#bfb335ea" />
+</androidx.constraintlayout.widget.ConstraintLayout>

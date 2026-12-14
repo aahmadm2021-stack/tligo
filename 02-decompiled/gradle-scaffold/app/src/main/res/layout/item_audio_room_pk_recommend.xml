@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_24">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="50dp"
+      android:layout_height="50dp"
+      android:padding="1dp"
+      android:layout_marginStart="@dimen/dp_17"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#ffffff90"
+      app:strokeWidth="@dimen/dp_1" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView
+      android:id="@id/tv_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_14"
+      android:textColor="@color/white"
+      android:ellipsize="marquee"
+      android:focusable="true"
+      android:focusableInTouchMode="true"
+      android:maxWidth="@dimen/dp_180"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:marqueeRepeatLimit="-1"
+      android:layout_marginStart="@dimen/dp_16"
+      app:layout_constraintBottom_toTopOf="@id/tv_id"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar"
+      app:layout_constraintVertical_chainStyle="packed" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_country"
+      android:layout_width="@dimen/dp_21"
+      android:layout_height="@dimen/dp_14"
+      app:layout_constraintBottom_toBottomOf="@id/tv_name"
+      app:layout_constraintStart_toEndOf="@id/tv_name"
+      app:layout_constraintTop_toTopOf="@id/tv_name" />
+  <TextView
+      android:id="@id/tv_id"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:layout_marginTop="@dimen/dp_2"
+      android:alpha="0.5"
+      android:layout_marginStart="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toBottomOf="@id/tv_name" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView
+      android:id="@id/tv_state"
+      android:layout_width="59dp"
+      android:layout_height="@dimen/dp_25"
+      android:textColor="#ffffff90"
+      android:ellipsize="marquee"
+      android:gravity="center"
+      android:background="@mipmap/ic_audo_room_pk_mode_item_state1"
+      android:focusable="true"
+      android:focusableInTouchMode="true"
+      android:lines="1"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:marqueeRepeatLimit="-1"
+      android:layout_marginEnd="@dimen/dp_16"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_name" />
+  <TextView
+      android:id="@id/tv_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_8"
+      android:layout_marginTop="@dimen/dp_2"
+      app:layout_constraintEnd_toEndOf="@id/tv_state"
+      app:layout_constraintStart_toStartOf="@id/tv_state"
+      app:layout_constraintTop_toBottomOf="@id/tv_state" />
+</androidx.constraintlayout.widget.ConstraintLayout>

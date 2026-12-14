@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/ivBg"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:tag="layout/view_user_info_card_gift_0"
+      android:scaleType="fillCenter"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="158:53"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="#ffee5594"
+      android:tag="layout/view_user_info_card_gift_1"
+      android:layout_marginTop="@dimen/dp_6"
+      android:text="@string/user_card_gift_top3"
+      android:layout_marginStart="@dimen/dp_9"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftSenderAvatar1"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:tag="layout/view_user_info_card_gift_2"
+      android:src="@drawable/nim_avatar_default"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftSender1"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftSender1"
+      app:layout_constraintStart_toStartOf="@id/ivGiftSender1"
+      app:layout_constraintTop_toTopOf="@id/ivGiftSender1" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftSender1"
+      android:layout_width="28dp"
+      android:layout_height="36dp"
+      android:tag="layout/view_user_info_card_gift_3"
+      android:layout_marginBottom="2dp"
+      android:src="@mipmap/ic_user_card_gift_head1"
+      android:layout_marginStart="@dimen/dp_7"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftSenderAvatar2"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:tag="layout/view_user_info_card_gift_4"
+      android:src="@drawable/nim_avatar_default"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftSender2"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftSender2"
+      app:layout_constraintStart_toStartOf="@id/ivGiftSender2"
+      app:layout_constraintTop_toTopOf="@id/ivGiftSender2" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftSender2"
+      android:layout_width="28dp"
+      android:layout_height="36dp"
+      android:tag="layout/view_user_info_card_gift_5"
+      android:layout_marginBottom="2dp"
+      android:src="@mipmap/ic_user_card_gift_head2"
+      android:layout_marginStart="@dimen/dp_2"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/ivGiftSender1" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivGiftSenderAvatar3"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:tag="layout/view_user_info_card_gift_6"
+      android:src="@drawable/nim_avatar_default"
+      app:layout_constraintBottom_toBottomOf="@id/ivGiftSender3"
+      app:layout_constraintEnd_toEndOf="@id/ivGiftSender3"
+      app:layout_constraintStart_toStartOf="@id/ivGiftSender3"
+      app:layout_constraintTop_toTopOf="@id/ivGiftSender3" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivGiftSender3"
+      android:layout_width="28dp"
+      android:layout_height="36dp"
+      android:tag="layout/view_user_info_card_gift_7"
+      android:layout_marginBottom="2dp"
+      android:src="@mipmap/ic_user_card_gift_head3"
+      android:layout_marginStart="2dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/ivGiftSender2" />
+</merge>

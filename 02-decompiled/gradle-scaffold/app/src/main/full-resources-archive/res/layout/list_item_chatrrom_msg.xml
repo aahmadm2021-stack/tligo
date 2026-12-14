@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.juxiao.androidx.widget.EmojiTextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/tv_content"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textSize="@dimen/sp_12"
+    android:textStyle="bold"
+    android:textColor="@color/color_FFA8A8"
+    android:padding="@dimen/dp_8"
+    android:lineSpacingExtra="@dimen/dp_1"
+    android:textDirection="locale" />

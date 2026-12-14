@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_50">
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:layout_gravity="start|center_vertical"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_25" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_become_vip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textStyle="bold"
+      android:textColor="@color/color_ffcf891b"
+      android:layout_gravity="end|center_vertical"
+      android:paddingLeft="@dimen/dp_7"
+      android:paddingTop="@dimen/dp_8"
+      android:paddingRight="@dimen/dp_7"
+      android:paddingBottom="@dimen/dp_8"
+      android:text="@string/become_vip"
+      android:includeFontPadding="false"
+      android:drawablePadding="@dimen/dp_4"
+      android:drawableStart="@mipmap/ic_online_become_vip_start"
+      android:drawableEnd="@drawable/bitmap_ic_online_become_vip_end"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/dp_20"
+      android:paddingHorizontal="@dimen/dp_7"
+      android:paddingVertical="@dimen/dp_8"
+      app:d_radius="@dimen/dp_18"
+      app:drawableType="shape"
+      app:endColor="#fff9d78f"
+      app:startColor="#fffde4b4" />
+</FrameLayout>

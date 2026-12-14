@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="80dp">
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/ivAvatar"
+      android:layout_width="48dp"
+      android:layout_height="48dp"
+      android:layout_marginStart="@dimen/dp_26"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:strokeColor="@null" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/tvName"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="16sp"
+      android:textColor="#ff3c0f3e"
+      android:layout_marginStart="16dp"
+      android:layout_marginEnd="@dimen/dp_26"
+      app:layout_constraintBottom_toTopOf="@id/spGender"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/bEnd"
+      app:layout_constraintStart_toEndOf="@id/ivAvatar" />
+  <TextView
+      android:id="@id/tvTime"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ffcecece"
+      android:layout_marginTop="@dimen/dp_1"
+      app:layout_constraintStart_toStartOf="@id/tvName"
+      app:layout_constraintTop_toBottomOf="@id/spGender" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/spGender"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="@id/ivAvatar"
+      app:layout_constraintStart_toStartOf="@id/tvName"
+      app:layout_constraintTop_toTopOf="@id/ivAvatar" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_gender"
+      android:layout_width="@dimen/dp_16"
+      android:layout_height="@dimen/dp_16"
+      app:layout_constraintBottom_toTopOf="@id/tvTime"
+      app:layout_constraintStart_toEndOf="@id/spGender"
+      app:layout_constraintTop_toBottomOf="@id/tvName" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_cf_level"
+      android:layout_width="@dimen/dp_36"
+      android:layout_height="@dimen/dp_16"
+      android:visibility="gone"
+      android:scaleType="fitStart"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/spGender"
+      app:layout_constraintStart_toEndOf="@id/iv_gender"
+      app:layout_constraintTop_toTopOf="@id/spGender"
+      app:layout_goneMarginStart="0dp" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_ml_level"
+      android:layout_width="@dimen/dp_36"
+      android:layout_height="@dimen/dp_16"
+      android:visibility="gone"
+      android:scaleType="fitStart"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintBottom_toBottomOf="@id/spGender"
+      app:layout_constraintStart_toEndOf="@id/iv_cf_level"
+      app:layout_constraintTop_toTopOf="@id/spGender" />
+  <androidx.constraintlayout.widget.Barrier
+      android:id="@id/bEnd"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:barrierDirection="start"
+      app:constraint_referenced_ids="btState,btOpDisAgree,btOpDisAgree" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btState"
+      android:layout_width="wrap_content"
+      android:layout_height="28dp"
+      android:textSize="14sp"
+      android:textColor="#ff008168"
+      android:gravity="center"
+      android:paddingLeft="8dp"
+      android:paddingRight="8dp"
+      android:minWidth="@dimen/dp_60"
+      android:layout_marginEnd="@dimen/dp_26"
+      android:paddingHorizontal="8dp"
+      app:d_radius="@dimen/dp_22"
+      app:drawableType="shape"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btOpAgree"
+      android:layout_width="wrap_content"
+      android:layout_height="28dp"
+      android:textSize="14sp"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:paddingLeft="8dp"
+      android:paddingRight="8dp"
+      android:minWidth="@dimen/dp_60"
+      android:text="@string/agree"
+      android:layout_marginEnd="@dimen/dp_26"
+      android:paddingHorizontal="8dp"
+      app:d_radius="@dimen/dp_22"
+      app:drawableType="gradient"
+      app:endColor="#ff00585b"
+      app:layout_constraintBottom_toTopOf="@id/btOpDisAgree"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_chainStyle="packed"
+      app:startColor="#ff008268" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btOpDisAgree"
+      android:layout_width="wrap_content"
+      android:layout_height="28dp"
+      android:textSize="14sp"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:paddingLeft="8dp"
+      android:paddingRight="8dp"
+      android:layout_marginTop="@dimen/dp_4"
+      android:minWidth="@dimen/dp_60"
+      android:text="@string/disagree"
+      android:layout_marginEnd="@dimen/dp_26"
+      android:paddingHorizontal="8dp"
+      app:d_radius="@dimen/dp_22"
+      app:drawableType="gradient"
+      app:endColor="#fffe525e"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/btOpAgree"
+      app:startColor="#ffff7252" />
+  <View
+      android:layout_width="wrap_content"
+      android:layout_height="1dp"
+      android:background="#fff6f7f9"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tvName" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="96dp">
+  <ImageView
+      android:id="@id/iv_card"
+      android:layout_width="0dp"
+      android:layout_height="80dp"
+      android:layout_marginLeft="8dp"
+      android:layout_marginRight="8dp"
+      android:src="@mipmap/bg_movie_collection_rank_item"
+      android:scaleType="fillCenter"
+      android:layout_marginHorizontal="8dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_thumbnail"
+      android:layout_width="114dp"
+      android:layout_height="64dp"
+      android:layout_marginTop="8dp"
+      android:scaleType="centerCrop"
+      android:layout_marginStart="16dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCorner8Style" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_duration"
+      android:layout_width="0dp"
+      android:layout_height="20dp"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:gravity="end|center_vertical"
+      android:paddingEnd="6dp"
+      app:angle="TOP_BOTTOM"
+      app:drawableType="gradient"
+      app:endColor="#80000000"
+      app:layout_constraintBottom_toBottomOf="@id/iv_thumbnail"
+      app:layout_constraintEnd_toEndOf="@id/iv_thumbnail"
+      app:layout_constraintStart_toStartOf="@id/iv_thumbnail"
+      app:leftBottomRadius="8dp"
+      app:rightBottomRadius="8dp"
+      app:startColor="#00000000" />
+  <TextView
+      android:id="@id/tv_title"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="#fffff1eb"
+      android:ellipsize="end"
+      android:maxLines="2"
+      android:layout_marginStart="12dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_description"
+      app:layout_constraintEnd_toStartOf="@id/iv_favorite"
+      app:layout_constraintStart_toEndOf="@id/iv_thumbnail"
+      app:layout_constraintTop_toTopOf="@id/iv_thumbnail"
+      app:layout_constraintVertical_chainStyle="packed" />
+  <TextView
+      android:id="@id/tv_description"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="#ff666666"
+      android:ellipsize="end"
+      android:layout_marginTop="6dp"
+      android:lines="1"
+      app:layout_constraintBottom_toBottomOf="@id/iv_thumbnail"
+      app:layout_constraintEnd_toStartOf="@id/iv_favorite"
+      app:layout_constraintStart_toStartOf="@id/tv_title"
+      app:layout_constraintTop_toBottomOf="@id/tv_title" />
+  <ImageView
+      android:id="@id/iv_favorite"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:src="@mipmap/ic_movie_favorite_rank_outline"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_title" />
+  <TextView
+      android:id="@id/tv_like_count"
+      android:layout_width="40dp"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      app:layout_constraintEnd_toEndOf="@id/iv_favorite"
+      app:layout_constraintStart_toStartOf="@id/iv_favorite"
+      app:layout_constraintTop_toBottomOf="@id/iv_favorite" />
+  <com.tongdaxing.erban.libcommon.widget.image.AutoDirectionImageView
+      android:id="@id/iv_rank"
+      android:layout_width="38dp"
+      android:layout_height="31dp"
+      android:src="@mipmap/bg_movie_collection_rank_1"
+      android:layout_marginStart="8dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_rank"
+      android:layout_width="24dp"
+      android:layout_height="31dp"
+      android:textSize="16sp"
+      android:textStyle="bold|italic"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_marginStart="2dp"
+      app:layout_constraintStart_toStartOf="@id/iv_rank"
+      app:layout_constraintTop_toTopOf="@id/iv_rank" />
+</androidx.constraintlayout.widget.ConstraintLayout>

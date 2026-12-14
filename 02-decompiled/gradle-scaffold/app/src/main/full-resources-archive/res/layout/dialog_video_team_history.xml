@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom">
+  <com.wooya.mobile.ui.widget.view.LtRImageView
+      android:id="@id/ivBg"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_pks_team_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:431"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/spTop2"
+      app:strokeColor="@null" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivTitle"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_pks_team_title"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:80"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spTop2"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:45"
+      app:layout_constraintEnd_toEndOf="@id/ivTitle"
+      app:layout_constraintStart_toStartOf="@id/ivTitle"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/spTop"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="188:30"
+      app:layout_constraintEnd_toEndOf="@id/ivTitle"
+      app:layout_constraintStart_toStartOf="@id/ivTitle"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintWidth_percent="0.5" />
+  <com.wooya.mobile.ui.widget.view.ShadowTextView
+      android:id="@id/tvTitle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:maxWidth="188dp"
+      android:text="@string/history_record"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/spTop" />
+  <FrameLayout
+      android:id="@id/bt1v1"
+      android:layout_width="122dp"
+      android:layout_height="36dp"
+      android:orientation="horizontal"
+      android:paddingLeft="@dimen/dp_5"
+      android:paddingRight="@dimen/dp_5"
+      android:layout_marginTop="@dimen/dp_11"
+      android:paddingHorizontal="@dimen/dp_5"
+      app:layout_constraintEnd_toStartOf="@id/btTeam"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/ivTitle">
+    <com.wooya.mobile.ui.widget.view.LtRImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_pks_team_sender_red_tab1"
+        app:strokeColor="@null" />
+    <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+        android:id="@id/tvTab1v1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#ffffff90"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="@string/pks_enter_1v1"
+        android:drawableStart="@mipmap/ic_pks_history_type_1v1" />
+  </FrameLayout>
+  <FrameLayout
+      android:id="@id/btTeam"
+      android:layout_width="122dp"
+      android:layout_height="36dp"
+      android:orientation="horizontal"
+      android:paddingLeft="@dimen/dp_5"
+      android:paddingRight="@dimen/dp_5"
+      android:layout_marginTop="@dimen/dp_11"
+      android:paddingHorizontal="@dimen/dp_5"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/bt1v1"
+      app:layout_constraintTop_toBottomOf="@id/ivTitle">
+    <com.wooya.mobile.ui.widget.view.LtRImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_pks_team_sender_blue_tab1"
+        app:strokeColor="@null" />
+    <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+        android:id="@id/tvTabRed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#ffffff90"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="@string/pks_enter_team"
+        android:drawableStart="@mipmap/ic_pks_history_type_nvn" />
+  </FrameLayout>
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/vp"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:layout_marginTop="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/bt1v1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

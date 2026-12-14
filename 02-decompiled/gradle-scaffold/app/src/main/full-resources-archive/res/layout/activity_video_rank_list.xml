@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_video_rank_list_0"
+    android:background="@color/black">
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:adjustViewBounds="true"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.viewpager.RtlViewPagerFixed
+      android:id="@id/view_pager"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:overScrollMode="never"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_indicator_background" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:barBackColor="@color/transparent"
+      app:hasRightImg="true"
+      app:ivRightImgRes="@mipmap/ic_room_mode_video_help"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftImgRes="@drawable/arrow_left_white" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_18"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:layout_marginBottom="@dimen/dp_12"
+      android:text="@string/gift_rank_contribution"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toEndOf="@id/toolbar"
+      app:layout_constraintStart_toStartOf="@id/toolbar" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_indicator_background"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_34"
+      android:layout_marginTop="@dimen/dp_6"
+      app:cardElevation="@dimen/dp_0"
+      app:d_radius="@dimen/dp_17"
+      app:drawableType="shape"
+      app:layout_constraintEnd_toEndOf="@id/magic_indicator"
+      app:layout_constraintStart_toStartOf="@id/magic_indicator"
+      app:layout_constraintTop_toBottomOf="@id/toolbar"
+      app:solidColor="@color/transparent"
+      app:strikeColor="@color/white"
+      app:strikeWidth="1dp" />
+  <com.wooya.mobile.ui.widget.view.GradientBgView
+      android:id="@id/tv_indicator_gradient"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_32"
+      android:layout_gravity="center"
+      android:layout_marginLeft="1dp"
+      android:layout_marginRight="1dp"
+      android:layout_marginHorizontal="1dp"
+      app:gbv_angle="90"
+      app:gbv_radius="@dimen/dp_17"
+      app:gbv_style="fill"
+      app:layout_constraintBottom_toBottomOf="@id/tv_indicator_background"
+      app:layout_constraintEnd_toEndOf="@id/tv_indicator_background"
+      app:layout_constraintStart_toStartOf="@id/tv_indicator_background"
+      app:layout_constraintTop_toTopOf="@id/tv_indicator_background" />
+  <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/magic_indicator"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_32"
+      android:layout_gravity="center"
+      android:layout_marginLeft="@dimen/dp_1"
+      android:layout_marginRight="@dimen/dp_1"
+      android:layout_marginHorizontal="@dimen/dp_1"
+      app:layout_constraintBottom_toBottomOf="@id/tv_indicator_background"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_indicator_background" />
+</androidx.constraintlayout.widget.ConstraintLayout>

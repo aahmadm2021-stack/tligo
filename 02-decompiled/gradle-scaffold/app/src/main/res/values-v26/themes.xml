@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes extracted from resources.arsc (values-v26: 4 entries) -->
+<resources>
+  <style name="Base.Theme.AppCompat" parent="Base.V26.Theme.AppCompat">
+  </style>
+  <style name="Base.Theme.AppCompat.Light" parent="Base.V26.Theme.AppCompat.Light">
+  </style>
+  <style name="Base.V26.Theme.AppCompat" parent="Base.V23.Theme.AppCompat">
+    <item name="colorError">?android:attr/colorError</item>
+  </style>
+  <style name="Base.V26.Theme.AppCompat.Light" parent="Base.V23.Theme.AppCompat.Light">
+    <item name="colorError">?android:attr/colorError</item>
+  </style>
+</resources>

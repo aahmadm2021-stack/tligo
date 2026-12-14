@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/root_layout"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center">
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/gl_iv_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.187" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/gl_iv_top2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.6187" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/gl_tv_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.715" />
+    <com.wooya.mobile.ui.widget.view.AutoRotateImageView
+        android:id="@id/iv_light"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:src="@mipmap/ic_level_up_light"
+        android:alpha="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.tongdaxing.xchat_core.view.OnlineImageView
+        android:id="@id/iv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:scaleType="fillCenter"
+        app:layout_constraintDimensionRatio="375:198"
+        app:layout_constraintTop_toTopOf="@id/gl_iv_top" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_level"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fillCenter"
+        app:layout_constraintDimensionRatio="173:67"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/gl_iv_top2"
+        app:layout_constraintWidth_percent="0.461" />
+    <TextView
+        android:id="@id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        app:layout_constraintBottom_toBottomOf="@id/gl_tv_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/gl_iv_top2" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_close"
+      android:layout_width="48dp"
+      android:layout_height="48dp"
+      android:padding="@dimen/dp_8"
+      android:src="@mipmap/ic_dialog_close_bt"
+      android:alpha="0" />
+</LinearLayout>

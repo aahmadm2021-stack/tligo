@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/ml"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layoutDescription="@xml/view_mascots_chat_scene">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_min_bg"
+      android:layout_width="70dp"
+      android:layout_height="78dp"
+      android:layout_marginBottom="@dimen/dp_90"
+      android:src="@mipmap/ic_mascots_min_bg"
+      android:layout_marginStart="@dimen/dp_13"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <View
+      android:id="@id/v_bg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="#80000000" />
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/iv_big_bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:alpha="0"
+      app:layout_constraintBottom_toBottomOf="@id/sp_big_bottom"
+      app:layout_constraintDimensionRatio="375:394" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/svga_mascots"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:loopCount="-1" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_big_bottom"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:39"
+      app:layout_constraintTop_toBottomOf="@id/sp_mascots" />
+  <FrameLayout
+      android:id="@id/fl_chat"
+      android:layout_width="@dimen/dp_220"
+      android:layout_height="@dimen/dp_72"
+      app:layout_constraintBottom_toTopOf="@id/sp_mascots"
+      app:layout_constraintEnd_toEndOf="@id/sp_mascots">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_chat_bg"
+        android:layout_width="@dimen/dp_220"
+        android:layout_height="@dimen/dp_72" />
+    <com.wooya.mobile.ui.widget.view.AutoPrintAnimTextView
+        android:id="@id/tv_chat"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:scrollbarThumbVertical="@android:color/transparent"
+        android:textSize="@dimen/dp_14"
+        android:textColor="@color/white"
+        android:gravity="center_vertical"
+        android:scrollbars="0x200"
+        android:layout_marginTop="@dimen/dp_13"
+        android:layout_marginBottom="@dimen/dp_19"
+        android:layout_marginStart="@dimen/dp_13"
+        android:layout_marginEnd="@dimen/dp_13"
+        android:lineHeight="@dimen/dp_20" />
+  </FrameLayout>
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_mascots"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintWidth_percent="0.688"
+      app:loopCount="-1" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_close"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:src="@mipmap/ic_dialog_close_bt" />
+</androidx.constraintlayout.motion.widget.MotionLayout>

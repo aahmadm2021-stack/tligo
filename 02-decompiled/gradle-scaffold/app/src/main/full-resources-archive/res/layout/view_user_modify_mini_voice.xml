@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_26"
+      android:layout_marginStart="4dp"
+      app:angle="LEFT_RIGHT"
+      app:d_radius="@dimen/dp_16"
+      app:drawableType="gradient"
+      app:endColor="#fffe525e"
+      app:layout_constraintBottom_toBottomOf="@id/llVoice"
+      app:layout_constraintEnd_toEndOf="@id/llVoice"
+      app:layout_constraintStart_toStartOf="@id/llVoice"
+      app:layout_constraintTop_toTopOf="@id/llVoice"
+      app:startColor="#ffff7252" />
+  <LinearLayout
+      android:id="@id/llVoice"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:orientation="horizontal">
+    <FrameLayout android:layout_width="@dimen/dp_34" android:layout_height="@dimen/dp_34">
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/ivVoiceState"
+          android:layout_width="@dimen/dp_34"
+          android:layout_height="@dimen/dp_34"
+          android:padding="7dp"
+          android:src="@mipmap/ic_user_voice_add"
+          android:scaleType="fitStart" />
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svgaVoiceState"
+          android:layout_width="@dimen/dp_34"
+          android:layout_height="@dimen/dp_34"
+          android:scaleType="fitStart" />
+    </FrameLayout>
+    <FrameLayout
+        android:id="@id/flVoiceBL"
+        android:layout_width="34dp"
+        android:layout_height="8dp"
+        android:visibility="gone"
+        android:layout_marginStart="@dimen/dp_1">
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/ivVoiceBL"
+          android:layout_width="34dp"
+          android:layout_height="8dp"
+          android:src="@mipmap/ic_user_voice1" />
+      <com.opensource.svgaplayer.SVGAImageView
+          android:id="@id/svgaVoiceBL"
+          android:layout_width="34dp"
+          android:layout_height="8dp" />
+    </FrameLayout>
+    <TextView
+        android:id="@id/tvVoiceAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffffffff"
+        android:text="@string/user_voice2"
+        android:layout_marginStart="@dimen/dp_5"
+        android:layout_marginEnd="@dimen/dp_8" />
+    <TextView
+        android:id="@id/tvVoiceTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#ffffffff"
+        android:visibility="gone"
+        android:text="00“"
+        android:layout_marginStart="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_8" />
+  </LinearLayout>
+</merge>

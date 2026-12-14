@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_8">
+  <View
+      android:id="@id/v_bg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_62"
+      android:alpha="0.65"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_index"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_11"
+      android:textColor="@color/white"
+      android:text="04"
+      android:layout_marginStart="@dimen/dp_24"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_index"
+      android:layout_width="@dimen/dp_22"
+      android:layout_height="@dimen/dp_29"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_avater"
+      android:layout_width="@dimen/dp_44"
+      android:layout_height="@dimen/dp_44"
+      android:src="@mipmap/ic_gift_avatar_default"
+      android:layout_marginStart="@dimen/dp_48"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="@null" />
+  <TextView
+      android:id="@id/tv_nick"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ffffffff"
+      android:ellipsize="end"
+      android:layout_marginTop="@dimen/dp_4"
+      android:text="PrimerPrimerPrimerPrimerPrimer"
+      android:lines="1"
+      android:layout_marginStart="@dimen/dp_6"
+      android:layout_marginEnd="@dimen/dp_8"
+      app:layout_constraintEnd_toStartOf="@id/iv_gift"
+      app:layout_constraintStart_toEndOf="@id/iv_avater"
+      app:layout_constraintTop_toTopOf="@id/iv_avater" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_user_level"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_20"
+      android:layout_marginTop="@dimen/dp_1"
+      android:scaleType="fitStart"
+      android:adjustViewBounds="true"
+      android:contentDescription="@null"
+      app:layout_constraintStart_toStartOf="@id/tv_nick"
+      app:layout_constraintTop_toBottomOf="@id/tv_nick" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift"
+      android:layout_width="@dimen/dp_60"
+      android:layout_height="@dimen/dp_60"
+      android:src="@mipmap/icon_blind_box_gift_intermediate"
+      android:layout_marginEnd="@dimen/dp_80"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_coin"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sp_14"
+      android:textStyle="bold"
+      android:textColor="#fffffe36"
+      android:text="x666"
+      android:layout_marginStart="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="@id/iv_gift"
+      app:layout_constraintStart_toEndOf="@id/iv_gift"
+      app:layout_constraintTop_toTopOf="@id/iv_gift" />
+</androidx.constraintlayout.widget.ConstraintLayout>

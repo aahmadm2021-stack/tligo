@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_conner_15dp">
+  <TextView
+      android:id="@id/tv_title"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="15sp"
+      android:textColor="#ff1a1a1a"
+      android:gravity="center_horizontal"
+      android:layout_marginTop="40dp"
+      android:layout_marginStart="20dp"
+      android:layout_marginEnd="20dp" />
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:background="#ffe4e5e6"
+      android:layout_marginTop="30dp" />
+  <RelativeLayout android:layout_width="match_parent" android:layout_height="45dp">
+    <View
+        android:id="@id/one"
+        android:layout_width="0.5dp"
+        android:layout_height="match_parent"
+        android:background="#ffe4e5e6"
+        android:layout_centerHorizontal="true" />
+    <TextView
+        android:id="@id/tv_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textSize="17sp"
+        android:textColor="#ff31b2f7"
+        android:gravity="center"
+        android:layout_toStartOf="@id/one" />
+    <TextView
+        android:id="@id/tv_sure"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textSize="17sp"
+        android:textColor="#ff31b2f7"
+        android:gravity="center"
+        android:layout_toEndOf="@id/one" />
+  </RelativeLayout>
+</LinearLayout>

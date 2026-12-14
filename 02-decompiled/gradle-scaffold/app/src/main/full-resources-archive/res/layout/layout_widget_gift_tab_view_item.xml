@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:minHeight="@dimen/dp_28"
+    android:paddingStart="@dimen/dp_0"
+    android:paddingEnd="@dimen/dp_20">
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:layout_marginTop="@dimen/dp_3">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ivTab"
+        android:layout_width="@dimen/dp_14"
+        android:layout_height="@dimen/dp_14"
+        android:layout_gravity="center_vertical"
+        android:visibility="gone"
+        android:scaleType="fitStart"
+        android:layout_marginEnd="@dimen/dp_2" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_tab_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/white"
+        android:includeFontPadding="false"
+        android:textDirection="locale" />
+  </LinearLayout>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/tv_item_indicator"
+      android:layout_width="@dimen/dp_10"
+      android:layout_height="@dimen/dp_3"
+      android:layout_gravity="center_horizontal"
+      android:src="@mipmap/ic_room_gift_tab_ind" />
+</LinearLayout>

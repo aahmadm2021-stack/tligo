@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/ml"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/fragment_store_tab_0"
+    android:paddingTop="@dimen/dp_15"
+    app:layoutDescription="@xml/fragment_store_tab_scene">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_tab_bg"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_38"
+      android:src="@mipmap/ic_store_tabbar_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="343:38"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_tab_select"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_38"
+      android:src="@mipmap/ic_store_tabbar_select"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="182:38"
+      app:layout_constraintStart_toStartOf="@id/iv_tab_bg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_tab1"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_38"
+      android:textSize="@dimen/dp_16"
+      android:textColor="#ff4e2401"
+      android:gravity="center"
+      android:text="@string/store_tab_sell"
+      app:layout_constraintDimensionRatio="182:38"
+      app:layout_constraintStart_toStartOf="@id/iv_tab_bg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_tab2"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_38"
+      android:textSize="@dimen/dp_16"
+      android:textColor="#fff5ecc9"
+      android:gravity="center"
+      android:text="@string/store_tab_show"
+      app:layout_constraintDimensionRatio="182:38"
+      app:layout_constraintEnd_toEndOf="@id/iv_tab_bg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/vp"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginLeft="@dimen/dp_9"
+      android:layout_marginRight="@dimen/dp_9"
+      android:layout_marginHorizontal="@dimen/dp_9"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_tab_bg" />
+</androidx.constraintlayout.motion.widget.MotionLayout>

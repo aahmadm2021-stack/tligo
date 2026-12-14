@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/layout_container"
+    android:layout_width="@dimen/dp_200"
+    android:layout_height="wrap_content">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/avatar"
+      android:layout_width="@dimen/dp_40"
+      android:layout_height="@dimen/dp_40"
+      android:layout_marginTop="@dimen/dp_12"
+      android:layout_marginBottom="@dimen/dp_12"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_12"
+      android:layout_marginVertical="@dimen/dp_12"
+      app:shapeAppearance="@style/ShapeableImageViewCorner20Style"
+      app:strokeColor="@null" />
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:layout_margin="@dimen/dp_12">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/gift_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_16"
+        android:textColor="@color/text_color_primary"
+        android:textDirection="locale" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/gift_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/text_size_13"
+        android:textColor="@color/text_color_primary"
+        android:textDirection="locale" />
+  </LinearLayout>
+</LinearLayout>

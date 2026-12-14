@@ -1,0 +1,155 @@
+# Professor (البرفيسور) · Security Audit Summary — com.wooya.mobile
+
+- **Total Findings**: 184
+- **Critical**: 17 | **High**: 49 | **Medium**: 101 | **Low**: 17
+
+- **[Critical] SQL Injection via String Concatenation** (CWE-89) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part36.java.txt:663`
+- **[Critical] SQL Injection via String Concatenation** (CWE-89) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part36.java.txt:665`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/gradle-scaffold/app/src/main/res/values/strings.xml:1513`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/configs/BINARY_SECURITY_AUDIT.txt:10`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/configs/BINARY_SECURITY_AUDIT.txt:11`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/configs/BINARY_SECURITY_AUDIT.txt:12`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part33.java.txt:7370`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:6402`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:6412`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:6437`
+- **[Critical] Hardcoded Credential, Private Key, or Secret** (CWE-798) — `02-decompiled/merged-app-helpers/helpers-bundle-27.java.txt:1723`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification** (CWE-295) — `02-decompiled/merged-app-helpers/helpers-bundle-11.java.txt:3232`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification** (CWE-295) — `02-decompiled/merged-app-helpers/helpers-bundle-27.java.txt:1427`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification** (CWE-295) — `02-decompiled/merged-app-helpers/helpers-bundle-27.java.txt:1492`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification** (CWE-295) — `02-decompiled/merged-app-helpers/helpers-bundle-27.java.txt:1493`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification** (CWE-295) — `02-decompiled/merged-app-helpers/helpers-bundle-27.java.txt:1501`
+- **[Critical] Bypassed TLS Certificate or Hostname Verification in DEX** (CWE-295) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:7`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/avroom/fragment/video/RoomGameDetailsFragment.java:267`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/avroom/fragment/video/RoomGameDetailsFragment.java:276`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/dialog/RoomActivityDialog.java:166`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/dialog/RoomActivityDialog.java:170`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/dialog/RoomActivityDialog.java:171`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/youtube/VideoDetailWebFragment.java:434`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/room/youtube/VideoSearchWebDialog.java:1169`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/activity/BaseWebViewActivity.java:251`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/activity/BaseWebViewActivity.java:256`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:150`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:167`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:168`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:172`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:173`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/dialog/WebViewStatusDialog.java:178`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part54.java.txt:5549`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part54.java.txt:5552`
+- **[High] Unsafe WebView JavaScript or JS Bridge Exposure** (CWE-749) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part54.java.txt:5553`
+- **[High] Potential Zip Slip Path Traversal** (CWE-22) — `02-decompiled/merged-app-helpers/helpers-bundle-19.java.txt:6184`
+- **[High] Potential Zip Slip Path Traversal** (CWE-22) — `02-decompiled/merged-app-helpers/helpers-bundle-19.java.txt:6186`
+- **[High] Potential Zip Slip Path Traversal** (CWE-22) — `02-decompiled/merged-app-helpers/helpers-bundle-37.java.txt:494`
+- **[High] High-Entropy Secret / Token Candidate (Shannon H=3.72)** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f.java.txt:77`
+- **[High] High-Entropy Secret / Token Candidate (Shannon H=3.69)** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f.java.txt:88`
+- **[High] High-Entropy Secret / Token Candidate (Shannon H=3.88)** (CWE-798) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part17.java.txt:9216`
+- **[High] OS Command Execution Call (Runtime.exec / ProcessBuilder)** (CWE-78) — `02-decompiled/merged-app-helpers/helpers-bundle-37.java.txt:828`
+- **[High] Cleartext HTTP Traffic Permitted** (CWE-319) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:124`
+- **[High] Cleartext HTTP Traffic Permitted** (CWE-319) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/network_security_config.xml:3`
+- **[High] WebView File / Universal Origin Access Enabled** (CWE-200) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/web/activity/CommonWebViewActivity.java:269`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part14.java.txt:1758`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part17.java.txt:1910`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part20.java.txt:5360`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part34.java.txt:623`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part40.java.txt:5533`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part45.java.txt:4932`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part45.java.txt:10360`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part45.java.txt:10445`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part47.java.txt:7682`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part51.java.txt:7525`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/merged-app-helpers/helpers-bundle-20.java.txt:3073`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/merged-app-helpers/helpers-bundle-20.java.txt:3122`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/merged-app-helpers/helpers-bundle-43.java.txt:2255`
+- **[High] Weak Cryptography Mode or Hash (ECB / DES / RC4 / MD5 / SHA-1)** (CWE-327) — `02-decompiled/merged-app-helpers/helpers-bundle-43.java.txt:2340`
+- **[High] Weak Block / Stream Cipher Literal in DEX Bytecode** (CWE-327) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:6`
+- **[High] Exported Component Without Permission Protection** (CWE-926) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:200`
+- **[High] Exported Component Without Permission Protection** (CWE-926) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:212`
+- **[High] Exported Component Without Permission Protection** (CWE-926) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:315`
+- **[High] Exported Component Without Permission Protection** (CWE-926) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:476`
+- **[High] Exported Component Without Permission Protection** (CWE-926) — `02-decompiled/gradle-scaffold/app/src/main/AndroidManifest.xml:764`
+- **[High] Sensitive Data Stored in Plaintext SharedPreferences** (CWE-312) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part18.java.txt:8298`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:14`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:18`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes3.dex.summary.java:13`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes3.dex.summary.java:31`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:22`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:33`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes5.dex.summary.java:6`
+- **[Medium] WebView JavaScript / Bridge API Usage in DEX Bytecode** (CWE-749) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes5.dex.summary.java:10`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:58`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:64`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:70`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:71`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes.dex.summary.java:72`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:77`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:78`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:79`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:80`
+- **[Medium] Potentially Unparameterized SQL Query Prefix in DEX Bytecode** (CWE-89) — `02-decompiled/bytecode-summaries/com.wooya.mobile/classes4.dex.summary.java:128`
+- **[Medium] Broad Storage Path Exposed in FileProvider** (CWE-732) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/file_paths.xml:4`
+- **[Medium] Broad Storage Path Exposed in FileProvider** (CWE-732) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/provider_paths.xml:6`
+- **[Medium] Broad Storage Path Exposed in FileProvider** (CWE-732) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/util_code_provider_paths.xml:5`
+- **[Medium] Broad Storage Path Exposed in FileProvider** (CWE-732) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/util_code_provider_paths.xml:6`
+- **[Medium] Broad Storage Path Exposed in FileProvider** (CWE-732) — `02-decompiled/gradle-scaffold/app/src/main/res/xml/util_code_provider_paths.xml:9`
+- **[Medium] Unencrypted HTTP Endpoint URL** (CWE-319) — `02-decompiled/configs/BINARY_SECURITY_AUDIT.txt:16`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/gradle-scaffold/app/src/main/java/com/wooya/mobile/ui/dynamic/fragment/ExpressionFragment.java:38`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f.java.txt:4700`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part5.java.txt:2670`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part5.java.txt:6717`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part5.java.txt:6728`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part8.java.txt:7746`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part8.java.txt:7754`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part9.java.txt:6547`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part9.java.txt:6563`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part10.java.txt:54`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part10.java.txt:923`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part10.java.txt:1141`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part12.java.txt:2845`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part12.java.txt:4898`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part12.java.txt:4908`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part14.java.txt:7927`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part17.java.txt:1301`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part18.java.txt:5823`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part19.java.txt:5593`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part21.java.txt:900`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part21.java.txt:1841`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part21.java.txt:7762`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part22.java.txt:8146`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part22.java.txt:8500`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part22.java.txt:9337`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part23.java.txt:8705`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part26.java.txt:2800`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part26.java.txt:2846`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part26.java.txt:3194`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part28.java.txt:9875`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part33.java.txt:270`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part33.java.txt:2229`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part34.java.txt:3516`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part36.java.txt:3115`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part37.java.txt:3436`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part39.java.txt:926`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part39.java.txt:3458`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part40.java.txt:5487`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part40.java.txt:6914`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part41.java.txt:371`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part44.java.txt:259`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part44.java.txt:4125`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part44.java.txt:7613`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part45.java.txt:3525`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part46.java.txt:284`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part46.java.txt:6039`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:978`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:2653`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part48.java.txt:5459`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part50.java.txt:5763`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part50.java.txt:9544`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part54.java.txt:7243`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part56.java.txt:6735`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/r8-obfuscated-bundles/r8-bucket-a-f-part56.java.txt:6740`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-13.java.txt:2880`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-13.java.txt:2899`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-16.java.txt:2929`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-16.java.txt:2958`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-25.java.txt:1483`
+- **[Medium] Predictable java.util.Random Used in Security Context** (CWE-338) — `02-decompiled/merged-app-helpers/helpers-bundle-25.java.txt:1562`

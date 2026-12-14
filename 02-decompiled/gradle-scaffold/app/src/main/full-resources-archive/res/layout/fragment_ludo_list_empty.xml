@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="vertical">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv"
+        android:layout_width="191dp"
+        android:layout_height="126dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_110"
+        android:src="@mipmap/ic_sud_ludu_game_open_dialog_title3" />
+    <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+        android:id="@id/tvGoMyHomeOpen"
+        android:layout_width="276dp"
+        android:layout_height="46dp"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:paddingLeft="@dimen/dp_16"
+        android:paddingRight="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_40"
+        android:text="@string/go_to_my_room_open"
+        android:includeFontPadding="false"
+        android:paddingHorizontal="@dimen/dp_16"
+        app:d_radius="@dimen/dp_23"
+        app:drawableType="gradient"
+        app:endColor="#fffe525e"
+        app:startColor="#ffff7252" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sp_14"
+        android:textColor="#ff999999"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_16"
+        android:text="@string/sud_game_ludo_list_empty" />
+  </LinearLayout>
+</androidx.core.widget.NestedScrollView>

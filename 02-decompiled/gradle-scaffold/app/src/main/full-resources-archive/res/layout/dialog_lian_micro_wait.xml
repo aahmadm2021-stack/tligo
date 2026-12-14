@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@mipmap/bg_lian_micro_dialog_wait"
+      android:layout_marginTop="@dimen/dp_25" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_room_lian_micro_avatar"
+      android:layout_width="@dimen/dp_81"
+      android:layout_height="@dimen/dp_81"
+      android:src="@mipmap/ic_default_avatar"
+      android:scaleType="centerCrop"
+      android:layout_centerHorizontal="true" />
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:layout_marginTop="100dp"
+      android:layout_centerHorizontal="true">
+    <com.opensource.svgaplayer.SVGAImageView
+        android:layout_width="14dp"
+        android:layout_height="8dp"
+        android:layout_marginEnd="@dimen/dp_3"
+        app:autoPlay="true"
+        app:clearsAfterDetached="true"
+        app:clearsAfterStop="true"
+        app:loopCount="0"
+        app:source="linkMic/inlianmicroleft.svga" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@color/color_333333"
+        android:text="@string/apply_connecting_audio" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:layout_width="14dp"
+        android:layout_height="8dp"
+        android:layout_marginStart="@dimen/dp_3"
+        app:autoPlay="true"
+        app:clearsAfterDetached="true"
+        app:clearsAfterStop="true"
+        app:loopCount="0"
+        app:source="linkMic/inlianmicroright.svga" />
+  </LinearLayout>
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/btn_room_lian_micro_cancel"
+      android:layout_width="198dp"
+      android:layout_height="58dp"
+      android:textSize="@dimen/dp_13"
+      android:textColor="@color/white"
+      android:gravity="center_horizontal"
+      android:background="@mipmap/ic_lian_micro_dialog_wait_btn"
+      android:paddingTop="@dimen/dp_16"
+      android:layout_marginTop="145dp"
+      android:text="@string/cancel_apply"
+      android:layout_centerHorizontal="true" />
+</RelativeLayout>

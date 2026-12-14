@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="@dimen/dp_315"
+      android:layout_height="@dimen/dp_350"
+      android:layout_gravity="center">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:d_radius="@dimen/dp_16"
+        app:drawableType="shape" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_title_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="fillCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_20"
+        android:textStyle="bold"
+        android:textColor="@color/color_fffc6dce"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:text="@string/become_cp_title"
+        android:textDirection="locale"
+        app:layout_constraintBottom_toBottomOf="@id/iv_title_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_title_bg" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_rule_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_13"
+        android:textColor="@color/color_666666"
+        android:layout_marginLeft="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_80"
+        android:layout_marginRight="@dimen/dp_32"
+        android:text="@string/become_couple_rule_content"
+        android:textDirection="locale"
+        android:layout_marginHorizontal="@dimen/dp_32"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_couple_gift"
+        android:layout_width="@dimen/dp_96"
+        android:layout_height="@dimen/dp_96"
+        app:layout_constraintBottom_toTopOf="@id/tv_confirm"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_rule_content" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/tv_confirm"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_40"
+        android:textSize="@dimen/dp_16"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/dp_32"
+        android:minWidth="@dimen/dp_140"
+        android:text="@string/ensure"
+        android:textDirection="locale"
+        app:d_radius="@dimen/dp_20"
+        app:drawableType="shape"
+        app:endColor="@color/color_ffff5284"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:startColor="@color/color_ffff7e73" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

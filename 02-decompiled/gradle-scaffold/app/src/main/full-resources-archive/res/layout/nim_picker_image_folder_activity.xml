@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <LinearLayout
+      android:id="@id/picker_image_folder_loading"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:orientation="vertical"
+      android:layout_centerInParent="true">
+    <TextView
+        android:id="@id/picker_image_folder_loading_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_16"
+        android:textColor="@color/color_grey_999999"
+        android:text="@string/picker_image_album_loading" />
+    <TextView
+        android:id="@id/picker_image_folder_loading_empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/color_grey_999999"
+        android:visibility="gone"
+        android:text="@string/picker_image_album_empty" />
+  </LinearLayout>
+  <ListView
+      android:id="@id/picker_image_folder_listView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:scrollbars="0x0"
+      android:listSelector="@color/transparent"
+      android:cacheColorHint="@color/transparent"
+      android:divider="#11000000"
+      android:dividerHeight="1dp" />
+</RelativeLayout>

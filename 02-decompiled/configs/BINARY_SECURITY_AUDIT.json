@@ -1,0 +1,312 @@
+{
+  "packageName": "com.wooya.mobile",
+  "signingStatus": "RELEASE_VERIFIED_V2_V3",
+  "signingSchemes": [
+    "v2 (APK Signature Scheme)",
+    "v3 (Key Rotation)",
+    "v4"
+  ],
+  "certificates": [],
+  "elfLibraries": [
+    {
+      "path": "lib\/arm64-v8a\/libBugly.so",
+      "abi": "arm64-v8a",
+      "name": "libBugly.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libBugly_Native.so",
+      "abi": "arm64-v8a",
+      "name": "libBugly_Native.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libCNamaSDK.so",
+      "abi": "arm64-v8a",
+      "name": "libCNamaSDK.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora-fdkaac.so",
+      "abi": "arm64-v8a",
+      "name": "libagora-fdkaac.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora-ffmpeg.so",
+      "abi": "arm64-v8a",
+      "name": "libagora-ffmpeg.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora-rtc-sdk.so",
+      "abi": "arm64-v8a",
+      "name": "libagora-rtc-sdk.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora-soundtouch.so",
+      "abi": "arm64-v8a",
+      "name": "libagora-soundtouch.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora_ai_noise_suppression_extension.so",
+      "abi": "arm64-v8a",
+      "name": "libagora_ai_noise_suppression_extension.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora_audio_beauty_extension.so",
+      "abi": "arm64-v8a",
+      "name": "libagora_audio_beauty_extension.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora_content_inspect_extension.so",
+      "abi": "arm64-v8a",
+      "name": "libagora_content_inspect_extension.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libagora_video_encoder_extension.so",
+      "abi": "arm64-v8a",
+      "name": "libagora_video_encoder_extension.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libandroidx.graphics.path.so",
+      "abi": "arm64-v8a",
+      "name": "libandroidx.graphics.path.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libaosl.so",
+      "abi": "arm64-v8a",
+      "name": "libaosl.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libc++_shared.so",
+      "abi": "arm64-v8a",
+      "name": "libc++_shared.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libdatastore_shared_counter.so",
+      "abi": "arm64-v8a",
+      "name": "libdatastore_shared_counter.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libfuai.so",
+      "abi": "arm64-v8a",
+      "name": "libfuai.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libhigh_available_android.so",
+      "abi": "arm64-v8a",
+      "name": "libhigh_available_android.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libhttpdns.so",
+      "abi": "arm64-v8a",
+      "name": "libhttpdns.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libimage_processing_util_jni.so",
+      "abi": "arm64-v8a",
+      "name": "libimage_processing_util_jni.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libligoandroid.so",
+      "abi": "arm64-v8a",
+      "name": "libligoandroid.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libmarsxlog.so",
+      "abi": "arm64-v8a",
+      "name": "libmarsxlog.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libmmkv.so",
+      "abi": "arm64-v8a",
+      "name": "libmmkv.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libndklib-common.so",
+      "abi": "arm64-v8a",
+      "name": "libndklib-common.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": false
+    },
+    {
+      "path": "lib\/arm64-v8a\/libne_audio.so",
+      "abi": "arm64-v8a",
+      "name": "libne_audio.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libsud.so",
+      "abi": "arm64-v8a",
+      "name": "libsud.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "partial",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libsurface_util_jni.so",
+      "abi": "arm64-v8a",
+      "name": "libsurface_util_jni.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libtraceroute.so",
+      "abi": "arm64-v8a",
+      "name": "libtraceroute.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libturingpri_mini.so",
+      "abi": "arm64-v8a",
+      "name": "libturingpri_mini.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libvideo_dec.so",
+      "abi": "arm64-v8a",
+      "name": "libvideo_dec.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    },
+    {
+      "path": "lib\/arm64-v8a\/libvideo_enc.so",
+      "abi": "arm64-v8a",
+      "name": "libvideo_enc.so",
+      "arch": "ELF64",
+      "nxEnabled": true,
+      "relroMode": "full",
+      "pieEnabled": true,
+      "stackCanary": true
+    }
+  ]
+}

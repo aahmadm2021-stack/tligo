@@ -1,0 +1,2570 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [a-f] (part 15)
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c47.java
+// ============================================================================
+package defpackage;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.appcompat.widget.AppCompatTextView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.constraintlayout.widget.Group;
+import com.opensource.svgaplayer.SVGAImageView;
+import com.tongdaxing.erban.libcommon.widget.image.RecycledImageView;
+import com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView;
+import com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c47 extends b47 {
+    public static final SparseIntArray x;
+    public long w;
+
+    static {
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        x = sparseIntArray;
+        sparseIntArray.put(2131362018, 1);
+        sparseIntArray.put(2131362916, 2);
+        sparseIntArray.put(2131365584, 3);
+        sparseIntArray.put(2131362990, 4);
+        sparseIntArray.put(2131362042, 5);
+        sparseIntArray.put(2131362043, 6);
+        sparseIntArray.put(2131363755, 7);
+        sparseIntArray.put(2131364405, 8);
+        sparseIntArray.put(2131364406, 9);
+        sparseIntArray.put(2131363012, 10);
+        sparseIntArray.put(2131362925, 11);
+        sparseIntArray.put(2131362924, 12);
+        sparseIntArray.put(2131362929, 13);
+        sparseIntArray.put(2131362019, 14);
+        sparseIntArray.put(2131362917, 15);
+        sparseIntArray.put(2131363401, 16);
+        sparseIntArray.put(2131362958, 17);
+        sparseIntArray.put(2131362947, 18);
+        sparseIntArray.put(2131362957, 19);
+        sparseIntArray.put(2131362949, 20);
+        sparseIntArray.put(2131365449, 21);
+        sparseIntArray.put(2131365566, 22);
+        sparseIntArray.put(2131365594, 23);
+        sparseIntArray.put(2131363400, 24);
+        sparseIntArray.put(2131363346, 25);
+        sparseIntArray.put(2131362926, 26);
+        sparseIntArray.put(2131363536, 27);
+        sparseIntArray.put(2131365467, 28);
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public c47(View view) {
+        Object[] objArrMapBindings = hbe.mapBindings((q23) null, view, 29, (cbe) null, x);
+        ConstraintLayout constraintLayout = (ConstraintLayout) objArrMapBindings[1];
+        ConstraintLayout constraintLayout2 = (ConstraintLayout) objArrMapBindings[14];
+        RecycledShapeableImageView recycledShapeableImageView = (RecycledShapeableImageView) objArrMapBindings[5];
+        MarqueeTextView marqueeTextView = (MarqueeTextView) objArrMapBindings[6];
+        SVGAImageView sVGAImageView = (SVGAImageView) objArrMapBindings[2];
+        SVGAImageView sVGAImageView2 = (SVGAImageView) objArrMapBindings[15];
+        RecycledImageView recycledImageView = (RecycledImageView) objArrMapBindings[12];
+        RecycledImageView recycledImageView2 = (RecycledImageView) objArrMapBindings[11];
+        RecycledImageView recycledImageView3 = (RecycledImageView) objArrMapBindings[26];
+        AppCompatTextView appCompatTextView = (AppCompatTextView) objArrMapBindings[13];
+        Group group = (Group) objArrMapBindings[4];
+        AppCompatImageView appCompatImageView = (AppCompatImageView) objArrMapBindings[25];
+        AppCompatImageView appCompatImageView2 = (AppCompatImageView) objArrMapBindings[24];
+        AppCompatImageView appCompatImageView3 = (AppCompatImageView) objArrMapBindings[16];
+        AppCompatImageView appCompatImageView4 = (AppCompatImageView) objArrMapBindings[27];
+        RecycledShapeableImageView recycledShapeableImageView2 = (RecycledShapeableImageView) objArrMapBindings[8];
+        MarqueeTextView marqueeTextView2 = (MarqueeTextView) objArrMapBindings[9];
+        TextView textView = (TextView) objArrMapBindings[21];
+        TextView textView2 = (TextView) objArrMapBindings[28];
+        super((q23) null, view, constraintLayout, constraintLayout2, recycledShapeableImageView, marqueeTextView, sVGAImageView, sVGAImageView2, recycledImageView, recycledImageView2, recycledImageView3, appCompatTextView, group, appCompatImageView, appCompatImageView2, appCompatImageView3, appCompatImageView4, recycledShapeableImageView2, marqueeTextView2, textView, textView2, (AppCompatTextView) objArrMapBindings[3], (TextView) objArrMapBindings[23]);
+        this.w = -1L;
+        ((FrameLayout) objArrMapBindings[0]).setTag((Object) null);
+        setRootTag(view);
+        invalidateAll();
+    }
+
+    public final void executeBindings() {
+        synchronized (this) {
+            this.w = 0L;
+        }
+    }
+
+    public final boolean hasPendingBindings() {
+        synchronized (this) {
+            try {
+                return this.w != 0;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void invalidateAll() {
+        synchronized (this) {
+            this.w = 1L;
+        }
+        requestRebind();
+    }
+
+    public final boolean onFieldChange(int i, Object obj, int i2) {
+        return false;
+    }
+
+    public final boolean setVariable(int i, Object obj) {
+        return true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c48.java
+// ============================================================================
+package defpackage;
+
+import java.util.List;
+import java.util.regex.Matcher;
+import kotlin.ranges.IntRange;
+import kotlin.text.MatchResult;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class c48 implements MatchResult {
+    public final Matcher a;
+    public final CharSequence b;
+    public final a3 c;
+    public b48 d;
+
+    public c48(Matcher matcher, CharSequence charSequence) {
+        matcher.getClass();
+        charSequence.getClass();
+        this.a = matcher;
+        this.b = charSequence;
+        this.c = new a3(this, 1);
+    }
+
+    @Override // kotlin.text.MatchResult
+    public final o56 a() {
+        return new o56(this, 18);
+    }
+
+    @Override // kotlin.text.MatchResult
+    public final List b() {
+        b48 b48Var = this.d;
+        if (b48Var != null) {
+            return b48Var;
+        }
+        b48 b48Var2 = new b48(this);
+        this.d = b48Var2;
+        return b48Var2;
+    }
+
+    @Override // kotlin.text.MatchResult
+    public final a3 c() {
+        return this.c;
+    }
+
+    @Override // kotlin.text.MatchResult
+    public final IntRange getRange() {
+        Matcher matcher = this.a;
+        return tda.i(matcher.start(), matcher.end());
+    }
+
+    @Override // kotlin.text.MatchResult
+    public final c48 next() {
+        Matcher matcher = this.a;
+        int iEnd = matcher.end() + (matcher.end() == matcher.start() ? 1 : 0);
+        CharSequence charSequence = this.b;
+        if (iEnd > charSequence.length()) {
+            return null;
+        }
+        Matcher matcher2 = matcher.pattern().matcher(charSequence);
+        matcher2.getClass();
+        if (matcher2.find(iEnd)) {
+            return new c48(matcher2, charSequence);
+        }
+        return null;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c49.java
+// ============================================================================
+package defpackage;
+
+import java.util.Collection;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class c49 implements wv6, rx6, lkd {
+    public static final c49 b = new c49();
+    public final /* synthetic */ wv6 a = dka.a.b(Void.class);
+
+    public final boolean equals(Object obj) {
+        return this == obj;
+    }
+
+    public final List getAnnotations() {
+        return this.a.getAnnotations();
+    }
+
+    public final List getTypeParameters() {
+        return this.a.getTypeParameters();
+    }
+
+    public final boolean h() {
+        return this.a.h();
+    }
+
+    public final int hashCode() {
+        return System.identityHashCode(this);
+    }
+
+    public final List i() {
+        return this.a.i();
+    }
+
+    public final Collection l() {
+        return this.a.l();
+    }
+
+    public final boolean n() {
+        return this.a.n();
+    }
+
+    public final boolean q(Object obj) {
+        return this.a.q(obj);
+    }
+
+    public final Collection r() {
+        return this.a.r();
+    }
+
+    public final String s() {
+        return "kotlin.Nothing";
+    }
+
+    public final String toString() {
+        return "NothingKClass";
+    }
+
+    public final boolean y() {
+        return this.a.y();
+    }
+
+    public final String z() {
+        return "Nothing";
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4b.java
+// ============================================================================
+package defpackage;
+
+import android.content.res.ColorStateList;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Outline;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c4b extends Drawable {
+    public float a;
+    public final Paint b;
+    public final RectF c;
+    public final Rect d;
+    public float e;
+    public ColorStateList h;
+    public PorterDuffColorFilter i;
+    public ColorStateList j;
+    public boolean f = false;
+    public boolean g = true;
+    public PorterDuff.Mode k = PorterDuff.Mode.SRC_IN;
+
+    public c4b(ColorStateList colorStateList, float f) {
+        this.a = f;
+        Paint paint = new Paint(5);
+        this.b = paint;
+        colorStateList = colorStateList == null ? ColorStateList.valueOf(0) : colorStateList;
+        this.h = colorStateList;
+        paint.setColor(colorStateList.getColorForState(getState(), this.h.getDefaultColor()));
+        this.c = new RectF();
+        this.d = new Rect();
+    }
+
+    public final PorterDuffColorFilter a(ColorStateList colorStateList, PorterDuff.Mode mode) {
+        if (colorStateList == null || mode == null) {
+            return null;
+        }
+        return new PorterDuffColorFilter(colorStateList.getColorForState(getState(), 0), mode);
+    }
+
+    public final void b(Rect rect) {
+        float f;
+        if (rect == null) {
+            rect = getBounds();
+        }
+        float f2 = rect.left;
+        float f3 = rect.top;
+        float f4 = rect.right;
+        float f5 = rect.bottom;
+        RectF rectF = this.c;
+        rectF.set(f2, f3, f4, f5);
+        Rect rect2 = this.d;
+        rect2.set(rect);
+        if (this.f) {
+            float f6 = this.e;
+            float f7 = this.a;
+            boolean z = this.g;
+            if (z) {
+                f = (float) (((1.0d - d4b.a) * ((double) f7)) + ((double) (1.5f * f6)));
+            } else {
+                int i = d4b.b;
+                f = 1.5f * f6;
+            }
+            if (z) {
+                f6 = (float) (((1.0d - d4b.a) * ((double) f7)) + ((double) f6));
+            }
+            rect2.inset((int) Math.ceil(f6), (int) Math.ceil(f));
+            rectF.set(rect2);
+        }
+    }
+
+    public final void draw(Canvas canvas) {
+        boolean z;
+        PorterDuffColorFilter porterDuffColorFilter = this.i;
+        Paint paint = this.b;
+        if (porterDuffColorFilter == null || paint.getColorFilter() != null) {
+            z = false;
+        } else {
+            paint.setColorFilter(this.i);
+            z = true;
+        }
+        RectF rectF = this.c;
+        float f = this.a;
+        canvas.drawRoundRect(rectF, f, f, paint);
+        if (z) {
+            paint.setColorFilter((ColorFilter) null);
+        }
+    }
+
+    public final int getOpacity() {
+        return -3;
+    }
+
+    public final void getOutline(Outline outline) {
+        outline.setRoundRect(this.d, this.a);
+    }
+
+    public final boolean isStateful() {
+        ColorStateList colorStateList = this.j;
+        if (colorStateList != null && colorStateList.isStateful()) {
+            return true;
+        }
+        ColorStateList colorStateList2 = this.h;
+        return (colorStateList2 != null && colorStateList2.isStateful()) || super.isStateful();
+    }
+
+    public final void onBoundsChange(Rect rect) {
+        super.onBoundsChange(rect);
+        b(rect);
+    }
+
+    public final boolean onStateChange(int[] iArr) {
+        PorterDuff.Mode mode;
+        ColorStateList colorStateList = this.h;
+        int colorForState = colorStateList.getColorForState(iArr, colorStateList.getDefaultColor());
+        Paint paint = this.b;
+        boolean z = colorForState != paint.getColor();
+        if (z) {
+            paint.setColor(colorForState);
+        }
+        ColorStateList colorStateList2 = this.j;
+        if (colorStateList2 == null || (mode = this.k) == null) {
+            return z;
+        }
+        this.i = a(colorStateList2, mode);
+        return true;
+    }
+
+    public final void setAlpha(int i) {
+        this.b.setAlpha(i);
+    }
+
+    public final void setColorFilter(ColorFilter colorFilter) {
+        this.b.setColorFilter(colorFilter);
+    }
+
+    public final void setTintList(ColorStateList colorStateList) {
+        this.j = colorStateList;
+        this.i = a(colorStateList, this.k);
+        invalidateSelf();
+    }
+
+    public final void setTintMode(PorterDuff.Mode mode) {
+        this.k = mode;
+        this.i = a(this.j, mode);
+        invalidateSelf();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4c.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract class c4c {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4d.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract class c4d extends gd3 implements dx3, ix9, zib, zt5, l0a, py6, ne2, gl8, la9, a47, j75 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4e.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c4e implements ad4 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4f.java
+// ============================================================================
+package defpackage;
+
+import java.security.InvalidKeyException;
+import java.security.MessageDigest;
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract class c4f {
+    public static void a(int i, Object[] objArr) {
+        for (int i2 = 0; i2 < i; i2++) {
+            if (objArr[i2] == null) {
+                eqc.i(ric.b(i2, "at index "));
+                return;
+            }
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.security.InvalidKeyException */
+    public static byte[] b(byte[] bArr) throws InvalidKeyException {
+        if (bArr.length != 32) {
+            throw new InvalidKeyException("Private key must have 32 bytes.");
+        }
+        byte[] bArr2 = new byte[32];
+        bArr2[0] = 9;
+        return c(bArr, bArr2);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.security.InvalidKeyException */
+    public static byte[] c(byte[] bArr, byte[] bArr2) throws InvalidKeyException {
+        int i = 32;
+        if (bArr.length != 32) {
+            throw new InvalidKeyException("Private key must have 32 bytes.");
+        }
+        long[] jArr = new long[11];
+        byte[] bArrCopyOf = Arrays.copyOf(bArr, 32);
+        int i2 = 0;
+        bArrCopyOf[0] = (byte) (bArrCopyOf[0] & 248);
+        byte b = (byte) (bArrCopyOf[31] & 127);
+        bArrCopyOf[31] = b;
+        bArrCopyOf[31] = (byte) (b | 64);
+        if (bArr2.length != 32) {
+            throw new InvalidKeyException("Public key length is not 32-byte");
+        }
+        byte[] bArrCopyOf2 = Arrays.copyOf(bArr2, bArr2.length);
+        bArrCopyOf2[31] = (byte) (bArrCopyOf2[31] & 127);
+        int i3 = 0;
+        while (true) {
+            byte[][] bArr3 = ile.f;
+            if (i3 >= 7) {
+                int i4 = 10;
+                long[] jArr2 = new long[10];
+                for (int i5 = 0; i5 < 10; i5++) {
+                    int i6 = hme.g[i5];
+                    jArr2[i5] = (((((long) (bArrCopyOf2[i6 + 3] & 255)) << 24) | ((((long) (bArrCopyOf2[i6] & 255)) | (((long) (bArrCopyOf2[i6 + 1] & 255)) << 8)) | (((long) (bArrCopyOf2[i6 + 2] & 255)) << 16))) >> hme.h[i5]) & ((long) hme.i[i5 & 1]);
+                }
+                long[] jArr3 = new long[19];
+                long[] jArr4 = new long[19];
+                jArr4[0] = 1;
+                long[] jArr5 = new long[19];
+                jArr5[0] = 1;
+                long[] jArr6 = new long[19];
+                long[] jArr7 = new long[19];
+                long[] jArr8 = new long[19];
+                jArr8[0] = 1;
+                long[] jArr9 = new long[19];
+                long[] jArr10 = new long[19];
+                jArr10[0] = 1;
+                System.arraycopy(jArr2, 0, jArr3, 0, 10);
+                while (i2 < i) {
+                    int i7 = bArrCopyOf[31 - i2] & 255;
+                    int i8 = 0;
+                    while (i8 < 8) {
+                        int i9 = (i7 >> (7 - i8)) & 1;
+                        ile.S(jArr5, jArr3, i9);
+                        ile.S(jArr6, jArr4, i9);
+                        byte[] bArr4 = bArrCopyOf;
+                        long[] jArrCopyOf = Arrays.copyOf(jArr5, 10);
+                        int i10 = i7;
+                        long[] jArr11 = new long[19];
+                        int i11 = i2;
+                        long[] jArr12 = new long[19];
+                        int i12 = i8;
+                        long[] jArr13 = new long[19];
+                        long[] jArr14 = jArr;
+                        long[] jArr15 = new long[19];
+                        long[] jArr16 = new long[19];
+                        long[] jArr17 = jArr10;
+                        long[] jArr18 = new long[19];
+                        long[] jArr19 = new long[19];
+                        hme.y0(jArr5, jArr5, jArr6);
+                        hme.w0(jArr6, jArrCopyOf, jArr6);
+                        long[] jArrCopyOf2 = Arrays.copyOf(jArr3, 10);
+                        hme.y0(jArr3, jArr3, jArr4);
+                        hme.w0(jArr4, jArrCopyOf2, jArr4);
+                        hme.v0(jArr15, jArr3, jArr6);
+                        hme.v0(jArr16, jArr5, jArr4);
+                        hme.t0(jArr15);
+                        hme.r0(jArr15);
+                        hme.t0(jArr16);
+                        hme.r0(jArr16);
+                        long[] jArr20 = jArr3;
+                        System.arraycopy(jArr15, 0, jArrCopyOf2, 0, 10);
+                        hme.y0(jArr15, jArr15, jArr16);
+                        hme.w0(jArr16, jArrCopyOf2, jArr16);
+                        hme.u0(jArr19, jArr15);
+                        hme.u0(jArr18, jArr16);
+                        hme.v0(jArr16, jArr18, jArr2);
+                        hme.t0(jArr16);
+                        hme.r0(jArr16);
+                        System.arraycopy(jArr19, 0, jArr7, 0, 10);
+                        System.arraycopy(jArr16, 0, jArr8, 0, 10);
+                        hme.u0(jArr12, jArr5);
+                        hme.u0(jArr13, jArr6);
+                        hme.v0(jArr9, jArr12, jArr13);
+                        hme.t0(jArr9);
+                        hme.r0(jArr9);
+                        hme.w0(jArr13, jArr12, jArr13);
+                        Arrays.fill(jArr11, 10, 18, 0L);
+                        int i13 = 0;
+                        for (int i14 = 10; i13 < i14; i14 = 10) {
+                            jArr11[i13] = jArr13[i13] * 121665;
+                            i13++;
+                        }
+                        hme.r0(jArr11);
+                        hme.y0(jArr11, jArr11, jArr12);
+                        hme.v0(jArr17, jArr13, jArr11);
+                        hme.t0(jArr17);
+                        hme.r0(jArr17);
+                        ile.S(jArr9, jArr7, i9);
+                        ile.S(jArr17, jArr8, i9);
+                        i8 = i12 + 1;
+                        long[] jArr21 = jArr5;
+                        jArr5 = jArr9;
+                        jArr9 = jArr21;
+                        long[] jArr22 = jArr6;
+                        jArr6 = jArr17;
+                        jArr10 = jArr22;
+                        long[] jArr23 = jArr8;
+                        jArr8 = jArr4;
+                        jArr4 = jArr23;
+                        i7 = i10;
+                        jArr3 = jArr7;
+                        bArrCopyOf = bArr4;
+                        i2 = i11;
+                        jArr = jArr14;
+                        jArr7 = jArr20;
+                    }
+                    i2++;
+                    i = 32;
+                    i4 = 10;
+                }
+                long[] jArr24 = jArr;
+                int i15 = i4;
+                long[] jArr25 = new long[i15];
+                long[] jArr26 = new long[i15];
+                long[] jArr27 = new long[i15];
+                long[] jArr28 = new long[i15];
+                long[] jArr29 = new long[i15];
+                long[] jArr30 = new long[i15];
+                long[] jArr31 = new long[i15];
+                long[] jArr32 = new long[i15];
+                long[] jArr33 = new long[i15];
+                long[] jArr34 = new long[i15];
+                long[] jArr35 = jArr3;
+                long[] jArr36 = new long[i15];
+                hme.u0(jArr26, jArr6);
+                hme.u0(jArr36, jArr26);
+                hme.u0(jArr34, jArr36);
+                hme.s0(jArr27, jArr34, jArr6);
+                hme.s0(jArr28, jArr27, jArr26);
+                hme.u0(jArr34, jArr28);
+                hme.s0(jArr29, jArr34, jArr27);
+                hme.u0(jArr34, jArr29);
+                hme.u0(jArr36, jArr34);
+                hme.u0(jArr34, jArr36);
+                hme.u0(jArr36, jArr34);
+                hme.u0(jArr34, jArr36);
+                hme.s0(jArr30, jArr34, jArr29);
+                hme.u0(jArr34, jArr30);
+                hme.u0(jArr36, jArr34);
+                for (int i16 = 2; i16 < 10; i16 += 2) {
+                    hme.u0(jArr34, jArr36);
+                    hme.u0(jArr36, jArr34);
+                }
+                hme.s0(jArr31, jArr36, jArr30);
+                hme.u0(jArr34, jArr31);
+                hme.u0(jArr36, jArr34);
+                for (int i17 = 2; i17 < 20; i17 += 2) {
+                    hme.u0(jArr34, jArr36);
+                    hme.u0(jArr36, jArr34);
+                }
+                hme.s0(jArr34, jArr36, jArr31);
+                hme.u0(jArr36, jArr34);
+                hme.u0(jArr34, jArr36);
+                for (int i18 = 2; i18 < 10; i18 += 2) {
+                    hme.u0(jArr36, jArr34);
+                    hme.u0(jArr34, jArr36);
+                }
+                hme.s0(jArr32, jArr34, jArr30);
+                hme.u0(jArr34, jArr32);
+                hme.u0(jArr36, jArr34);
+                for (int i19 = 2; i19 < 50; i19 += 2) {
+                    hme.u0(jArr34, jArr36);
+                    hme.u0(jArr36, jArr34);
+                }
+                hme.s0(jArr33, jArr36, jArr32);
+                hme.u0(jArr36, jArr33);
+                hme.u0(jArr34, jArr36);
+                for (int i20 = 2; i20 < 100; i20 += 2) {
+                    hme.u0(jArr36, jArr34);
+                    hme.u0(jArr34, jArr36);
+                }
+                hme.s0(jArr36, jArr34, jArr33);
+                hme.u0(jArr34, jArr36);
+                hme.u0(jArr36, jArr34);
+                for (int i21 = 2; i21 < 50; i21 += 2) {
+                    hme.u0(jArr34, jArr36);
+                    hme.u0(jArr36, jArr34);
+                }
+                hme.s0(jArr34, jArr36, jArr32);
+                hme.u0(jArr36, jArr34);
+                hme.u0(jArr34, jArr36);
+                hme.u0(jArr36, jArr34);
+                hme.u0(jArr34, jArr36);
+                hme.u0(jArr36, jArr34);
+                hme.s0(jArr25, jArr36, jArr28);
+                hme.s0(jArr24, jArr5, jArr25);
+                long[] jArr37 = new long[10];
+                long[] jArr38 = new long[10];
+                long[] jArr39 = new long[11];
+                long[] jArr40 = new long[11];
+                long[] jArr41 = new long[11];
+                hme.s0(jArr37, jArr2, jArr24);
+                hme.y0(jArr38, jArr2, jArr24);
+                long[] jArr42 = new long[10];
+                jArr42[0] = 486662;
+                hme.y0(jArr40, jArr38, jArr42);
+                hme.s0(jArr40, jArr40, jArr4);
+                hme.y0(jArr40, jArr40, jArr35);
+                hme.s0(jArr40, jArr40, jArr37);
+                hme.s0(jArr40, jArr40, jArr35);
+                for (int i22 = 0; i22 < 10; i22++) {
+                    jArr39[i22] = jArr40[i22] * 4;
+                }
+                hme.r0(jArr39);
+                hme.s0(jArr40, jArr37, jArr4);
+                hme.w0(jArr40, jArr40, jArr4);
+                hme.s0(jArr41, jArr38, jArr35);
+                hme.y0(jArr40, jArr40, jArr41);
+                hme.u0(jArr40, jArr40);
+                if (MessageDigest.isEqual(hme.x0(jArr39), hme.x0(jArr40))) {
+                    return hme.x0(jArr24);
+                }
+                l10.k("Arithmetic error in curve multiplication with the public key: ".concat(k3f.a(bArr2)));
+                return null;
+            }
+            if (MessageDigest.isEqual(bArr3[i3], bArrCopyOf2)) {
+                throw new InvalidKeyException("Banned public key: ".concat(k3f.a(bArr3[i3])));
+            }
+            i3++;
+        }
+    }
+
+    public static byte[] d(byte[] bArr) {
+        if (bArr.length != 16) {
+            l10.n("value must be a block.");
+            return null;
+        }
+        byte[] bArr2 = new byte[16];
+        for (int i = 0; i < 16; i++) {
+            byte b = (byte) ((bArr[i] << 1) & 254);
+            bArr2[i] = b;
+            if (i < 15) {
+                bArr2[i] = (byte) (((byte) ((bArr[i + 1] >> 7) & 1)) | b);
+            }
+        }
+        bArr2[15] = (byte) (((byte) ((bArr[0] >> 7) & 135)) ^ bArr2[15]);
+        return bArr2;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c4g.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class c4g implements s2g {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes4.dex */
+public final class c5 extends e5 {
+    @Override // defpackage.e5
+    public final Object s(Object obj, Object obj2) {
+        i60 i60Var = (i60) obj;
+        xl7 xl7VarApply = i60Var.apply(obj2);
+        wt6.t(xl7VarApply, "AsyncFunction.apply returned null instead of a Future. Did you mean to return immediateFuture(null)? %s", i60Var);
+        return xl7VarApply;
+    }
+
+    @Override // defpackage.e5
+    public final void t(Object obj) {
+        p((xl7) obj);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c50.java
+// ============================================================================
+package defpackage;
+
+import com.google.common.collect.ArrayTable;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes4.dex */
+public final class c50 extends a50 {
+    public final /* synthetic */ ArrayTable b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c50(ArrayTable arrayTable) {
+        super(arrayTable.columnKeyToIndex);
+        this.b = arrayTable;
+    }
+
+    @Override // defpackage.a50
+    public final String b() {
+        return "Column";
+    }
+
+    @Override // defpackage.a50
+    public final Object c(int i) {
+        return new b50(this.b, i, 0);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.a50
+    public final Object d(int i, Object obj) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.a50
+    public final Object put(Object obj, Object obj2) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c51.java
+// ============================================================================
+package defpackage;
+
+import android.graphics.BlendModeColorFilter;
+import android.graphics.PorterDuffColorFilter;
+import android.os.Build;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c51 extends m52 {
+    public final long b;
+    public final int c;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public c51(long j, int i) {
+        BlendModeColorFilter porterDuffColorFilter;
+        if (Build.VERSION.SDK_INT >= 29) {
+            d51.i();
+            porterDuffColorFilter = d51.a(n10.l0(j), ln.O(i));
+        } else {
+            porterDuffColorFilter = new PorterDuffColorFilter(n10.l0(j), ln.P(i));
+        }
+        super(porterDuffColorFilter);
+        this.b = j;
+        this.c = i;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof c51)) {
+            return false;
+        }
+        c51 c51Var = (c51) obj;
+        long j = c51Var.b;
+        int i = k52.h;
+        return uod.a(this.b, j) && this.c == c51Var.c;
+    }
+
+    public final int hashCode() {
+        int i = k52.h;
+        tod todVar = uod.b;
+        return Integer.hashCode(this.c) + (Long.hashCode(this.b) * 31);
+    }
+
+    public final String toString() {
+        return ric.i("BlendModeColorFilter(color=", k52.i(this.b), ", blendMode=", nt2.S(this.c), ")");
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c52.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public class c52 extends b52 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c53.java
+// ============================================================================
+package defpackage;
+
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.BitmapRegionDecoder;
+import android.graphics.Point;
+import android.graphics.Rect;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.Message;
+import java.lang.ref.WeakReference;
+import java.util.concurrent.atomic.AtomicInteger;
+import net.mikaelzero.mojito.view.sketch.core.Sketch;
+import net.mikaelzero.mojito.view.sketch.core.decode.ImageType;
+import net.mikaelzero.mojito.view.sketch.core.zoom.block.DecodeHandler$DecodeErrorException;
+import org.apache.commons.logging.impl.SimpleLog;
+import org.apache.commons.sudcompress.archivers.zip.ZipArchiveOutputStream;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public final class c53 extends Handler {
+    public boolean a;
+    public final WeakReference b;
+    public final lw7 c;
+    public final l73 d;
+    public final tyd e;
+
+    public c53(Looper looper, n61 n61Var) {
+        super(looper);
+        this.b = new WeakReference(n61Var);
+        yg2 yg2Var = Sketch.b(((m61) n61Var.b.b).a).a;
+        this.c = (lw7) yg2Var.f;
+        this.d = (l73) yg2Var.u;
+        this.e = (tyd) yg2Var.l;
+    }
+
+    public final void a(String str) {
+        if (b6b.h(1048578)) {
+            b6b.c("DecodeHandler", "clean. %s", new Object[]{str});
+        }
+        removeMessages(1001);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:126:0x02c5  */
+    /* JADX WARN: Code duplicated, block: B:127:0x02d0  */
+    /* JADX WARN: Code duplicated, block: B:128:0x02e9  */
+    /* JADX WARN: Code duplicated, block: B:129:0x02f4  */
+    /* JADX WARN: Code duplicated, block: B:76:0x01b5  */
+    public final void handleMessage(Message message) {
+        ImageType imageType;
+        long j;
+        String message2;
+        Bitmap bitmapDecodeRegion;
+        int i;
+        n61 n61Var = (n61) this.b.get();
+        if (n61Var != null) {
+            n61Var.c.removeMessages(2001);
+        }
+        if (message.what == 1001) {
+            int i2 = message.arg1;
+            k61 k61Var = (k61) message.obj;
+            if (n61Var == null) {
+                b6b.k("DecodeHandler", "weak reference break. key: %d, block=%s", new Object[]{Integer.valueOf(i2), k61Var.b()});
+            } else {
+                ui1 ui1Var = n61Var.c;
+                if (((AtomicInteger) k61Var.h.b).get() != i2) {
+                    ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BEFORE_KEY_EXPIRED));
+                } else if (k61Var.c()) {
+                    ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_DECODE_PARAM_EMPTY));
+                } else {
+                    gs0 gs0Var = k61Var.e;
+                    if (gs0Var != null) {
+                        int i3 = gs0Var.b;
+                        ImageType imageType2 = (ImageType) gs0Var.e;
+                        Point point = (Point) gs0Var.c;
+                        if (gs0Var.q()) {
+                            Rect rect = new Rect(k61Var.b);
+                            int i4 = k61Var.c;
+                            int i5 = point.x;
+                            int i6 = point.y;
+                            this.e.getClass();
+                            if (i3 != 0 && i3 != 1) {
+                                switch (i3) {
+                                    case 3:
+                                    case 4:
+                                        i = 180;
+                                        break;
+                                    case SimpleLog.LOG_LEVEL_ERROR /* 5 */:
+                                    case SimpleLog.LOG_LEVEL_FATAL /* 6 */:
+                                        i = 90;
+                                        break;
+                                    case SimpleLog.LOG_LEVEL_OFF /* 7 */:
+                                    case ZipArchiveOutputStream.DEFLATED /* 8 */:
+                                        i = 270;
+                                        break;
+                                    default:
+                                        i = 0;
+                                        break;
+                                }
+                                int i7 = 360 - i;
+                                if (i7 == 90) {
+                                    int i8 = rect.top;
+                                    rect.top = rect.left;
+                                    rect.left = i6 - rect.bottom;
+                                    rect.bottom = rect.right;
+                                    rect.right = i6 - i8;
+                                } else if (i7 == 180) {
+                                    int i9 = rect.left;
+                                    int i10 = rect.top;
+                                    rect.left = i5 - rect.right;
+                                    rect.right = i5 - i9;
+                                    rect.top = i6 - rect.bottom;
+                                    rect.bottom = i6 - i10;
+                                } else if (i7 == 270) {
+                                    int i11 = rect.left;
+                                    rect.left = rect.top;
+                                    rect.top = i5 - rect.right;
+                                    rect.right = rect.bottom;
+                                    rect.bottom = i5 - i11;
+                                }
+                            }
+                            BitmapFactory.Options options = new BitmapFactory.Options();
+                            options.inSampleSize = i4;
+                            if (imageType2 != null) {
+                                options.inPreferredConfig = imageType2.getConfig(false);
+                            }
+                            boolean z = this.a;
+                            lw7 lw7Var = this.c;
+                            if (z) {
+                                imageType = imageType2;
+                            } else {
+                                int i12 = options.inSampleSize;
+                                if (i12 < 1) {
+                                    i12 = 1;
+                                }
+                                Bitmap.Config config = options.inPreferredConfig;
+                                int iJ = ls1.j(rect.width(), i12);
+                                int iJ2 = ls1.j(rect.height(), i12);
+                                while (true) {
+                                    if (iJ <= 0 || iJ2 <= 0) {
+                                        ImageType imageType3 = imageType2;
+                                        Bitmap.Config config2 = config;
+                                        i12 /= 2;
+                                        if (i12 == 0) {
+                                            iJ = rect.width();
+                                            iJ2 = rect.height();
+                                        } else {
+                                            iJ = ls1.j(rect.width(), i12);
+                                            iJ2 = ls1.j(rect.height(), i12);
+                                        }
+                                        config = config2;
+                                        imageType2 = imageType3;
+                                    } else {
+                                        imageType = imageType2;
+                                        if (i12 != options.inSampleSize) {
+                                            options.inSampleSize = i12;
+                                        }
+                                        Bitmap bitmapB = lw7Var.b(iJ, iJ2, config);
+                                        if (bitmapB == null) {
+                                            bitmapB = Bitmap.createBitmap(iJ, iJ2, config);
+                                        } else if (b6b.h(131074)) {
+                                            b6b.c("BitmapPoolUtils", "setInBitmapFromPoolForRegionDecoder. options=%dx%d,%s,%d,%d. inBitmap=%s,%d", new Object[]{Integer.valueOf(iJ), Integer.valueOf(iJ2), config, Integer.valueOf(i12), Integer.valueOf(ls1.q(iJ, iJ2, config)), Integer.toHexString(bitmapB.hashCode()), Integer.valueOf(ls1.D(bitmapB))});
+                                        }
+                                        options.inBitmap = bitmapB;
+                                    }
+                                }
+                            }
+                            long jCurrentTimeMillis = System.currentTimeMillis();
+                            try {
+                                if (((BitmapRegionDecoder) gs0Var.f) == null || !gs0Var.q()) {
+                                    bitmapDecodeRegion = null;
+                                } else {
+                                    bitmapDecodeRegion = ((BitmapRegionDecoder) gs0Var.f).decodeRegion(rect, options);
+                                }
+                            } catch (Throwable th) {
+                                th.printStackTrace();
+                                if (yvf.P(th, options)) {
+                                    this.a = true;
+                                    yvf.X(this.d, this.c, (String) gs0Var.d, point.x, point.y, imageType.getMimeType(), options);
+                                    try {
+                                        if (((BitmapRegionDecoder) gs0Var.f) == null || !gs0Var.q()) {
+                                            bitmapDecodeRegion = null;
+                                        } else {
+                                            bitmapDecodeRegion = ((BitmapRegionDecoder) gs0Var.f).decodeRegion(rect, options);
+                                        }
+                                    } catch (Throwable th2) {
+                                        th2.printStackTrace();
+                                        j = jCurrentTimeMillis;
+                                        bitmapDecodeRegion = null;
+                                    }
+                                } else {
+                                    int i13 = point.x;
+                                    int i14 = point.y;
+                                    j = jCurrentTimeMillis;
+                                    if ((th instanceof IllegalArgumentException) && (rect.left < i13 || rect.top < i14 || rect.right > i13 || rect.bottom > i14 || ((message2 = th.getMessage()) != null && (message2.equals("rectangle is outside the image srcRect") || message2.contains("srcRect"))))) {
+                                        String str = (String) gs0Var.d;
+                                        int i15 = point.x;
+                                        int i16 = point.y;
+                                        String mimeType = imageType.getMimeType();
+                                        int i17 = options.inSampleSize;
+                                        this.d.getClass();
+                                        b6b.f("ErrorTracker", "onDecodeRegionError. imageUri=%s, imageSize=%dx%d, imageMimeType= %s, srcRect=%s, inSampleSize=%d", new Object[]{str, Integer.valueOf(i15), Integer.valueOf(i16), mimeType, rect.toString(), Integer.valueOf(i17)});
+                                    }
+                                }
+                                bitmapDecodeRegion = null;
+                                int iCurrentTimeMillis = (int) (System.currentTimeMillis() - j);
+                                if (bitmapDecodeRegion != null) {
+                                    ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BITMAP_NULL));
+                                } else {
+                                    ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BITMAP_NULL));
+                                }
+                            }
+                            j = jCurrentTimeMillis;
+                            int iCurrentTimeMillis2 = (int) (System.currentTimeMillis() - j);
+                            if (bitmapDecodeRegion != null || bitmapDecodeRegion.isRecycled()) {
+                                ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BITMAP_NULL));
+                            } else if (((AtomicInteger) k61Var.h.b).get() != i2) {
+                                n09.i0(bitmapDecodeRegion, (lw7) Sketch.b(((m61) n61Var.b.b).a).a.f);
+                                ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_AFTER_KEY_EXPIRED));
+                            } else {
+                                Bitmap bitmapT = tyd.t(bitmapDecodeRegion, i3, lw7Var);
+                                if (bitmapT == null || bitmapT == bitmapDecodeRegion) {
+                                    if (bitmapDecodeRegion.isRecycled()) {
+                                        ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BITMAP_RECYCLED));
+                                    } else {
+                                        Message messageObtainMessage = ui1Var.obtainMessage(2004);
+                                        messageObtainMessage.arg1 = i2;
+                                        ri1 ri1Var = new ri1();
+                                        ri1Var.b = bitmapDecodeRegion;
+                                        ri1Var.a = k61Var;
+                                        ri1Var.c = iCurrentTimeMillis2;
+                                        messageObtainMessage.obj = ri1Var;
+                                        messageObtainMessage.sendToTarget();
+                                    }
+                                } else if (bitmapT.isRecycled()) {
+                                    ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_ROTATE_BITMAP_RECYCLED));
+                                } else {
+                                    n09.h0(bitmapDecodeRegion, lw7Var);
+                                    bitmapDecodeRegion = bitmapT;
+                                    if (bitmapDecodeRegion.isRecycled()) {
+                                        ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_BITMAP_RECYCLED));
+                                    } else {
+                                        Message messageObtainMessage2 = ui1Var.obtainMessage(2004);
+                                        messageObtainMessage2.arg1 = i2;
+                                        ri1 ri1Var2 = new ri1();
+                                        ri1Var2.b = bitmapDecodeRegion;
+                                        ri1Var2.a = k61Var;
+                                        ri1Var2.c = iCurrentTimeMillis2;
+                                        messageObtainMessage2.obj = ri1Var2;
+                                        messageObtainMessage2.sendToTarget();
+                                    }
+                                }
+                            }
+                        } else {
+                            ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_DECODER_NULL_OR_NOT_READY));
+                        }
+                    } else {
+                        ui1Var.a(i2, k61Var, new DecodeHandler$DecodeErrorException(DecodeHandler$DecodeErrorException.CAUSE_DECODER_NULL_OR_NOT_READY));
+                    }
+                }
+            }
+        }
+        if (n61Var != null) {
+            ui1 ui1Var2 = n61Var.c;
+            ui1Var2.removeMessages(2001);
+            ui1Var2.sendMessageDelayed(ui1Var2.obtainMessage(2001), 30000L);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c54.java
+// ============================================================================
+package defpackage;
+
+import com.tongdaxing.xchat_core.state.UiStateKt;
+import com.wooya.mobile.ui.dynamic.activity.DynamicDetailActivity;
+import com.wooya.mobile.ui.dynamic.fragment.DynamicListFragment;
+import kotlin.collections.EmptyList;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final /* synthetic */ class c54 implements hm3 {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ long b;
+    public final /* synthetic */ long c;
+    public final /* synthetic */ Object d;
+
+    public /* synthetic */ c54(Object obj, long j, long j2, int i) {
+        this.a = i;
+        this.d = obj;
+        this.b = j;
+        this.c = j2;
+    }
+
+    public final void onOk() {
+        int i = this.a;
+        Object obj = this.d;
+        switch (i) {
+            case 0:
+                DynamicDetailActivity dynamicDetailActivity = (DynamicDetailActivity) obj;
+                dynamicDetailActivity.getDialogManager().p();
+                dynamicDetailActivity.getMvpPresenter().D(this.b, this.c, false, UiStateKt.toastDefault, EmptyList.INSTANCE);
+                break;
+            default:
+                DynamicListFragment dynamicListFragment = (DynamicListFragment) obj;
+                jm3 dialogManager = dynamicListFragment.getDialogManager();
+                if (dialogManager != null) {
+                    dialogManager.p();
+                }
+                dynamicListFragment.getMvpPresenter().D(this.b, this.c, false, UiStateKt.toastDefault, EmptyList.INSTANCE);
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c55.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes6.dex */
+public abstract class c55 implements g35 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c56.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public interface c56 {
+    default void showLoading(int i, int i2) {
+    }
+
+    default void showNoData(int i, CharSequence charSequence) {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c57.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public interface c57 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c58.java
+// ============================================================================
+package defpackage;
+
+import android.content.res.ColorStateList;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public class c58 extends Drawable.ConstantState {
+    public qpb a;
+    public id4 b;
+    public ColorStateList c;
+    public ColorStateList d;
+    public ColorStateList e;
+    public PorterDuff.Mode f;
+    public Rect g;
+    public final float h;
+    public float i;
+    public float j;
+    public int k;
+    public float l;
+    public float m;
+    public int n;
+    public int o;
+    public final Paint.Style p;
+
+    public c58(c58 c58Var) {
+        this.c = null;
+        this.d = null;
+        this.e = null;
+        this.f = PorterDuff.Mode.SRC_IN;
+        this.g = null;
+        this.h = 1.0f;
+        this.i = 1.0f;
+        this.k = 255;
+        this.l = 0.0f;
+        this.m = 0.0f;
+        this.n = 0;
+        this.o = 0;
+        this.p = Paint.Style.FILL_AND_STROKE;
+        this.a = c58Var.a;
+        this.b = c58Var.b;
+        this.j = c58Var.j;
+        this.c = c58Var.c;
+        this.d = c58Var.d;
+        this.f = c58Var.f;
+        this.e = c58Var.e;
+        this.k = c58Var.k;
+        this.h = c58Var.h;
+        this.o = c58Var.o;
+        this.i = c58Var.i;
+        this.l = c58Var.l;
+        this.m = c58Var.m;
+        this.n = c58Var.n;
+        this.p = c58Var.p;
+        if (c58Var.g != null) {
+            this.g = new Rect(c58Var.g);
+        }
+    }
+
+    public final int getChangingConfigurations() {
+        return 0;
+    }
+
+    public Drawable newDrawable() {
+        e58 e58Var = new e58(this);
+        e58Var.f = true;
+        e58Var.g = true;
+        return e58Var;
+    }
+
+    public c58(qpb qpbVar) {
+        this.c = null;
+        this.d = null;
+        this.e = null;
+        this.f = PorterDuff.Mode.SRC_IN;
+        this.g = null;
+        this.h = 1.0f;
+        this.i = 1.0f;
+        this.k = 255;
+        this.l = 0.0f;
+        this.m = 0.0f;
+        this.n = 0;
+        this.o = 0;
+        this.p = Paint.Style.FILL_AND_STROKE;
+        this.a = qpbVar;
+        this.b = null;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c59.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public interface c59 {
+    int getNumber();
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5a.java
+// ============================================================================
+package defpackage;
+
+import android.view.View;
+import com.facebook.accountkit.ui.y;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c5a implements View.OnClickListener {
+    public final /* synthetic */ y a;
+
+    public c5a(y yVar) {
+        this.a = yVar;
+    }
+
+    public void onClick(View view) {
+        e5a e5aVar = this.a.e;
+        if (e5aVar != null) {
+            e5aVar.E(view.getContext());
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5b.java
+// ============================================================================
+package defpackage;
+
+import android.database.DataSetObserver;
+import android.os.Parcelable;
+import android.view.View;
+import android.view.ViewGroup;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes4.dex */
+public final class c5b extends uj9 {
+    public final uj9 a;
+    public final /* synthetic */ f5b b;
+
+    public c5b(f5b f5bVar, uj9 uj9Var) {
+        this.b = f5bVar;
+        this.a = uj9Var;
+        uj9Var.registerDataSetObserver(new nx2(this));
+    }
+
+    public final void a() {
+        super.notifyDataSetChanged();
+    }
+
+    @Override // defpackage.uj9
+    public final void destroyItem(ViewGroup viewGroup, int i, Object obj) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        uj9Var.destroyItem(viewGroup, i, obj);
+    }
+
+    @Override // defpackage.uj9
+    public final void finishUpdate(ViewGroup viewGroup) {
+        this.a.finishUpdate(viewGroup);
+    }
+
+    @Override // defpackage.uj9
+    public final int getCount() {
+        return this.a.getCount();
+    }
+
+    @Override // defpackage.uj9
+    public final int getItemPosition(Object obj) {
+        uj9 uj9Var = this.a;
+        int itemPosition = uj9Var.getItemPosition(obj);
+        if (!this.b.B()) {
+            return itemPosition;
+        }
+        if (itemPosition == -1 || itemPosition == -2) {
+            return -2;
+        }
+        return (uj9Var.getCount() - itemPosition) - 1;
+    }
+
+    @Override // defpackage.uj9
+    public final CharSequence getPageTitle(int i) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        return uj9Var.getPageTitle(i);
+    }
+
+    @Override // defpackage.uj9
+    public final float getPageWidth(int i) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        return uj9Var.getPageWidth(i);
+    }
+
+    @Override // defpackage.uj9
+    public final Object instantiateItem(ViewGroup viewGroup, int i) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        return uj9Var.instantiateItem(viewGroup, i);
+    }
+
+    @Override // defpackage.uj9
+    public final boolean isViewFromObject(View view, Object obj) {
+        return this.a.isViewFromObject(view, obj);
+    }
+
+    @Override // defpackage.uj9
+    public final void notifyDataSetChanged() {
+        this.a.notifyDataSetChanged();
+    }
+
+    @Override // defpackage.uj9
+    public final void registerDataSetObserver(DataSetObserver dataSetObserver) {
+        this.a.registerDataSetObserver(dataSetObserver);
+    }
+
+    @Override // defpackage.uj9
+    public final void restoreState(Parcelable parcelable, ClassLoader classLoader) {
+        this.a.restoreState(parcelable, classLoader);
+    }
+
+    @Override // defpackage.uj9
+    public final Parcelable saveState() {
+        return this.a.saveState();
+    }
+
+    @Override // defpackage.uj9
+    public final void setPrimaryItem(View view, int i, Object obj) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        uj9Var.setPrimaryItem(view, i, obj);
+    }
+
+    @Override // defpackage.uj9
+    public final void startUpdate(ViewGroup viewGroup) {
+        this.a.startUpdate(viewGroup);
+    }
+
+    @Override // defpackage.uj9
+    public final void unregisterDataSetObserver(DataSetObserver dataSetObserver) {
+        this.a.unregisterDataSetObserver(dataSetObserver);
+    }
+
+    @Override // defpackage.uj9
+    public final void finishUpdate(View view) {
+        this.a.finishUpdate(view);
+    }
+
+    @Override // defpackage.uj9
+    public final void startUpdate(View view) {
+        this.a.startUpdate(view);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // defpackage.uj9
+    public final void destroyItem(View view, int i, Object obj) throws UnsupportedOperationException {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        uj9Var.destroyItem(view, i, obj);
+    }
+
+    @Override // defpackage.uj9
+    public final void setPrimaryItem(ViewGroup viewGroup, int i, Object obj) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        uj9Var.setPrimaryItem(viewGroup, i, obj);
+    }
+
+    @Override // defpackage.uj9
+    public final Object instantiateItem(View view, int i) {
+        boolean zB = this.b.B();
+        uj9 uj9Var = this.a;
+        if (zB) {
+            i = (uj9Var.getCount() - i) - 1;
+        }
+        return uj9Var.instantiateItem(view, i);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5c.java
+// ============================================================================
+package defpackage;
+
+import java.util.LinkedHashSet;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class c5c {
+    public static final LinkedHashSet a;
+    public static final c02 b;
+
+    static {
+        List<za5> listH = y42.h(kt6.a, kt6.h, kt6.i, kt6.c, kt6.d, kt6.f);
+        LinkedHashSet linkedHashSet = new LinkedHashSet();
+        for (za5 za5Var : listH) {
+            za5Var.getClass();
+            linkedHashSet.add(new c02(za5Var.b(), za5Var.a.g()));
+        }
+        a = linkedHashSet;
+        za5 za5Var2 = kt6.g;
+        za5Var2.getClass();
+        b = new c02(za5Var2.b(), za5Var2.a.g());
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5d.java
+// ============================================================================
+package defpackage;
+
+import androidx.compose.foundation.gestures.Orientation;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c5d {
+    public static final hre g = n3a.K(new l4d(2), new tcb(0, 11));
+    public final am9 a;
+    public final am9 b = new am9(0.0f);
+    public final cm9 c = new cm9(0);
+    public bia d = bia.e;
+    public long e = q6d.b;
+    public final hm9 f;
+
+    public c5d(Orientation orientation, float f) {
+        this.a = new am9(f);
+        this.f = new hm9(orientation, rs7.e);
+    }
+
+    public final void a(Orientation orientation, bia biaVar, int i, int i2) {
+        float f;
+        float f2 = i2 - i;
+        this.b.setFloatValue(f2);
+        float f3 = biaVar.a;
+        float f4 = biaVar.b;
+        bia biaVar2 = this.d;
+        float f5 = biaVar2.a;
+        am9 am9Var = this.a;
+        if (f3 != f5 || f4 != biaVar2.b) {
+            boolean z = orientation == Orientation.Vertical;
+            if (z) {
+                f3 = f4;
+            }
+            float f6 = z ? biaVar.d : biaVar.c;
+            float floatValue = am9Var.getFloatValue();
+            float f7 = i;
+            float f8 = floatValue + f7;
+            if (f6 <= f8 && (f3 >= floatValue || f6 - f3 <= f7)) {
+                f = (f3 >= floatValue || f6 - f3 > f7) ? 0.0f : f3 - floatValue;
+            } else {
+                f = f6 - f8;
+            }
+            am9Var.setFloatValue(am9Var.getFloatValue() + f);
+            this.d = biaVar;
+        }
+        am9Var.setFloatValue(tda.b(am9Var.getFloatValue(), 0.0f, f2));
+        this.c.setIntValue(i);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5e.java
+// ============================================================================
+package defpackage;
+
+import androidx.camera.core.impl.Timebase;
+import androidx.camera.video.VideoOutput$SourceState;
+import androidx.camera.video.a;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public interface c5e {
+    default void a(euc eucVar, Timebase timebase, boolean z) {
+        b(eucVar);
+    }
+
+    void b(euc eucVar);
+
+    default g69 c() {
+        return xi2.b;
+    }
+
+    default g69 d() {
+        return a.f;
+    }
+
+    default zg4 f(int i, qn1 qn1Var) {
+        return zg4.f;
+    }
+
+    default boolean g() {
+        return true;
+    }
+
+    default v2e h(int i, qn1 qn1Var) {
+        return v2e.a;
+    }
+
+    default g69 i() {
+        return new xi2(Boolean.FALSE);
+    }
+
+    default void e(VideoOutput$SourceState videoOutput$SourceState) {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5f.java
+// ============================================================================
+package defpackage;
+
+import com.google.android.gms.common.internal.Preconditions;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c5f implements u8f {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ String b;
+    public final /* synthetic */ g7f c;
+    public final /* synthetic */ bje d;
+
+    public /* synthetic */ c5f(bje bjeVar, String str, g7f g7fVar, int i) {
+        this.a = i;
+        this.b = str;
+        this.c = g7fVar;
+        this.d = bjeVar;
+    }
+
+    public final void o(b8f b8fVar) {
+        int i = this.a;
+        g7f g7fVar = this.c;
+        String str = this.b;
+        bje bjeVar = this.d;
+        switch (i) {
+            case 0:
+                saf safVar = (saf) b8fVar;
+                kb4 kb4Var = new kb4(safVar.zzc(), 24);
+                ((e8f) bjeVar.b).a(kb4Var, new h42(this, this, safVar, this.b, this.c, 21));
+                break;
+            case 1:
+                saf safVar2 = (saf) b8fVar;
+                String strZzc = safVar2.zzc();
+                jcd jcdVar = new jcd();
+                jcdVar.b = Preconditions.checkNotEmpty(strZzc);
+                if (str == null) {
+                    ((mv5) jcdVar.g).a.add("PASSWORD");
+                } else {
+                    jcdVar.e = str;
+                }
+                bje.i(bjeVar, g7fVar, safVar2, jcdVar, this);
+                break;
+            default:
+                saf safVar3 = (saf) b8fVar;
+                jcd jcdVar2 = new jcd();
+                jcdVar2.b = Preconditions.checkNotEmpty(safVar3.zzc());
+                if (str == null) {
+                    ((mv5) jcdVar2.g).a.add("EMAIL");
+                } else {
+                    jcdVar2.d = str;
+                }
+                bje.i(bjeVar, g7fVar, safVar3, jcdVar2, this);
+                break;
+        }
+    }
+
+    public final void zza(String str) {
+        int i = this.a;
+        g7f g7fVar = this.c;
+        switch (i) {
+            case 0:
+                g7fVar.a(oef.b(str));
+                break;
+            case 1:
+                g7fVar.a(oef.b(str));
+                break;
+            default:
+                g7fVar.a(oef.b(str));
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c5g.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract /* synthetic */ class c5g {
+    public static final /* synthetic */ int[] a;
+
+    static {
+        int[] iArr = new int[rn2.o0().length];
+        a = iArr;
+        try {
+            iArr[3] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            a[4] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            a[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            a[5] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            a[6] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            a[0] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            a[1] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c6.java
+// ============================================================================
+package defpackage;
+
+import android.os.Bundle;
+import com.facebook.AccessTokenSource;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Date;
+import java.util.List;
+import kotlin.collections.EmptyList;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class c6 {
+    public static f6 a(Bundle bundle, AccessTokenSource accessTokenSource, Date date, String str) {
+        Date dateR;
+        String string;
+        String string2 = bundle.getString(f6.ACCESS_TOKEN_KEY);
+        if (string2 == null || (dateR = ryd.r(bundle, f6.EXPIRES_IN_KEY, date)) == null || (string = bundle.getString(f6.USER_ID_KEY)) == null) {
+            return null;
+        }
+        return new f6(string2, str, string, null, null, null, accessTokenSource, dateR, new Date(), ryd.r(bundle, f6.DATA_ACCESS_EXPIRATION_TIME, new Date(0L)), null, 1024, null);
+    }
+
+    public static f6 b(JSONObject jSONObject) {
+        jSONObject.getClass();
+        if (jSONObject.getInt("version") > 1) {
+            bl2.j("Unknown AccessToken serialization format.");
+            return null;
+        }
+        String string = jSONObject.getString("token");
+        Date date = new Date(jSONObject.getLong("expires_at"));
+        JSONArray jSONArray = jSONObject.getJSONArray("permissions");
+        JSONArray jSONArray2 = jSONObject.getJSONArray("declined_permissions");
+        JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("expired_permissions");
+        Date date2 = new Date(jSONObject.getLong("last_refresh"));
+        String string2 = jSONObject.getString("source");
+        string2.getClass();
+        AccessTokenSource accessTokenSourceValueOf = AccessTokenSource.valueOf(string2);
+        String string3 = jSONObject.getString("application_id");
+        String string4 = jSONObject.getString(f6.USER_ID_KEY);
+        Date date3 = new Date(jSONObject.optLong(f6.DATA_ACCESS_EXPIRATION_TIME, 0L));
+        String strOptString = jSONObject.optString(f6.GRAPH_DOMAIN, (String) null);
+        string.getClass();
+        string3.getClass();
+        string4.getClass();
+        jSONArray.getClass();
+        ArrayList arrayListI = ryd.I(jSONArray);
+        jSONArray2.getClass();
+        return new f6(string, string3, string4, arrayListI, ryd.I(jSONArray2), jSONArrayOptJSONArray == null ? new ArrayList() : ryd.I(jSONArrayOptJSONArray), accessTokenSourceValueOf, date, date2, date3, strOptString);
+    }
+
+    public static void c() {
+        mz5 mz5Var = o6.f;
+        f6 f6Var = (f6) mz5Var.m().c;
+        if (f6Var != null) {
+            mz5Var.m().I(new f6(f6Var.getToken(), f6Var.getApplicationId(), f6Var.getUserId(), f6Var.getPermissions(), f6Var.getDeclinedPermissions(), f6Var.getExpiredPermissions(), f6Var.getSource(), new Date(), new Date(), f6Var.getDataAccessExpirationTime(), null, 1024, null), true);
+        }
+    }
+
+    public static f6 d() {
+        return (f6) o6.f.m().c;
+    }
+
+    public static List e(Bundle bundle, String str) {
+        bundle.getClass();
+        ArrayList stringArrayList = bundle.getStringArrayList(str);
+        if (stringArrayList == null) {
+            return EmptyList.INSTANCE;
+        }
+        List listUnmodifiableList = Collections.unmodifiableList(new ArrayList(stringArrayList));
+        listUnmodifiableList.getClass();
+        return listUnmodifiableList;
+    }
+
+    public static boolean f() {
+        f6 f6Var = (f6) o6.f.m().c;
+        return (f6Var == null || f6Var.isExpired()) ? false : true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c60.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class c60 extends d60 {
+    public final String j;
+
+    public c60(String str) {
+        this.j = str;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c62.java
+// ============================================================================
+package defpackage;
+
+import androidx.compose.ui.graphics.colorspace.a;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class c62 {
+    public static final float[] a;
+    public static final float[] b;
+    public static final ued c;
+    public static final ued d;
+    public static final a e;
+    public static final a f;
+    public static final a g;
+    public static final a h;
+    public static final a i;
+    public static final a j;
+    public static final a k;
+    public static final a l;
+    public static final a m;
+    public static final a n;
+    public static final a o;
+    public static final a p;
+    public static final a q;
+    public static final a r;
+    public static final c37 s;
+    public static final c37 t;
+    public static final a u;
+    public static final a v;
+    public static final a w;
+    public static final pb9 x;
+    public static final a62[] y;
+
+    static {
+        float[] fArr = {0.64f, 0.33f, 0.3f, 0.6f, 0.15f, 0.06f};
+        a = fArr;
+        float[] fArr2 = {0.67f, 0.33f, 0.21f, 0.71f, 0.14f, 0.08f};
+        b = fArr2;
+        float[] fArr3 = {0.708f, 0.292f, 0.17f, 0.797f, 0.131f, 0.046f};
+        ued uedVar = new ued(2.4d, 0.9478672985781991d, 0.05213270142180095d, 0.07739938080495357d, 0.04045d);
+        ued uedVar2 = new ued(2.2d, 0.9478672985781991d, 0.05213270142180095d, 0.07739938080495357d, 0.04045d);
+        ued uedVar3 = new ued(-3.0d, 2.0d, 2.0d, 5.591816309728916d, 0.28466892d, 0.55991073d, -0.685490157d);
+        c = uedVar3;
+        ued uedVar4 = new ued(-2.0d, -1.555223d, 1.860454d, 0.012683313515655966d, 18.8515625d, -18.6875d, 6.277394636015326d);
+        d = uedVar4;
+        yle yleVar = n43.f;
+        a aVar = new a("sRGB IEC61966-2.1", fArr, yleVar, uedVar, 0);
+        e = aVar;
+        a aVar2 = new a("sRGB IEC61966-2.1 (Linear)", fArr, yleVar, 1.0d, 0.0f, 1.0f, 1);
+        f = aVar2;
+        a aVar3 = new a("scRGB-nl IEC 61966-2-2:2003", fArr, yleVar, null, new l10(20), new l10(21), -0.799f, 2.399f, uedVar, 2);
+        g = aVar3;
+        a aVar4 = new a("scRGB IEC 61966-2-2:2003", fArr, yleVar, 1.0d, -0.5f, 7.499f, 3);
+        h = aVar4;
+        a aVar5 = new a("Rec. ITU-R BT.709-5", new float[]{0.64f, 0.33f, 0.3f, 0.6f, 0.15f, 0.06f}, yleVar, new ued(2.2222222222222223d, 0.9099181073703367d, 0.09008189262966333d, 0.2222222222222222d, 0.081d), 4);
+        i = aVar5;
+        a aVar6 = new a("Rec. ITU-R BT.2020-1", new float[]{0.708f, 0.292f, 0.17f, 0.797f, 0.131f, 0.046f}, yleVar, new ued(2.2222222222222223d, 0.9096697898662786d, 0.09033021013372146d, 0.2222222222222222d, 0.08145d), 5);
+        j = aVar6;
+        a aVar7 = new a("SMPTE RP 431-2-2007 DCI (P3)", new float[]{0.68f, 0.32f, 0.265f, 0.69f, 0.15f, 0.06f}, new yle(0.314f, 0.351f), 2.6d, 0.0f, 1.0f, 6);
+        k = aVar7;
+        a aVar8 = new a("Display P3", new float[]{0.68f, 0.32f, 0.265f, 0.69f, 0.15f, 0.06f}, yleVar, uedVar, 7);
+        l = aVar8;
+        double d2 = 0.2222222222222222d;
+        double d3 = 0.081d;
+        double d4 = 2.2222222222222223d;
+        double d5 = 0.9099181073703367d;
+        double d6 = 0.09008189262966333d;
+        a aVar9 = new a("NTSC (1953)", fArr2, n43.c, new ued(d4, d5, d6, d2, d3), 8);
+        m = aVar9;
+        a aVar10 = new a("SMPTE-C RGB", new float[]{0.63f, 0.34f, 0.31f, 0.595f, 0.155f, 0.07f}, yleVar, new ued(d4, d5, d6, d2, d3), 9);
+        n = aVar10;
+        a aVar11 = new a("Adobe RGB (1998)", new float[]{0.64f, 0.33f, 0.21f, 0.71f, 0.15f, 0.06f}, yleVar, 2.2d, 0.0f, 1.0f, 10);
+        o = aVar11;
+        a aVar12 = new a("ROMM RGB ISO 22028-2:2013", new float[]{0.7347f, 0.2653f, 0.1596f, 0.8404f, 0.0366f, 1.0E-4f}, n43.d, new ued(1.8d, 1.0d, 0.0d, 0.0625d, 0.031248d), 11);
+        p = aVar12;
+        yle yleVar2 = n43.e;
+        a aVar13 = new a("SMPTE ST 2065-1:2012 ACES", new float[]{0.7347f, 0.2653f, 0.0f, 1.0f, 1.0E-4f, -0.077f}, yleVar2, 1.0d, -65504.0f, 65504.0f, 12);
+        q = aVar13;
+        a aVar14 = new a("Academy S-2014-004 ACEScg", new float[]{0.713f, 0.293f, 0.165f, 0.83f, 0.128f, 0.044f}, yleVar2, 1.0d, -65504.0f, 65504.0f, 13);
+        r = aVar14;
+        c37 c37Var = new c37("Generic XYZ", 12884901889L, 14, 1);
+        s = c37Var;
+        c37 c37Var2 = new c37("Generic L*a*b*", 12884901890L, 15, 0);
+        t = c37Var2;
+        a aVar15 = new a("None", fArr, yleVar, uedVar2, 16);
+        u = aVar15;
+        a aVar16 = new a("Hybrid Log Gamma encoding", fArr3, yleVar, null, new l10(22), new l10(23), 0.0f, 1.0f, uedVar3, 17);
+        v = aVar16;
+        a aVar17 = new a("Perceptual Quantizer encoding", fArr3, yleVar, null, new l10(24), new l10(25), 0.0f, 1.0f, uedVar4, 18);
+        w = aVar17;
+        pb9 pb9Var = new pb9("Oklab", 12884901890L, 19);
+        x = pb9Var;
+        y = new a62[]{aVar, aVar2, aVar3, aVar4, aVar5, aVar6, aVar7, aVar8, aVar9, aVar10, aVar11, aVar12, aVar13, aVar14, c37Var, c37Var2, aVar15, aVar16, aVar17, pb9Var};
+    }
+
+    public static double a(ued uedVar, double d2) {
+        double d3 = d2 < 0.0d ? -1.0d : 1.0d;
+        double d4 = d2 * d3;
+        double d5 = uedVar.b;
+        double d6 = uedVar.c;
+        double d7 = uedVar.d;
+        double d8 = uedVar.e;
+        double d9 = uedVar.f;
+        double d10 = d5 * d4;
+        return (uedVar.g + 1.0d) * d3 * (d10 <= 1.0d ? Math.pow(d10, d6) : Math.exp((d4 - d9) * d7) + d8);
+    }
+
+    public static double b(ued uedVar, double d2) {
+        double d3 = d2 < 0.0d ? -1.0d : 1.0d;
+        double d4 = 1.0d / uedVar.b;
+        double d5 = 1.0d / uedVar.c;
+        double d6 = 1.0d / uedVar.d;
+        double d7 = uedVar.e;
+        double d8 = uedVar.f;
+        double d9 = (d2 * d3) / (uedVar.g + 1.0d);
+        return d3 * (d9 <= 1.0d ? Math.pow(d9, d5) * d4 : (Math.log(d9 - d7) * d6) + d8);
+    }
+
+    public static double c(ued uedVar, double d2) {
+        double d3 = d2 < 0.0d ? -1.0d : 1.0d;
+        double d4 = d2 * d3;
+        double d5 = uedVar.b;
+        double d6 = uedVar.d;
+        double dPow = (Math.pow(d4, d6) * uedVar.c) + d5;
+        return Math.pow((dPow >= 0.0d ? dPow : 0.0d) / ((Math.pow(d4, d6) * uedVar.f) + uedVar.e), uedVar.g) * d3;
+    }
+
+    public static double d(ued uedVar, double d2) {
+        double d3 = d2 < 0.0d ? -1.0d : 1.0d;
+        double d4 = d2 * d3;
+        double d5 = -uedVar.b;
+        double d6 = uedVar.e;
+        double d7 = 1.0d / uedVar.g;
+        return Math.pow(Math.max((Math.pow(d4, d7) * d6) + d5, 0.0d) / ((Math.pow(d4, d7) * (-uedVar.f)) + uedVar.c), 1.0d / uedVar.d) * d3;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c63.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final /* synthetic */ class c63 implements gm7 {
+    public final /* synthetic */ int a = 1;
+    public final /* synthetic */ f8e b;
+
+    public /* synthetic */ c63(om omVar, f8e f8eVar) {
+        this.b = f8eVar;
+    }
+
+    @Override // defpackage.gm7
+    public final void invoke(Object obj) {
+        int i = this.a;
+        f8e f8eVar = this.b;
+        switch (i) {
+            case 0:
+                ga8 ga8Var = (ga8) ((pm) obj);
+                cy cyVar = ga8Var.p;
+                if (cyVar != null) {
+                    v95 v95Var = (v95) cyVar.c;
+                    if (v95Var.w == -1) {
+                        u95 u95VarA = v95Var.a();
+                        u95VarA.u = f8eVar.a;
+                        u95VarA.v = f8eVar.b;
+                        ga8Var.p = new cy(new v95(u95VarA), cyVar.b, (String) cyVar.d);
+                    }
+                }
+                int i2 = f8eVar.a;
+                break;
+            default:
+                ((hy9) obj).a(f8eVar);
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c64.java
+// ============================================================================
+package defpackage;
+
+import androidx.recyclerview.widget.GridLayoutManager;
+import com.wooya.mobile.ui.dynamic.view.DynamicImageGridView;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class c64 extends GridLayoutManager.SpanSizeLookup {
+    public final /* synthetic */ DynamicImageGridView a;
+
+    public c64(DynamicImageGridView dynamicImageGridView) {
+        this.a = dynamicImageGridView;
+    }
+
+    public final int getSpanSize(int i) {
+        int size = this.a.getData().size();
+        if (size != 1) {
+            if (size == 2 || size == 4) {
+                return 3;
+            }
+        } else if (i == 0) {
+            return 4;
+        }
+        return 2;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c65.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class c65 extends s55 implements g65, os3 {
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c66.java
+// ============================================================================
+package defpackage;
+
+import com.tongdaxing.xchat_core.auth.AccountBanInfo;
+import com.tongdaxing.xchat_core.auth.SmsFilterInfo;
+import com.tongdaxing.xchat_core.gift.GiftInfo;
+import com.tongdaxing.xchat_core.room.bean.RoomUserRoleBean;
+import com.tongdaxing.xchat_core.user.bean.history.WatchHistoryInfo;
+import com.tongdaxing.xchat_core.user.bean.labor.LaborInfo;
+import com.tongdaxing.xchat_core.user.bean.labor.LaborUnionInfo;
+import com.tongdaxing.xchat_core.user.bean.medal.MedalDetailInfo;
+import com.tongdaxing.xchat_core.user.bean.medal.MedalWallListBean;
+import com.tongdaxing.xchat_core.user.bean.phone.ApplyBindPhoneState;
+import com.tongdaxing.xchat_core.user.bean.user.MinUserInfo;
+import com.tongdaxing.xchat_core.user.bean.user.UnionInfoBean;
+import com.tongdaxing.xchat_core.user.bean.user.UserHomeWearGalleryBean;
+import com.tongdaxing.xchat_core.user.bean.user.UserTreeInfoBean;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public interface c66 extends h66 {
+    default void A0() {
+    }
+
+    default void C1() {
+    }
+
+    default void F4() {
+    }
+
+    default void P0() {
+    }
+
+    default void b2() {
+    }
+
+    default void b4() {
+    }
+
+    default void d4() {
+    }
+
+    default void h4() {
+    }
+
+    default void i2() {
+    }
+
+    default void k5() {
+    }
+
+    default void q1() {
+    }
+
+    default void r4() {
+    }
+
+    default void t2() {
+    }
+
+    default void z() {
+    }
+
+    default void A5(List list) {
+    }
+
+    default void C(ArrayList arrayList) {
+    }
+
+    default void C4(long j) {
+    }
+
+    default void E5(List list) {
+    }
+
+    default void H(boolean z) {
+    }
+
+    default void H2(String str) {
+    }
+
+    default void I(String str) {
+    }
+
+    default void J1(String str) {
+    }
+
+    default void K(List list) {
+    }
+
+    default void O(List list) {
+    }
+
+    default void P(List list) {
+    }
+
+    default void R3(MedalDetailInfo medalDetailInfo) {
+    }
+
+    default void V1(UserTreeInfoBean userTreeInfoBean) {
+    }
+
+    default void V2(Long l) {
+    }
+
+    default void X(LaborInfo laborInfo) {
+    }
+
+    default void Z(ApplyBindPhoneState applyBindPhoneState) {
+    }
+
+    default void a1(UserHomeWearGalleryBean userHomeWearGalleryBean) {
+    }
+
+    default void c0(UnionInfoBean unionInfoBean) {
+    }
+
+    default void f(AccountBanInfo accountBanInfo) {
+    }
+
+    default void f3(List list) {
+    }
+
+    default void f6(RoomUserRoleBean roomUserRoleBean) {
+    }
+
+    default void g5(List list) {
+    }
+
+    default void l(List list) {
+    }
+
+    default void m5(LaborUnionInfo laborUnionInfo) {
+    }
+
+    default void onFilterSmsSuccess(SmsFilterInfo smsFilterInfo) {
+    }
+
+    default void t6(String str) {
+    }
+
+    default void u(List list) {
+    }
+
+    default void u2(List list) {
+    }
+
+    default void y3(String str) {
+    }
+
+    default void z4(String str) {
+    }
+
+    default void z5(MedalWallListBean medalWallListBean) {
+    }
+
+    default void M(String str, boolean z) {
+    }
+
+    default void P4(GiftInfo giftInfo, MinUserInfo minUserInfo) {
+    }
+
+    default void f4(WatchHistoryInfo watchHistoryInfo, int i) {
+    }
+
+    default void n3(Long l, String str) {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c67.java
+// ============================================================================
+package defpackage;
+
+import androidx.compose.ui.node.LayoutNode;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract /* synthetic */ class c67 {
+    public static final /* synthetic */ int[] a;
+
+    static {
+        int[] iArr = new int[LayoutNode.LayoutState.values().length];
+        try {
+            iArr[LayoutNode.LayoutState.Idle.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        a = iArr;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c68.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public interface c68 extends axb {
+    int consumerIndex();
+
+    void drop();
+
+    Object peek();
+
+    int producerIndex();
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c69.java
+// ============================================================================
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public interface c69 {
+    void a(Object obj);
+
+    void onError(Throwable th);
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c6a.java
+// ============================================================================
+package defpackage;
+
+import android.content.Context;
+import android.content.Intent;
+import android.os.Build;
+import android.os.PowerManager;
+import androidx.work.impl.WorkDatabase;
+import androidx.work.impl.utils.futures.b;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.concurrent.Callable;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class c6a {
+    public static final String l = ts7.f("Processor");
+    public final Context b;
+    public final zg2 c;
+    public final tqe d;
+    public final WorkDatabase e;
+    public final HashMap g = new HashMap();
+    public final HashMap f = new HashMap();
+    public final HashSet i = new HashSet();
+    public final ArrayList j = new ArrayList();
+    public PowerManager.WakeLock a = null;
+    public final Object k = new Object();
+    public final HashMap h = new HashMap();
+
+    public c6a(Context context, zg2 zg2Var, tqe tqeVar, WorkDatabase workDatabase) {
+        this.b = context;
+        this.c = zg2Var;
+        this.d = tqeVar;
+        this.e = workDatabase;
+    }
+
+    public static boolean d(String str, mre mreVar, int i) {
+        String str2 = l;
+        if (mreVar == null) {
+            ts7.d().a(str2, "WorkerWrapper could not be found for " + str);
+            return false;
+        }
+        mreVar.e(i);
+        ts7.d().a(str2, "WorkerWrapper interrupted for " + str);
+        return true;
+    }
+
+    public final void a(nk4 nk4Var) {
+        synchronized (this.k) {
+            this.j.add(nk4Var);
+        }
+    }
+
+    public final mre b(String str) {
+        mre mreVar = (mre) this.f.remove(str);
+        boolean z = mreVar != null;
+        if (!z) {
+            mreVar = (mre) this.g.remove(str);
+        }
+        this.h.remove(str);
+        if (z) {
+            synchronized (this.k) {
+                try {
+                    if (this.f.isEmpty()) {
+                        try {
+                            this.b.startService(vxc.e(this.b));
+                        } catch (Throwable th) {
+                            ts7.d().c(l, "Unable to stop foreground service", th);
+                        }
+                        PowerManager.WakeLock wakeLock = this.a;
+                        if (wakeLock != null) {
+                            wakeLock.release();
+                            this.a = null;
+                        }
+                    }
+                } catch (Throwable th2) {
+                    throw th2;
+                }
+            }
+        }
+        return mreVar;
+    }
+
+    public final mre c(String str) {
+        mre mreVar = (mre) this.f.get(str);
+        return mreVar == null ? (mre) this.g.get(str) : mreVar;
+    }
+
+    public final void e(nk4 nk4Var) {
+        synchronized (this.k) {
+            this.j.remove(nk4Var);
+        }
+    }
+
+    public final void f(pqe pqeVar) {
+        this.d.d.execute(new ih8(15, this, pqeVar));
+    }
+
+    public final void g(String str, k95 k95Var) {
+        synchronized (this.k) {
+            try {
+                ts7.d().e(l, "Moving WorkSpec (" + str + ") to the foreground");
+                mre mreVar = (mre) this.g.remove(str);
+                if (mreVar != null) {
+                    if (this.a == null) {
+                        PowerManager.WakeLock wakeLockA = ije.a(this.b, "ProcessorForegroundLck");
+                        this.a = wakeLockA;
+                        wakeLockA.acquire();
+                    }
+                    this.f.put(str, mreVar);
+                    Intent intentC = vxc.c(this.b, mreVar.c(), k95Var);
+                    Context context = this.b;
+                    if (Build.VERSION.SDK_INT >= 26) {
+                        e90.c0(context, intentC);
+                    } else {
+                        context.startService(intentC);
+                    }
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final boolean h(p7c p7cVar, oba obaVar) {
+        boolean z;
+        pqe pqeVarA = p7cVar.a();
+        String strB = pqeVarA.b();
+        ArrayList arrayList = new ArrayList();
+        bre breVar = (bre) this.e.runInTransaction((Callable) new mh1(this, 3, arrayList, strB));
+        if (breVar == null) {
+            ts7.d().g(l, "Didn't find WorkSpec for id " + pqeVarA);
+            f(pqeVarA);
+            return false;
+        }
+        synchronized (this.k) {
+            try {
+                synchronized (this.k) {
+                    z = c(strB) != null;
+                }
+                if (z) {
+                    Set set = (Set) this.h.get(strB);
+                    if (((p7c) set.iterator().next()).a().a() == pqeVarA.a()) {
+                        set.add(p7cVar);
+                        ts7.d().a(l, "Work " + pqeVarA + " is already enqueued for processing");
+                    } else {
+                        f(pqeVarA);
+                    }
+                    return false;
+                }
+                if (breVar.b() != pqeVarA.a()) {
+                    f(pqeVarA);
+                    return false;
+                }
+                jcd jcdVar = new jcd(this.b, this.c, this.d, this, this.e, breVar, arrayList);
+                jcdVar.E(obaVar);
+                Runnable runnableH = jcdVar.h();
+                b bVarB = runnableH.b();
+                bVarB.d(this.d.d, new zc6(this, 9, bVarB, runnableH));
+                this.g.put(strB, runnableH);
+                HashSet hashSet = new HashSet();
+                hashSet.add(p7cVar);
+                this.h.put(strB, hashSet);
+                this.d.a.execute(runnableH);
+                ts7.d().a(l, c6a.class.getSimpleName() + ": processing " + pqeVarA);
+                return true;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c6b.java
+// ============================================================================
+package defpackage;
+
+import android.content.SharedPreferences;
+import java.util.HashMap;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public final class c6b {
+    public static final HashMap b = new HashMap();
+    public SharedPreferences a;
+}
+
+// ============================================================================
+// ORIGINAL PATH: defpackage/c6c.java
+// ============================================================================
+package defpackage;
+
+import java.lang.reflect.Array;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class c6c extends d6c {
+    public cy f;
+    public float[] g;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.RuntimeException */
+    @Override // defpackage.d6c
+    public final void b(float f, int i) throws RuntimeException {
+        throw new RuntimeException("don't call for custom attribute call setPoint(pos, ConstraintAttribute)");
+    }
+
+    @Override // defpackage.d6c
+    public final void c(p86 p86Var, float f) {
+        this.a.z(f, this.g);
+        cy cyVar = this.f;
+        ((n03[]) cyVar.d)[((int[]) cyVar.c)[0]].m(p86Var, this.g);
+    }
+
+    @Override // defpackage.d6c
+    public final void d(int i) {
+        cy cyVar = this.f;
+        int i2 = cyVar.b;
+        n03[] n03VarArr = (n03[]) cyVar.d;
+        int[] iArr = (int[]) cyVar.c;
+        int iJ = n03VarArr[iArr[0]].j();
+        double[] dArr = new double[i2];
+        this.g = new float[iJ];
+        double[][] dArr2 = (double[][]) Array.newInstance(Double.TYPE, new int[]{i2, iJ});
+        for (int i3 = 0; i3 < i2; i3++) {
+            int i4 = iArr[i3];
+            n03 n03Var = n03VarArr[i4];
+            dArr[i3] = ((double) i4) * 0.01d;
+            n03Var.i(this.g);
+            int i5 = 0;
+            while (true) {
+                float[] fArr = this.g;
+                if (i5 < fArr.length) {
+                    dArr2[i3][i5] = fArr[i5];
+                    i5++;
+                }
+            }
+        }
+        this.a = dl6.q(i, dArr, dArr2);
+    }
+}

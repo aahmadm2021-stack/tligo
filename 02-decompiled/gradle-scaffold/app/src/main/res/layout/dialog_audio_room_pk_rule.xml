@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:tag="layout/dialog_audio_room_pk_rule_0">
+  <com.wooya.mobile.ui.widget.view.RoundFrameLayout
+      android:id="@id/fl_bg"
+      android:layout_width="@dimen/dp_313"
+      android:layout_height="340dp"
+      android:layout_marginTop="@dimen/dp_57"
+      app:d_radius="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.tongdaxing.erban.libcommon.common.widget.TopCropImageView
+        android:id="@id/iv_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@mipmap/ic_audo_room_dialog_bg2" />
+    <com.wooya.mobile.ui.widget.view.GradientBgView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:gbv_angle="90"
+        app:gbv_borderWidth="@dimen/dp_1"
+        app:gbv_endColor="#fffcfd36"
+        app:gbv_radius="@dimen/dp_8"
+        app:gbv_startColor="#ffe4a20a" />
+  </com.wooya.mobile.ui.widget.view.RoundFrameLayout>
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="@dimen/dp_375"
+      android:layout_height="118dp"
+      android:src="@mipmap/ic_audo_room_dialog_top_pk1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.ShadowTextView
+      android:id="@id/tv_title"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textColor="#ffffee01"
+      android:gravity="center_horizontal"
+      android:layout_marginLeft="@dimen/dp_16"
+      android:layout_marginTop="118dp"
+      android:layout_marginRight="@dimen/dp_16"
+      android:text="@string/medal_rule_title"
+      android:layout_marginHorizontal="@dimen/dp_16"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ScrollView
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginLeft="@dimen/dp_16"
+      android:layout_marginTop="@dimen/dp_20"
+      android:layout_marginRight="@dimen/dp_16"
+      android:layout_marginBottom="@dimen/dp_16"
+      android:layout_marginHorizontal="@dimen/dp_16"
+      app:layout_constraintBottom_toTopOf="@id/bt_ok"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintStart_toStartOf="@id/fl_bg"
+      app:layout_constraintTop_toBottomOf="@id/tv_title">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+      <LinearLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:gravity="center_vertical">
+        <com.juxiao.androidx.widget.DrawableTextView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:text="1"
+            android:includeFontPadding="false"
+            app:d_radius="8dp"
+            app:drawableType="shape"
+            app:solidColor="#ffffb100" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/sp_14"
+            android:textColor="#ffffff90"
+            android:gravity="center_horizontal"
+            android:text="@string/room_audio_pk_rule_1"
+            android:layout_marginStart="@dimen/dp_2" />
+      </LinearLayout>
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_1_1" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_1_2" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_1_3" />
+      <LinearLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:gravity="center_vertical"
+          android:layout_marginTop="@dimen/dp_24">
+        <com.juxiao.androidx.widget.DrawableTextView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:text="2"
+            android:includeFontPadding="false"
+            app:d_radius="8dp"
+            app:drawableType="shape"
+            app:solidColor="#ffffb100" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/sp_14"
+            android:textColor="#ffffff90"
+            android:gravity="center_horizontal"
+            android:text="@string/room_audio_pk_rule_2"
+            android:layout_marginStart="@dimen/dp_2" />
+      </LinearLayout>
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_2_1" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_2_2" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sp_14"
+          android:textColor="#ffffff90"
+          android:text="@string/room_audio_pk_rule_2_3" />
+    </LinearLayout>
+  </ScrollView>
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/bt_ok"
+      android:layout_width="89dp"
+      android:layout_height="32dp"
+      android:textSize="@dimen/dp_12"
+      android:textColor="#ffffff90"
+      android:gravity="center"
+      android:background="@mipmap/ic_audo_room_dialog_bt2"
+      android:layout_marginTop="@dimen/dp_24"
+      android:layout_marginBottom="@dimen/dp_33"
+      android:text="@string/ok"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="@id/fl_bg"
+      app:layout_constraintStart_toStartOf="@id/fl_bg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

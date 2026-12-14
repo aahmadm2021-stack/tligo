@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/voice_trans_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+  <RelativeLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_centerInParent="true">
+    <ImageView
+        android:id="@id/trans_fail_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@res/0x7f0802de"
+        android:visibility="gone"
+        android:layout_marginBottom="15dp" />
+    <ProgressBar
+        android:id="@id/refreshing_indicator"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:visibility="gone"
+        android:layout_marginRight="5dp"
+        android:progressDrawable="@drawable/nim_progress_small_white" />
+    <TextView
+        android:id="@id/voice_trans_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/color_black_333333"
+        android:gravity="center"
+        android:layout_toRightOf="@id/refreshing_indicator"
+        android:layout_below="@id/trans_fail_icon"
+        android:layout_centerHorizontal="true" />
+  </RelativeLayout>
+  <TextView
+      android:id="@id/cancel_btn"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="17sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:background="@drawable/nim_red_round_button_selector"
+      android:paddingTop="10dp"
+      android:paddingBottom="10dp"
+      android:layout_marginLeft="10dp"
+      android:layout_marginRight="10dp"
+      android:layout_marginBottom="10dp"
+      android:text="取消"
+      android:layout_alignParentBottom="true" />
+</RelativeLayout>

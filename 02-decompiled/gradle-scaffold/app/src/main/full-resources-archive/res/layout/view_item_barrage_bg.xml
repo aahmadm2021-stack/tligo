@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="44dp"
+    android:layoutDirection="0">
+  <com.wooya.mobile.ui.widget.view.CenterStretchImageView
+      android:id="@id/iv_bg"
+      android:layout_width="0dp"
+      android:layout_height="44dp"
+      android:scaleType="fillCenter"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/view_circle_avatar"
+      android:layout_width="30dp"
+      android:layout_height="30dp"
+      android:padding="@dimen/dp_1"
+      android:layout_marginStart="@dimen/dp_9"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="@color/white"
+      app:strokeWidth="@dimen/dp_1" />
+  <TextView
+      android:id="@id/view_name_tv"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:layout_marginStart="@dimen/dp_6"
+      android:layout_marginEnd="@dimen/dp_25"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/view_circle_avatar"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

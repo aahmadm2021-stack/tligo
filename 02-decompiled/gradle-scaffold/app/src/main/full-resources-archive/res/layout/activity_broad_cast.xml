@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_broad_cast_0">
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/vp"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusbarView
+      android:id="@id/sbv"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_back"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:padding="@dimen/dp_12"
+      android:src="@drawable/uilib_arrow_left"
+      android:tint="@color/color_white"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv"
+      app:tint="@color/color_white" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_pag"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:padding="@dimen/dp_12"
+      android:src="@mipmap/ic_broadcast_backpag"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv" />
+  <TextView
+      android:id="@id/tv_title"
+      android:layout_width="wrap_content"
+      android:layout_height="48dp"
+      android:textSize="@dimen/dp_18"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:gravity="center"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv" />
+  <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/indicator"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_40"
+      app:layout_constraintTop_toBottomOf="@id/tv_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

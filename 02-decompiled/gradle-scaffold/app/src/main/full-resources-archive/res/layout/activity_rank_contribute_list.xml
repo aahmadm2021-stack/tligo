@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_rank_contribute_list_0">
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/view_pager"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:overScrollMode="never"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:barBackColor="@color/transparent"
+      app:hasRightImg="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftImgRes="@drawable/arrow_left_white" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_18"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:layout_marginBottom="@dimen/dp_12"
+      android:text="@string/ligo_rank"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_50"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintStart_toStartOf="@id/toolbar" />
+  <androidx.cardview.widget.CardView
+      android:id="@id/tv_indicator_background"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_34"
+      android:layout_marginLeft="@dimen/dp_38"
+      android:layout_marginTop="@dimen/dp_6"
+      android:layout_marginRight="@dimen/dp_38"
+      android:layout_marginBottom="@dimen/dp_2"
+      android:elevation="@dimen/dp_0"
+      android:layout_marginHorizontal="@dimen/dp_38"
+      app:cardCornerRadius="@dimen/dp_17"
+      app:cardElevation="@dimen/dp_0"
+      app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+      <com.wooya.mobile.ui.widget.view.GradientBgView
+          android:id="@id/tv_indicator_gradient"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:layout_gravity="center"
+          app:gbv_angle="90"
+          app:gbv_radius="@dimen/dp_17"
+          app:gbv_style="fill" />
+      <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+          android:id="@id/magic_indicator"
+          android:layout_width="match_parent"
+          android:layout_height="@dimen/dp_32"
+          android:layout_gravity="center"
+          android:layout_marginLeft="@dimen/dp_1"
+          android:layout_marginRight="@dimen/dp_1"
+          android:layout_marginHorizontal="@dimen/dp_1" />
+    </FrameLayout>
+  </androidx.cardview.widget.CardView>
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/iv_reward"
+      android:layout_width="@dimen/dp_25"
+      android:layout_height="@dimen/dp_25"
+      android:layout_margin="@dimen/dp_10"
+      android:layout_marginEnd="@dimen/dp_6"
+      app:clearsAfterDetached="true"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:loopCount="-1" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/group_area"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:constraint_referenced_ids="tv_area_name, iv_flip" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_area_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:layout_marginBottom="@dimen/dp_12"
+      android:text="@string/global"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toStartOf="@id/iv_flip" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_flip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/ic_rank_contribute_close"
+      android:layout_marginEnd="@dimen/dp_16"
+      app:layout_constraintBottom_toBottomOf="@id/tv_area_name"
+      app:layout_constraintEnd_toStartOf="@id/iv_reward"
+      app:layout_constraintTop_toTopOf="@id/tv_area_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_cp_relation_bind_0"
+    android:background="#fff5f5f5">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:barBackColor="@color/transparent"
+      app:hasLine="true"
+      app:hasRightImg="true"
+      app:ivRightImgRes="@mipmap/ic_relation_bind_rule"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:rightImageState="visible"
+      app:title="@string/relation" />
+  <FrameLayout
+      android:id="@id/tv_indicator_background"
+      android:layout_width="335dp"
+      android:layout_height="42dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/tv_indicator_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        app:d_radius="21dp"
+        app:drawableType="shape"
+        app:solidColor="#fffdf5fa"
+        app:strikeColor="#ffffffff"
+        app:strikeWidth="1dp" />
+    <com.wooya.mobile.ui.widget.magicindicator.MagicIndicator
+        android:id="@id/magic_indicator"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+  </FrameLayout>
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_search_background"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_32"
+      android:layout_marginLeft="20dp"
+      android:layout_marginTop="22dp"
+      android:layout_marginRight="20dp"
+      android:layout_marginHorizontal="20dp"
+      app:d_radius="8dp"
+      app:drawableType="shape"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_indicator_background"
+      app:solidColor="@color/color_fffcfcfc" />
+  <androidx.appcompat.widget.AppCompatEditText
+      android:id="@id/et_search_input"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_32"
+      android:textSize="@dimen/dp_14"
+      android:textColor="@color/color_333333"
+      android:textColorHint="@color/color_999999"
+      android:background="@null"
+      android:paddingLeft="@dimen/dp_9"
+      android:paddingRight="@dimen/dp_9"
+      android:hint="@string/share_search_hint"
+      android:maxLength="16"
+      android:drawablePadding="@dimen/dp_9"
+      android:inputType="text"
+      android:drawableStart="@mipmap/ic_share_search"
+      android:textDirection="locale"
+      android:paddingHorizontal="@dimen/dp_9"
+      app:layout_constraintBottom_toBottomOf="@id/tv_search_background"
+      app:layout_constraintEnd_toStartOf="@id/tv_search"
+      app:layout_constraintStart_toStartOf="@id/tv_search_background"
+      app:layout_constraintTop_toTopOf="@id/tv_search_background" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_search"
+      android:layout_width="wrap_content"
+      android:layout_height="0dp"
+      android:textSize="@dimen/dp_16"
+      android:textColor="#fffe525e"
+      android:gravity="center"
+      android:layout_gravity="center_vertical"
+      android:text="@string/pk_search"
+      android:paddingStart="@dimen/dp_12"
+      android:paddingEnd="@dimen/dp_12"
+      app:layout_constraintBottom_toBottomOf="@id/tv_search_background"
+      app:layout_constraintEnd_toEndOf="@id/tv_search_background"
+      app:layout_constraintTop_toTopOf="@id/tv_search_background" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:layout_marginTop="24dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_search_background">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:padding="@dimen/dp_6"
+          android:overScrollMode="never" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,2751 @@
+// High-Signal R8 Classes (400 classes with URLs/API/Crypto/UI hints)
+
+// ===== R8 CLASS: defpackage/lh5.java =====
+package defpackage;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.databinding.DataBinderMapperImpl;
+import com.juxiao.androidx.widget.DrawableTextView;
+import com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView;
+import com.wooya.mobile.ui.widget.view.DynamicWebview;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class lh5 extends hbe {
+    public static final /* synthetic */ int f = 0;
+    public final AppCompatImageView a;
+    public final AppCompatImageView b;
+    public final DrawableTextView c;
+    public final MarqueeAutoTextView d;
+    public final DynamicWebview e;
+
+    public lh5(q23 q23Var, View view, AppCompatImageView appCompatImageView, AppCompatImageView appCompatImageView2, DrawableTextView drawableTextView, MarqueeAutoTextView marqueeAutoTextView, DynamicWebview dynamicWebview) {
+        super(view, 0, q23Var);
+        this.a = appCompatImageView;
+        this.b = appCompatImageView2;
+        this.c = drawableTextView;
+        this.d = marqueeAutoTextView;
+        this.e = dynamicWebview;
+    }
+
+    public static lh5 bind(View view) {
+        DataBinderMapperImpl dataBinderMapperImpl = r23.a;
+        return (lh5) hbe.bind((Object) null, view, 2131558872);
+    }
+
+    public static lh5 inflate(LayoutInflater layoutInflater) {
+        DataBinderMapperImpl dataBinderMapperImpl = r23.a;
+        return (lh5) hbe.inflateInternal(layoutInflater, 2131558872, (ViewGroup) null, false, (Object) null);
+    }
+}
+
+// ===== R8 CLASS: defpackage/mh5.java =====
+package defpackage;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import com.juxiao.androidx.widget.DrawableTextView;
+import com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView;
+import com.wooya.mobile.ui.widget.view.DynamicWebview;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class mh5 extends lh5 {
+    public static final SparseIntArray h;
+    public long g;
+
+    static {
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        h = sparseIntArray;
+        sparseIntArray.put(2131363379, 1);
+        sparseIntArray.put(2131365607, 2);
+        sparseIntArray.put(2131365859, 3);
+        sparseIntArray.put(2131363296, 4);
+        sparseIntArray.put(2131363208, 5);
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public mh5(View view) {
+        Object[] objArrMapBindings = hbe.mapBindings((q23) null, view, 6, (cbe) null, h);
+        super((q23) null, view, (AppCompatImageView) objArrMapBindings[1], (AppCompatImageView) objArrMapBindings[5], (DrawableTextView) objArrMapBindings[4], (MarqueeAutoTextView) objArrMapBindings[2], (DynamicWebview) objArrMapBindings[3]);
+        this.g = -1L;
+        ((ConstraintLayout) objArrMapBindings[0]).setTag((Object) null);
+        setRootTag(view);
+        invalidateAll();
+    }
+
+    public final void executeBindings() {
+        synchronized (this) {
+            this.g = 0L;
+        }
+    }
+
+    public final boolean hasPendingBindings() {
+        synchronized (this) {
+            try {
+                return this.g != 0;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void invalidateAll() {
+        synchronized (this) {
+            this.g = 1L;
+        }
+        requestRebind();
+    }
+
+    public final boolean onFieldChange(int i, Object obj, int i2) {
+        return false;
+    }
+
+    public final boolean setVariable(int i, Object obj) {
+        return true;
+    }
+}
+
+// ===== R8 CLASS: defpackage/ph5.java =====
+package defpackage;
+
+import android.util.Pair;
+import android.util.SparseArray;
+import androidx.media3.common.ParserException;
+import com.faceunity.wrapper.faceunity;
+import com.google.common.collect.ImmutableList;
+import java.math.RoundingMode;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Objects;
+import java.util.PriorityQueue;
+import java.util.UUID;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class ph5 implements ho4 {
+    public static final byte[] N = {-94, 57, 79, 82, 90, -101, 79, 20, -94, 68, 108, 66, 124, 100, -115, -12};
+    public static final v95 O;
+
+    /* JADX INFO: renamed from: B, reason: collision with root package name */
+    public oh5 f١٢٤B;
+    public int C;
+    public int D;
+
+    /* JADX INFO: renamed from: E, reason: collision with root package name */
+    public int f١٢٥E;
+    public boolean F;
+    public boolean G;
+    public boolean K;
+    public boolean L;
+    public final jfc a;
+    public final int b;
+    public final List c;
+    public final byte[] h;
+    public final lm9 i;
+    public final ced o;
+    public int r;
+    public int s;
+    public long t;
+    public int u;
+    public lm9 v;
+    public long w;
+    public int x;
+    public final g73 j = new g73(17);
+    public final lm9 k = new lm9(16);
+    public final lm9 e = new lm9(gw6.e);
+    public final lm9 f = new lm9(6);
+    public final lm9 g = new lm9();
+    public final ArrayDeque l = new ArrayDeque();
+    public final ArrayDeque m = new ArrayDeque();
+    public final SparseArray d = new SparseArray();
+    public ImmutableList q = ImmutableList.of();
+    public long z = -9223372036854775807L;
+    public long y = -9223372036854775807L;
+    public long A = -9223372036854775807L;
+    public jo4 H = jo4.v0;
+    public ced[] I = new ced[0];
+    public ced[] J = new ced[0];
+    public final as0 n = new as0(new dr4(this, 5));
+    public final jz1 p = new jz1(0);
+    public long M = -1;
+
+    static {
+        u95 u95Var = new u95();
+        u95Var.n = qi8.o("application/x-emsg");
+        O = new v95(u95Var);
+    }
+
+    public ph5(jfc jfcVar, int i, List list, oz9 oz9Var) {
+        this.a = jfcVar;
+        this.b = i;
+        this.c = Collections.unmodifiableList(list);
+        this.o = oz9Var;
+        byte[] bArr = new byte[16];
+        this.h = bArr;
+        this.i = new lm9(bArr);
+    }
+
+    public static ly3 g(ArrayList arrayList) {
+        int i;
+        n49 n49Var;
+        UUID[] uuidArr;
+        n49 n49Var2;
+        int size = arrayList.size();
+        int i2 = 0;
+        int i3 = 0;
+        ArrayList arrayList2 = null;
+        while (i3 < size) {
+            eq8 eq8Var = (eq8) arrayList.get(i3);
+            if (eq8Var.b == 1886614376) {
+                if (arrayList2 == null) {
+                    arrayList2 = new ArrayList();
+                }
+                byte[] bArr = eq8Var.c.a;
+                lm9 lm9Var = new lm9(bArr);
+                if (lm9Var.c < 32) {
+                    i = i2;
+                    n49Var2 = null;
+                    n49Var = null;
+                } else {
+                    lm9Var.M(i2);
+                    int iA = lm9Var.a();
+                    int iM = lm9Var.m();
+                    if (iM != iA) {
+                        rn2.m0("PsshAtomUtil", "Advertised atom size (" + iM + ") does not match buffer size: " + iA);
+                    } else {
+                        int iM2 = lm9Var.m();
+                        if (iM2 != 1886614376) {
+                            yo2.n(iM2, "Atom type is not pssh: ", "PsshAtomUtil");
+                        } else {
+                            int iE = ua1.e(lm9Var.m());
+                            if (iE > 1) {
+                                yo2.n(iE, "Unsupported pssh version: ", "PsshAtomUtil");
+                            } else {
+                                UUID uuid = new UUID(lm9Var.t(), lm9Var.t());
+                                if (iE == 1) {
+                                    int iD = lm9Var.D();
+                                    uuidArr = new UUID[iD];
+                                    int i4 = i2;
+                                    while (i4 < iD) {
+                                        UUID[] uuidArr2 = uuidArr;
+                                        int i5 = i4;
+                                        uuidArr2[i5] = new UUID(lm9Var.t(), lm9Var.t());
+                                        i4 = i5 + 1;
+                                        uuidArr = uuidArr2;
+                                    }
+                                    n49Var = null;
+                                } else {
+                                    n49Var = null;
+                                    uuidArr = null;
+                                }
+                                int iD2 = lm9Var.D();
+                                int iA2 = lm9Var.a();
+                                if (iD2 != iA2) {
+                                    rn2.m0("PsshAtomUtil", "Atom data size (" + iD2 + ") does not match the bytes left: " + iA2);
+                                    n49Var2 = n49Var;
+                                    i = 0;
+                                } else {
+                                    byte[] bArr2 = new byte[iD2];
+                                    i = 0;
+                                    lm9Var.k(0, iD2, bArr2);
+                                    n49Var2 = new n49(uuid, iE, bArr2, uuidArr);
+                                }
+                            }
+                        }
+                    }
+                    i = i2;
+                    n49Var2 = null;
+                    n49Var = null;
+                }
+                n49 n49Var3 = n49Var2 == null ? n49Var : (UUID) n49Var2.b;
+                if (n49Var3 == null) {
+                    rn2.m0("FragmentedMp4Extractor", "Skipped pssh atom (failed to extract uuid)");
+                } else {
+                    arrayList2.add(new ly3.a(n49Var3, "video/mp4", bArr));
+                }
+            } else {
+                i = i2;
+            }
+            i3++;
+            i2 = i;
+        }
+        if (arrayList2 == null) {
+            return null;
+        }
+        return new ly3((List<ly3.a>) arrayList2);
+    }
+
+    public static void h(lm9 lm9Var, int i, xdd xddVar) {
+        lm9Var.M(i + 8);
+        int iM = lm9Var.m();
+        byte[] bArr = ua1.a;
+        if ((iM & 1) != 0) {
+            throw ParserException.createForUnsupportedContainerFeature("Overriding TrackEncryptionBox parameters is unsupported.");
+        }
+        boolean z = (iM & 2) != 0;
+        int iD = lm9Var.D();
+        if (iD == 0) {
+            Arrays.fill(xddVar.l, 0, xddVar.e, false);
+            return;
+        }
+        int i2 = xddVar.e;
+        lm9 lm9Var2 = xddVar.n;
+        if (iD != i2) {
+            StringBuilder sbR = ric.r(iD, "Senc sample count ", " is different from fragment sample count");
+            sbR.append(xddVar.e);
+            throw ParserException.createForMalformedContainer(sbR.toString(), null);
+        }
+        Arrays.fill(xddVar.l, 0, iD, z);
+        lm9Var2.J(lm9Var.a());
+        xddVar.k = true;
+        xddVar.o = true;
+        lm9Var.k(0, lm9Var2.c, lm9Var2.a);
+        lm9Var2.M(0);
+        xddVar.o = false;
+    }
+
+    public static Pair i(long j, lm9 lm9Var) {
+        long jF;
+        long jF2;
+        lm9 lm9Var2 = lm9Var;
+        lm9Var2.M(8);
+        int iE = ua1.e(lm9Var2.m());
+        lm9Var2.N(4);
+        long jB = lm9Var2.B();
+        if (iE == 0) {
+            jF = lm9Var2.B();
+            jF2 = lm9Var2.B();
+        } else {
+            jF = lm9Var2.F();
+            jF2 = lm9Var2.F();
+        }
+        long j2 = jF2 + j;
+        String str = myd.a;
+        long jW = myd.W(jF, 1000000L, jB, RoundingMode.DOWN);
+        lm9Var2.N(2);
+        int iG = lm9Var2.G();
+        int[] iArr = new int[iG];
+        long[] jArr = new long[iG];
+        long[] jArr2 = new long[iG];
+        long[] jArr3 = new long[iG];
+        long j3 = j2;
+        long j4 = jW;
+        int i = 0;
+        while (i < iG) {
+            int iM = lm9Var2.m();
+            if ((Integer.MIN_VALUE & iM) != 0) {
+                throw ParserException.createForMalformedContainer("Unhandled indirect reference", null);
+            }
+            long jB2 = lm9Var2.B();
+            iArr[i] = iM & Integer.MAX_VALUE;
+            jArr[i] = j3;
+            jArr3[i] = j4;
+            jF += jB2;
+            long[] jArr4 = jArr2;
+            long[] jArr5 = jArr3;
+            long jW2 = myd.W(jF, 1000000L, jB, RoundingMode.DOWN);
+            jArr4[i] = jW2 - jArr5[i];
+            lm9Var2.N(4);
+            j3 += (long) iArr[i];
+            i++;
+            iG = iG;
+            lm9Var2 = lm9Var;
+            j4 = jW2;
+            jArr2 = jArr4;
+            jArr3 = jArr5;
+        }
+        return Pair.create(Long.valueOf(jW), new iz1(iArr, jArr, jArr2, jArr3));
+    }
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code duplicated, block: B:105:0x01f5  */
+    /* JADX WARN: Code duplicated, block: B:116:0x0234  */
+    /* JADX WARN: Code duplicated, block: B:139:0x027e  */
+    /* JADX WARN: Code duplicated, block: B:140:0x0280  */
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // defpackage.ho4
+    public final int a(io4 io4Var, y05 y05Var) {
+        as0 as0Var;
+        lm9 lm9Var;
+        ArrayDeque arrayDeque;
+        int i;
+        oh5 oh5Var;
+        int i2;
+        int i3;
+        int i4;
+        int i5;
+        boolean z;
+        String strQ;
+        int iC;
+        int i6;
+        int iD;
+        String strU;
+        String strU2;
+        long jW;
+        long jB;
+        long j;
+        long j2;
+        int i7;
+        while (true) {
+            int i8 = this.r;
+            ArrayDeque arrayDeque2 = this.l;
+            as0Var = this.n;
+            lm9Var = this.i;
+            jz1 jz1Var = this.p;
+            SparseArray sparseArray = this.d;
+            int i9 = 1;
+            if (i8 != 0) {
+                arrayDeque = this.m;
+                i = this.b;
+                if (i8 != 1) {
+                    long j3 = Long.MAX_VALUE;
+                    if (i8 != 2) {
+                        oh5Var = this.f١٢٤B;
+                        if (oh5Var != null) {
+                            i2 = 1;
+                            i3 = 8;
+                            i4 = 0;
+                            break;
+                        }
+                        int size = sparseArray.size();
+                        oh5 oh5Var2 = null;
+                        int i10 = 0;
+                        while (i10 < size) {
+                            oh5 oh5Var3 = (oh5) sparseArray.valueAt(i10);
+                            boolean z2 = oh5Var3.m;
+                            int i11 = i9;
+                            xdd xddVar = oh5Var3.b;
+                            if ((z2 || oh5Var3.f != oh5Var3.d.b) && (!z2 || oh5Var3.h != xddVar.d)) {
+                                long j4 = !z2 ? oh5Var3.d.c[oh5Var3.f] : xddVar.f[oh5Var3.h];
+                                if (j4 < j3) {
+                                    j3 = j4;
+                                    oh5Var2 = oh5Var3;
+                                }
+                            }
+                            i10++;
+                            i9 = i11;
+                        }
+                        i2 = i9;
+                        i3 = 8;
+                        i4 = 0;
+                        if (oh5Var2 != null) {
+                            int position = (int) ((!oh5Var2.m ? oh5Var2.d.c[oh5Var2.f] : oh5Var2.b.f[oh5Var2.h]) - io4Var.getPosition());
+                            if (position < 0) {
+                                rn2.m0("FragmentedMp4Extractor", "Ignoring negative offset to sample data.");
+                                position = 0;
+                            }
+                            io4Var.F(position);
+                            this.f١٢٤B = oh5Var2;
+                            oh5Var = oh5Var2;
+                            break;
+                        }
+                        int position2 = (int) (this.w - io4Var.getPosition());
+                        if (position2 < 0) {
+                            throw ParserException.createForMalformedContainer("Offset to end of mdat was negative.", null);
+                        }
+                        io4Var.F(position2);
+                        f();
+                    } else {
+                        int size2 = sparseArray.size();
+                        oh5 oh5Var4 = null;
+                        for (int i12 = 0; i12 < size2; i12++) {
+                            xdd xddVar2 = ((oh5) sparseArray.valueAt(i12)).b;
+                            if (xddVar2.o) {
+                                long j5 = xddVar2.c;
+                                if (j5 < j3) {
+                                    oh5Var4 = (oh5) sparseArray.valueAt(i12);
+                                    j3 = j5;
+                                }
+                            }
+                        }
+                        if (oh5Var4 == null) {
+                            this.r = 3;
+                        } else {
+                            int position3 = (int) (j3 - io4Var.getPosition());
+                            if (position3 < 0) {
+                                throw ParserException.createForMalformedContainer("Offset to encryption data was negative.", null);
+                            }
+                            io4Var.F(position3);
+                            xdd xddVar3 = oh5Var4.b;
+                            lm9 lm9Var2 = xddVar3.n;
+                            io4Var.readFully(lm9Var2.a, 0, lm9Var2.c);
+                            lm9Var2.M(0);
+                            xddVar3.o = false;
+                        }
+                    }
+                } else {
+                    int i13 = (int) (this.t - ((long) this.u));
+                    lm9 lm9Var3 = this.v;
+                    if (lm9Var3 != null) {
+                        io4Var.readFully(lm9Var3.a, 8, i13);
+                        int i14 = this.s;
+                        eq8 eq8Var = new eq8(i14, lm9Var3);
+                        if (!arrayDeque2.isEmpty()) {
+                            ((dq8) arrayDeque2.peek()).d.add(eq8Var);
+                        } else if (i14 == 1936286840) {
+                            Pair pairI = i(io4Var.getPosition(), lm9Var3);
+                            jz1Var.a((iz1) pairI.second);
+                            LinkedHashMap linkedHashMap = jz1Var.a;
+                            this.A = ((Long) pairI.first).longValue();
+                            if (this.L) {
+                                i7 = 1;
+                            } else {
+                                i7 = 1;
+                                this.H.u(linkedHashMap.size() == 1 ? (fhb) pairI.second : jz1Var.d());
+                                this.K = true;
+                            }
+                            if ((i & 256) != 0 && !this.L && linkedHashMap.size() > i7) {
+                                this.M = io4Var.getPosition();
+                            }
+                        } else if (i14 == 1701671783 && this.I.length != 0) {
+                            lm9Var3.M(8);
+                            int iE = ua1.e(lm9Var3.m());
+                            if (iE == 0) {
+                                strU = lm9Var3.u();
+                                strU.getClass();
+                                strU2 = lm9Var3.u();
+                                strU2.getClass();
+                                long jB2 = lm9Var3.B();
+                                long jB3 = lm9Var3.B();
+                                RoundingMode roundingMode = RoundingMode.DOWN;
+                                long jW2 = myd.W(jB3, 1000000L, jB2, roundingMode);
+                                long j6 = this.A;
+                                long j7 = j6 != -9223372036854775807L ? j6 + jW2 : -9223372036854775807L;
+                                jW = myd.W(lm9Var3.B(), 1000L, jB2, roundingMode);
+                                jB = lm9Var3.B();
+                                j = jW2;
+                                j2 = j7;
+                            } else if (iE != 1) {
+                                yo2.n(iE, "Skipping unsupported emsg version: ", "FragmentedMp4Extractor");
+                            } else {
+                                long jB4 = lm9Var3.B();
+                                long jF = lm9Var3.F();
+                                RoundingMode roundingMode2 = RoundingMode.DOWN;
+                                long jW3 = myd.W(jF, 1000000L, jB4, roundingMode2);
+                                long jW4 = myd.W(lm9Var3.B(), 1000L, jB4, roundingMode2);
+                                long jB5 = lm9Var3.B();
+                                strU = lm9Var3.u();
+                                strU.getClass();
+                                strU2 = lm9Var3.u();
+                                strU2.getClass();
+                                jW = jW4;
+                                jB = jB5;
+                                j2 = jW3;
+                                j = -9223372036854775807L;
+                            }
+                            String str = strU;
+                            String str2 = strU2;
+                            byte[] bArr = new byte[lm9Var3.a()];
+                            lm9Var3.k(0, lm9Var3.a(), bArr);
+                            lm9 lm9Var4 = new lm9(this.j.A(new ck4(str, str2, jW, jB, bArr)));
+                            int iA = lm9Var4.a();
+                            for (ced cedVar : this.I) {
+                                lm9Var4.M(0);
+                                cedVar.f(iA, lm9Var4);
+                            }
+                            if (j2 == -9223372036854775807L) {
+                                arrayDeque.addLast(new nh5(iA, j, true));
+                                this.x += iA;
+                            } else if (arrayDeque.isEmpty()) {
+                                for (ced cedVar2 : this.I) {
+                                    cedVar2.a(j2, 1, iA, 0, null);
+                                }
+                            } else {
+                                arrayDeque.addLast(new nh5(iA, j2, false));
+                                this.x += iA;
+                            }
+                        }
+                    } else {
+                        io4Var.F(i13);
+                    }
+                    j(io4Var.getPosition());
+                }
+            } else {
+                int i15 = this.u;
+                lm9 lm9Var5 = this.k;
+                if (i15 == 0) {
+                    if (!io4Var.x(lm9Var5.a, 0, 8, true)) {
+                        long j8 = this.M;
+                        if (j8 == -1) {
+                            as0Var.c(0);
+                            return -1;
+                        }
+                        y05Var.a = j8;
+                        this.M = -1L;
+                        this.H.u(jz1Var.d());
+                        this.L = true;
+                        return 1;
+                    }
+                    this.u = 8;
+                    lm9Var5.M(0);
+                    this.t = lm9Var5.B();
+                    this.s = lm9Var5.m();
+                }
+                long j9 = this.t;
+                if (j9 == 1) {
+                    io4Var.readFully(lm9Var5.a, 8, 8);
+                    this.u += 8;
+                    this.t = lm9Var5.F();
+                } else if (j9 == 0) {
+                    long length = io4Var.getLength();
+                    if (length == -1 && !arrayDeque2.isEmpty()) {
+                        length = ((dq8) arrayDeque2.peek()).c;
+                    }
+                    if (length != -1) {
+                        this.t = (length - io4Var.getPosition()) + ((long) this.u);
+                    }
+                }
+                long j10 = this.t;
+                int i16 = this.u;
+                long j11 = i16;
+                if (j10 < j11) {
+                    if (this.s != 1718773093 || i16 != 8) {
+                        throw ParserException.createForUnsupportedContainerFeature("Atom size less than header length (unsupported).");
+                    }
+                    this.t = j11;
+                    j10 = j11;
+                }
+                if (this.M != -1) {
+                    if (this.s == 1936286840) {
+                        lm9Var.J((int) j10);
+                        System.arraycopy(lm9Var5.a, 0, lm9Var.a, 0, 8);
+                        io4Var.readFully(lm9Var.a, 8, (int) (this.t - ((long) this.u)));
+                        jz1Var.a((iz1) i(io4Var.A(), lm9Var).second);
+                    } else {
+                        io4Var.k((int) (j10 - j11), true);
+                    }
+                    f();
+                } else {
+                    long position4 = io4Var.getPosition() - ((long) this.u);
+                    int i17 = this.s;
+                    if ((i17 == 1836019558 || i17 == 1835295092) && !this.K) {
+                        this.H.u(new yq0(this.z, position4));
+                        this.K = true;
+                    }
+                    if (this.s == 1836019558) {
+                        int size3 = sparseArray.size();
+                        for (int i18 = 0; i18 < size3; i18++) {
+                            xdd xddVar4 = ((oh5) sparseArray.valueAt(i18)).b;
+                            xddVar4.getClass();
+                            xddVar4.c = position4;
+                            xddVar4.b = position4;
+                        }
+                    }
+                    int i19 = this.s;
+                    if (i19 == 1835295092) {
+                        this.f١٢٤B = null;
+                        this.w = position4 + this.t;
+                        this.r = 2;
+                    } else if (i19 == 1836019574 || i19 == 1953653099 || i19 == 1835297121 || i19 == 1835626086 || i19 == 1937007212 || i19 == 1836019558 || i19 == 1953653094 || i19 == 1836475768 || i19 == 1701082227 || i19 == 1835365473) {
+                        long position5 = io4Var.getPosition();
+                        long j12 = this.t;
+                        long j13 = (position5 + j12) - 8;
+                        if (j12 != this.u && this.s == 1835365473) {
+                            lm9Var.J(8);
+                            io4Var.c(0, 8, lm9Var.a);
+                            ua1.a(lm9Var);
+                            io4Var.F(lm9Var.b);
+                            io4Var.s();
+                        }
+                        arrayDeque2.push(new dq8(this.s, j13));
+                        if (this.t == this.u) {
+                            j(j13);
+                        } else {
+                            f();
+                        }
+                    } else if (i19 == 1751411826 || i19 == 1835296868 || i19 == 1836476516 || i19 == 1936286840 || i19 == 1937011556 || i19 == 1937011827 || i19 == 1668576371 || i19 == 1937011555 || i19 == 1937011578 || i19 == 1937013298 || i19 == 1937007471 || i19 == 1668232756 || i19 == 1937011571 || i19 == 1952867444 || i19 == 1952868452 || i19 == 1953196132 || i19 == 1953654136 || i19 == 1953658222 || i19 == 1886614376 || i19 == 1935763834 || i19 == 1935763823 || i19 == 1936027235 || i19 == 1970628964 || i19 == 1935828848 || i19 == 1936158820 || i19 == 1701606260 || i19 == 1835362404 || i19 == 1701671783 || i19 == 1969517665 || i19 == 1801812339 || i19 == 1768715124) {
+                        if (this.u != 8) {
+                            throw ParserException.createForUnsupportedContainerFeature("Leaf atom defines extended atom size (unsupported).");
+                        }
+                        if (this.t > 2147483647L) {
+                            throw ParserException.createForUnsupportedContainerFeature("Leaf atom with length > 2147483647 (unsupported).");
+                        }
+                        lm9 lm9Var6 = new lm9((int) this.t);
+                        System.arraycopy(lm9Var5.a, 0, lm9Var6.a, 0, 8);
+                        this.v = lm9Var6;
+                        this.r = 1;
+                    } else {
+                        if (this.t > 2147483647L) {
+                            throw ParserException.createForUnsupportedContainerFeature("Skipping atom with length > 2147483647 (unsupported).");
+                        }
+                        this.v = null;
+                        this.r = 1;
+                    }
+                }
+            }
+        }
+        ced cedVar3 = oh5Var.a;
+        xdd xddVar5 = oh5Var.b;
+        if (this.r == 3) {
+            this.C = !oh5Var.m ? oh5Var.d.d[oh5Var.f] : xddVar5.h[oh5Var.f];
+            v95 v95Var = oh5Var.d.a.g;
+            this.F = ((!Objects.equals(v95Var.o, "video/avc") ? !(!Objects.equals(v95Var.o, "video/hevc") || (i & 128) == 0) : (i & 64) != 0) ? i4 : i2) ^ 1;
+            if (oh5Var.f < oh5Var.i) {
+                io4Var.F(this.C);
+                wdd wddVarB = oh5Var.b();
+                if (wddVarB != null) {
+                    lm9 lm9Var7 = xddVar5.n;
+                    int i20 = wddVarB.d;
+                    if (i20 != 0) {
+                        lm9Var7.N(i20);
+                    }
+                    int i21 = oh5Var.f;
+                    if (xddVar5.k && xddVar5.l[i21]) {
+                        lm9Var7.N(lm9Var7.G() * 6);
+                    }
+                }
+                if (!oh5Var.c()) {
+                    this.f١٢٤B = null;
+                }
+                this.r = 3;
+                return i4;
+            }
+            if (oh5Var.d.a.h == i2) {
+                this.C -= 8;
+                io4Var.F(i3);
+            }
+            boolean zEquals = "audio/ac4".equals(oh5Var.d.a.g.o);
+            int i22 = this.C;
+            if (zEquals) {
+                this.D = oh5Var.d(i22, 7);
+                q50.x(this.C, lm9Var);
+                cedVar3.f(7, lm9Var);
+                iD = this.D + 7;
+                this.D = iD;
+                i6 = i4;
+            } else {
+                i6 = i4;
+                iD = oh5Var.d(i22, i6);
+                this.D = iD;
+            }
+            this.C += iD;
+            this.r = 4;
+            this.f١٢٥E = i6;
+        }
+        ded dedVar = oh5Var.d;
+        vdd vddVar = dedVar.a;
+        long j14 = !oh5Var.m ? dedVar.f[oh5Var.f] : xddVar5.i[oh5Var.f];
+        int i23 = vddVar.k;
+        v95 v95Var2 = vddVar.g;
+        if (i23 == 0) {
+            oh5Var = oh5Var;
+            while (true) {
+                int i24 = this.D;
+                int i25 = this.C;
+                if (i24 >= i25) {
+                    break;
+                }
+                this.D += cedVar3.c(io4Var, i25 - i24, false);
+            }
+        } else {
+            lm9 lm9Var8 = this.f;
+            byte[] bArr2 = lm9Var8.a;
+            bArr2[0] = 0;
+            bArr2[1] = 0;
+            bArr2[r13] = 0;
+            int i26 = 4 - i23;
+            while (true) {
+                oh5Var = oh5Var;
+                if (this.D < this.C) {
+                    int i27 = this.f١٢٥E;
+                    if (i27 == 0) {
+                        if (this.J.length > 0 || !this.F) {
+                            int iG = gw6.G(v95Var2);
+                            if (i23 + iG <= this.C - this.D) {
+                                i5 = iG;
+                            } else {
+                                i5 = 0;
+                            }
+                        } else {
+                            i5 = 0;
+                        }
+                        io4Var.readFully(bArr2, i26, i23 + i5);
+                        lm9Var8.M(0);
+                        int iM = lm9Var8.m();
+                        if (iM < 0) {
+                            throw ParserException.createForMalformedContainer("Invalid NAL length", null);
+                        }
+                        this.f١٢٥E = iM - i5;
+                        lm9 lm9Var9 = this.e;
+                        int i28 = i23;
+                        lm9Var9.M(0);
+                        cedVar3.f(4, lm9Var9);
+                        this.D += 4;
+                        this.C += i26;
+                        if (this.J.length > 0 && i5 > 0 && (strQ = gw6.q(v95Var2)) != null) {
+                            switch (strQ) {
+                                case "video/hevc":
+                                    if (((bArr2[4] & 126) >> 1) == 39) {
+                                        z = true;
+                                        break;
+                                    } else {
+                                        z = false;
+                                        break;
+                                    }
+                                    break;
+                                case "video/avc":
+                                    if ((bArr2[4] & 31) == 6) {
+                                        z = true;
+                                        break;
+                                    } else {
+                                        z = false;
+                                        break;
+                                    }
+                                    break;
+                                case "video/vvc":
+                                    if (((bArr2[5] & 248) >> 3) == 23) {
+                                        z = true;
+                                        break;
+                                    } else {
+                                        z = false;
+                                        break;
+                                    }
+                                    break;
+                                default:
+                                    z = false;
+                                    break;
+                            }
+                        } else {
+                            z = false;
+                        }
+                        this.G = z;
+                        cedVar3.f(i5, lm9Var8);
+                        this.D += i5;
+                        if (i5 > 0 && !this.F && gw6.t(bArr2, i5, v95Var2)) {
+                            this.F = true;
+                        }
+                        i23 = i28;
+                    } else {
+                        int i29 = i23;
+                        if (this.G) {
+                            lm9 lm9Var10 = this.g;
+                            lm9Var10.J(i27);
+                            io4Var.readFully(lm9Var10.a, 0, this.f١٢٥E);
+                            cedVar3.f(this.f١٢٥E, lm9Var10);
+                            int i30 = this.f١٢٥E;
+                            int iE0 = gw6.e0(lm9Var10.c, lm9Var10.a);
+                            lm9Var10.M(0);
+                            lm9Var10.L(iE0);
+                            int i31 = v95Var2.q;
+                            if (i31 == -1) {
+                                if (as0Var.a != 0) {
+                                    as0Var.e(0);
+                                }
+                            } else if (as0Var.a != i31) {
+                                as0Var.e(i31);
+                            }
+                            as0Var.a(j14, lm9Var10);
+                            if ((oh5Var.a() & 4) != 0) {
+                                as0Var.c(0);
+                            }
+                            iC = i30;
+                        } else {
+                            iC = cedVar3.c(io4Var, i27, false);
+                        }
+                        this.D += iC;
+                        this.f١٢٥E -= iC;
+                        i23 = i29;
+                        lm9Var8 = lm9Var8;
+                    }
+                }
+            }
+        }
+        int iA2 = oh5Var.a();
+        if (!this.F) {
+            iA2 |= faceunity.FUAITYPE_FACEPROCESSOR_DISNEYGAN;
+        }
+        int i32 = iA2;
+        wdd wddVarB2 = oh5Var.b();
+        cedVar3.a(j14, i32, this.C, 0, wddVarB2 != null ? wddVarB2.c : null);
+        while (!arrayDeque.isEmpty()) {
+            nh5 nh5Var = (nh5) arrayDeque.removeFirst();
+            this.x -= nh5Var.c;
+            long j15 = nh5Var.a;
+            if (nh5Var.b) {
+                j15 += j14;
+            }
+            long j16 = j15;
+            for (ced cedVar4 : this.I) {
+                cedVar4.a(j16, 1, nh5Var.c, this.x, null);
+            }
+        }
+        if (!oh5Var.c()) {
+            this.f١٢٤B = null;
+        }
+        this.r = 3;
+        return 0;
+    }
+
+    @Override // defpackage.ho4
+    public final boolean b(io4 io4Var) {
+        x2c x2cVarV = od6.V(io4Var, true, false);
+        this.q = x2cVarV != null ? ImmutableList.of(x2cVarV) : ImmutableList.of();
+        return x2cVarV == null;
+    }
+
+    @Override // defpackage.ho4
+    public final void c(long j, long j2) {
+        SparseArray sparseArray = this.d;
+        int size = sparseArray.size();
+        for (int i = 0; i < size; i++) {
+            ((oh5) sparseArray.valueAt(i)).e();
+        }
+        this.m.clear();
+        this.x = 0;
+        ((PriorityQueue) this.n.e).clear();
+        this.y = j2;
+        this.l.clear();
+        f();
+    }
+
+    @Override // defpackage.ho4
+    public final ImmutableList d() {
+        return this.q;
+    }
+
+    @Override // defpackage.ho4
+    public final void e(jo4 jo4Var) {
+        int i;
+        int i2 = this.b;
+        if ((i2 & 32) == 0) {
+            jo4Var = new h80(jo4Var, this.a);
+        }
+        this.H = jo4Var;
+        f();
+        ced[] cedVarArr = new ced[2];
+        this.I = cedVarArr;
+        int i3 = 0;
+        ced cedVar = this.o;
+        if (cedVar != null) {
+            cedVarArr[0] = cedVar;
+            i = 1;
+        } else {
+            i = 0;
+        }
+        int i4 = 100;
+        if ((i2 & 4) != 0) {
+            cedVarArr[i] = this.H.I(100, 5);
+            i4 = 101;
+            i++;
+        }
+        ced[] cedVarArr2 = (ced[]) myd.Q(i, this.I);
+        this.I = cedVarArr2;
+        for (ced cedVar2 : cedVarArr2) {
+            cedVar2.g(O);
+        }
+        List list = this.c;
+        this.J = new ced[list.size()];
+        while (i3 < this.J.length) {
+            ced cedVarI = this.H.I(i4, 3);
+            cedVarI.g((v95) list.get(i3));
+            this.J[i3] = cedVarI;
+            i3++;
+            i4++;
+        }
+    }
+
+    public final void f() {
+        this.r = 0;
+        this.u = 0;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:272:0x066b  */
+    public final void j(long j) {
+        ah8 ah8Var;
+        int i;
+        long j2;
+        v93 v93Var;
+        int i2;
+        v93 v93Var2;
+        ArrayList arrayList;
+        int i3;
+        ArrayList arrayList2;
+        ArrayList arrayList3;
+        int i4;
+        int i5;
+        byte[] bArr;
+        int i6;
+        boolean z;
+        int i7;
+        boolean z2;
+        while (true) {
+            ArrayDeque arrayDeque = this.l;
+            if (arrayDeque.isEmpty() || ((dq8) arrayDeque.peek()).c != j) {
+                break;
+            }
+            dq8 dq8Var = (dq8) arrayDeque.pop();
+            int i8 = dq8Var.b;
+            ArrayList arrayList4 = dq8Var.e;
+            ArrayList arrayList5 = dq8Var.d;
+            int i9 = this.b;
+            int i10 = 12;
+            SparseArray sparseArray = this.d;
+            if (i8 == 1836019574) {
+                ly3 ly3VarG = g(arrayList5);
+                dq8 dq8VarI = dq8Var.i(1836475768);
+                dq8VarI.getClass();
+                SparseArray sparseArray2 = new SparseArray();
+                ArrayList arrayList6 = dq8VarI.d;
+                int size = arrayList6.size();
+                int i11 = 0;
+                long jB = -9223372036854775807L;
+                while (i11 < size) {
+                    eq8 eq8Var = (eq8) arrayList6.get(i11);
+                    int i12 = eq8Var.b;
+                    lm9 lm9Var = eq8Var.c;
+                    if (i12 == 1953654136) {
+                        lm9Var.M(i10);
+                        arrayList = arrayList6;
+                        Pair pairCreate = Pair.create(Integer.valueOf(lm9Var.m()), new v93(lm9Var.m() - 1, lm9Var.m(), lm9Var.m(), lm9Var.m()));
+                        sparseArray2.put(((Integer) pairCreate.first).intValue(), (v93) pairCreate.second);
+                    } else {
+                        arrayList = arrayList6;
+                        if (i12 == 1835362404) {
+                            lm9Var.M(8);
+                            jB = ua1.e(lm9Var.m()) == 0 ? lm9Var.B() : lm9Var.F();
+                        }
+                    }
+                    i11++;
+                    arrayList6 = arrayList;
+                    i10 = 12;
+                }
+                int i13 = 0;
+                dq8 dq8VarI2 = dq8Var.i(1835365473);
+                ah8 ah8VarF = dq8VarI2 != null ? ua1.f(dq8VarI2) : null;
+                an5 an5Var = new an5();
+                eq8 eq8VarJ = dq8Var.j(1969517665);
+                if (eq8VarJ != null) {
+                    ah8 ah8VarK = ua1.k(eq8VarJ);
+                    an5Var.b(ah8VarK);
+                    ah8Var = ah8VarK;
+                } else {
+                    ah8Var = null;
+                }
+                eq8 eq8VarJ2 = dq8Var.j(1836476516);
+                eq8VarJ2.getClass();
+                ah8 ah8Var2 = new ah8(ua1.g(eq8VarJ2.c));
+                ArrayList arrayListJ = ua1.j(dq8Var, an5Var, jB, ly3VarG, (i9 & 16) != 0, false, new me1(this), false);
+                int size2 = arrayListJ.size();
+                if (sparseArray.size() == 0) {
+                    String strU = l3f.u(arrayListJ);
+                    int i14 = 0;
+                    while (i14 < size2) {
+                        ded dedVar = (ded) arrayListJ.get(i14);
+                        vdd vddVar = dedVar.a;
+                        jo4 jo4Var = this.H;
+                        int i15 = vddVar.b;
+                        int i16 = vddVar.a;
+                        String str = strU;
+                        v95 v95Var = vddVar.g;
+                        long j3 = vddVar.e;
+                        ced cedVarI = jo4Var.I(i14, i15);
+                        cedVarI.e(j3);
+                        int i17 = i14;
+                        u95 u95VarA = v95Var.a();
+                        ArrayList arrayList7 = arrayListJ;
+                        u95VarA.m = qi8.o(str);
+                        if (i15 == 1) {
+                            int i18 = an5Var.a;
+                            i = size2;
+                            j2 = j3;
+                            if (i18 != -1 && (i2 = an5Var.b) != -1) {
+                                u95VarA.I = i18;
+                                u95VarA.J = i2;
+                            }
+                        } else {
+                            i = size2;
+                            j2 = j3;
+                        }
+                        ile.B(i15, ah8VarF, u95VarA, v95Var.l, ah8Var, ah8Var2);
+                        if (sparseArray2.size() == 1) {
+                            v93Var = (v93) sparseArray2.valueAt(i13);
+                        } else {
+                            v93Var = (v93) sparseArray2.get(i16);
+                            v93Var.getClass();
+                        }
+                        sparseArray.put(i16, new oh5(cedVarI, dedVar, v93Var, new v95(u95VarA)));
+                        this.z = Math.max(this.z, j2);
+                        i14 = i17 + 1;
+                        strU = str;
+                        arrayListJ = arrayList7;
+                        size2 = i;
+                        i13 = 0;
+                    }
+                    this.H.E();
+                } else {
+                    ArrayList arrayList8 = arrayListJ;
+                    wt6.B(sparseArray.size() == size2);
+                    int i19 = 0;
+                    while (i19 < size2) {
+                        ArrayList arrayList9 = arrayList8;
+                        ded dedVar2 = (ded) arrayList9.get(i19);
+                        int i20 = dedVar2.a.a;
+                        oh5 oh5Var = (oh5) sparseArray.get(i20);
+                        if (sparseArray2.size() == 1) {
+                            v93Var2 = (v93) sparseArray2.valueAt(0);
+                        } else {
+                            v93Var2 = (v93) sparseArray2.get(i20);
+                            v93Var2.getClass();
+                        }
+                        oh5Var.d = dedVar2;
+                        oh5Var.e = v93Var2;
+                        oh5Var.a.g(oh5Var.j);
+                        oh5Var.e();
+                        i19++;
+                        arrayList8 = arrayList9;
+                    }
+                }
+            } else if (i8 == 1836019558) {
+                int size3 = arrayList4.size();
+                int i21 = 0;
+                while (i21 < size3) {
+                    dq8 dq8Var2 = (dq8) arrayList4.get(i21);
+                    if (dq8Var2.b == 1953653094) {
+                        eq8 eq8VarJ3 = dq8Var2.j(1952868452);
+                        ArrayList arrayList10 = dq8Var2.d;
+                        eq8VarJ3.getClass();
+                        lm9 lm9Var2 = eq8VarJ3.c;
+                        lm9Var2.M(8);
+                        int iM = lm9Var2.m();
+                        byte[] bArr2 = ua1.a;
+                        oh5 oh5Var2 = (oh5) sparseArray.get(lm9Var2.m());
+                        if (oh5Var2 == null) {
+                            size3 = size3;
+                            oh5Var2 = null;
+                        } else {
+                            xdd xddVar = oh5Var2.b;
+                            if ((iM & 1) != 0) {
+                                long jF = lm9Var2.F();
+                                xddVar.b = jF;
+                                xddVar.c = jF;
+                            }
+                            v93 v93Var3 = oh5Var2.e;
+                            xddVar.a = new v93((iM & 2) != 0 ? lm9Var2.m() - 1 : v93Var3.a, (iM & 8) != 0 ? lm9Var2.m() : v93Var3.b, (iM & 16) != 0 ? lm9Var2.m() : v93Var3.c, (iM & 32) != 0 ? lm9Var2.m() : v93Var3.d);
+                        }
+                        if (oh5Var2 != null) {
+                            xdd xddVar2 = oh5Var2.b;
+                            long j4 = xddVar2.p;
+                            boolean z3 = xddVar2.q;
+                            oh5Var2.e();
+                            oh5Var2.m = true;
+                            eq8 eq8VarJ4 = dq8Var2.j(1952867444);
+                            if (eq8VarJ4 == null || (i9 & 2) != 0) {
+                                xddVar2.p = j4;
+                                xddVar2.q = z3;
+                            } else {
+                                lm9 lm9Var3 = eq8VarJ4.c;
+                                lm9Var3.M(8);
+                                xddVar2.p = ua1.e(lm9Var3.m()) == 1 ? lm9Var3.F() : lm9Var3.B();
+                                xddVar2.q = true;
+                            }
+                            int size4 = arrayList10.size();
+                            int i22 = 0;
+                            int i23 = 0;
+                            int i24 = 0;
+                            while (true) {
+                                i5 = 1953658222;
+                                if (i22 >= size4) {
+                                    break;
+                                }
+                                eq8 eq8Var2 = (eq8) arrayList10.get(i22);
+                                int i25 = i21;
+                                if (eq8Var2.b == 1953658222) {
+                                    lm9 lm9Var4 = eq8Var2.c;
+                                    lm9Var4.M(12);
+                                    int iD = lm9Var4.D();
+                                    if (iD > 0) {
+                                        i24 += iD;
+                                        i23++;
+                                    }
+                                }
+                                i22++;
+                                i21 = i25;
+                            }
+                            i3 = i21;
+                            oh5Var2.h = 0;
+                            oh5Var2.g = 0;
+                            oh5Var2.f = 0;
+                            xddVar2.d = i23;
+                            xddVar2.e = i24;
+                            if (xddVar2.g.length < i23) {
+                                xddVar2.f = new long[i23];
+                                xddVar2.g = new int[i23];
+                            }
+                            if (xddVar2.h.length < i24) {
+                                int i26 = (i24 * 125) / 100;
+                                xddVar2.h = new int[i26];
+                                xddVar2.i = new long[i26];
+                                xddVar2.j = new boolean[i26];
+                                xddVar2.l = new boolean[i26];
+                            }
+                            int i27 = 0;
+                            int i28 = 0;
+                            int i29 = 0;
+                            while (true) {
+                                long j5 = 0;
+                                if (i27 >= size4) {
+                                    arrayList2 = arrayList4;
+                                    arrayList3 = arrayList5;
+                                    i4 = i9;
+                                    vdd vddVar2 = oh5Var2.d.a;
+                                    v93 v93Var4 = xddVar2.a;
+                                    v93Var4.getClass();
+                                    wdd wddVar = vddVar2.l[v93Var4.a];
+                                    eq8 eq8VarJ5 = dq8Var2.j(1935763834);
+                                    if (eq8VarJ5 != null) {
+                                        wddVar.getClass();
+                                        lm9 lm9Var5 = eq8VarJ5.c;
+                                        int i30 = wddVar.d;
+                                        lm9Var5.M(8);
+                                        int iM2 = lm9Var5.m();
+                                        byte[] bArr3 = ua1.a;
+                                        if ((iM2 & 1) == 1) {
+                                            lm9Var5.N(8);
+                                        }
+                                        int iZ = lm9Var5.z();
+                                        int iD2 = lm9Var5.D();
+                                        if (iD2 > xddVar2.e) {
+                                            StringBuilder sbR = ric.r(iD2, "Saiz sample count ", " is greater than fragment sample count");
+                                            sbR.append(xddVar2.e);
+                                            throw ParserException.createForMalformedContainer(sbR.toString(), null);
+                                        }
+                                        if (iZ == 0) {
+                                            boolean[] zArr = xddVar2.l;
+                                            i6 = 0;
+                                            for (int i31 = 0; i31 < iD2; i31++) {
+                                                int iZ2 = lm9Var5.z();
+                                                i6 += iZ2;
+                                                zArr[i31] = iZ2 > i30;
+                                            }
+                                            z = false;
+                                        } else {
+                                            boolean z4 = iZ > i30;
+                                            i6 = iZ * iD2;
+                                            z = false;
+                                            Arrays.fill(xddVar2.l, 0, iD2, z4);
+                                        }
+                                        Arrays.fill(xddVar2.l, iD2, xddVar2.e, z);
+                                        if (i6 > 0) {
+                                            xddVar2.n.J(i6);
+                                            xddVar2.k = true;
+                                            xddVar2.o = true;
+                                        }
+                                    }
+                                    eq8 eq8VarJ6 = dq8Var2.j(1935763823);
+                                    if (eq8VarJ6 != null) {
+                                        lm9 lm9Var6 = eq8VarJ6.c;
+                                        lm9Var6.M(8);
+                                        int iM3 = lm9Var6.m();
+                                        byte[] bArr4 = ua1.a;
+                                        if ((iM3 & 1) == 1) {
+                                            lm9Var6.N(8);
+                                        }
+                                        int iD3 = lm9Var6.D();
+                                        if (iD3 != 1) {
+                                            throw ParserException.createForMalformedContainer("Unexpected saio entry count: " + iD3, null);
+                                        }
+                                        xddVar2.c += ua1.e(iM3) == 0 ? lm9Var6.B() : lm9Var6.F();
+                                    }
+                                    eq8 eq8VarJ7 = dq8Var2.j(1936027235);
+                                    if (eq8VarJ7 != null) {
+                                        h(eq8VarJ7.c, 0, xddVar2);
+                                    }
+                                    String str2 = wddVar != null ? wddVar.b : null;
+                                    lm9 lm9Var7 = null;
+                                    lm9 lm9Var8 = null;
+                                    for (int i32 = 0; i32 < arrayList10.size(); i32++) {
+                                        eq8 eq8Var3 = (eq8) arrayList10.get(i32);
+                                        lm9 lm9Var9 = eq8Var3.c;
+                                        int i33 = eq8Var3.b;
+                                        if (i33 == 1935828848) {
+                                            lm9Var9.M(12);
+                                            if (lm9Var9.m() == 1936025959) {
+                                                lm9Var7 = lm9Var9;
+                                            }
+                                        } else if (i33 == 1936158820) {
+                                            lm9Var9.M(12);
+                                            if (lm9Var9.m() == 1936025959) {
+                                                lm9Var8 = lm9Var9;
+                                            }
+                                        }
+                                    }
+                                    if (lm9Var7 != null && lm9Var8 != null) {
+                                        lm9Var7.M(8);
+                                        int iE = ua1.e(lm9Var7.m());
+                                        lm9Var7.N(4);
+                                        if (iE == 1) {
+                                            lm9Var7.N(4);
+                                        }
+                                        if (lm9Var7.m() != 1) {
+                                            throw ParserException.createForUnsupportedContainerFeature("Entry count in sbgp != 1 (unsupported).");
+                                        }
+                                        lm9Var8.M(8);
+                                        int iE2 = ua1.e(lm9Var8.m());
+                                        lm9Var8.N(4);
+                                        if (iE2 == 1) {
+                                            if (lm9Var8.B() == 0) {
+                                                throw ParserException.createForUnsupportedContainerFeature("Variable length description in sgpd found (unsupported)");
+                                            }
+                                        } else if (iE2 >= 2) {
+                                            lm9Var8.N(4);
+                                        }
+                                        if (lm9Var8.B() != 1) {
+                                            throw ParserException.createForUnsupportedContainerFeature("Entry count in sgpd != 1 (unsupported).");
+                                        }
+                                        lm9Var8.N(1);
+                                        int iZ3 = lm9Var8.z();
+                                        int i34 = (iZ3 & 240) >> 4;
+                                        int i35 = iZ3 & 15;
+                                        boolean z5 = lm9Var8.z() == 1;
+                                        if (z5) {
+                                            int iZ4 = lm9Var8.z();
+                                            byte[] bArr5 = new byte[16];
+                                            lm9Var8.k(0, 16, bArr5);
+                                            if (iZ4 == 0) {
+                                                int iZ5 = lm9Var8.z();
+                                                byte[] bArr6 = new byte[iZ5];
+                                                lm9Var8.k(0, iZ5, bArr6);
+                                                bArr = bArr6;
+                                            } else {
+                                                bArr = null;
+                                            }
+                                            xddVar2.k = true;
+                                            xddVar2.m = new wdd(z5, str2, iZ4, bArr5, i34, i35, bArr);
+                                        }
+                                    }
+                                    int size5 = arrayList10.size();
+                                    for (int i36 = 0; i36 < size5; i36++) {
+                                        eq8 eq8Var4 = (eq8) arrayList10.get(i36);
+                                        if (eq8Var4.b == 1970628964) {
+                                            lm9 lm9Var10 = eq8Var4.c;
+                                            lm9Var10.M(8);
+                                            byte[] bArr7 = this.h;
+                                            lm9Var10.k(0, 16, bArr7);
+                                            if (Arrays.equals(bArr7, N)) {
+                                                h(lm9Var10, 16, xddVar2);
+                                            }
+                                        }
+                                    }
+                                    break;
+                                }
+                                eq8 eq8Var5 = (eq8) arrayList10.get(i27);
+                                if (eq8Var5.b == i5) {
+                                    int i37 = i28 + 1;
+                                    lm9 lm9Var11 = eq8Var5.c;
+                                    lm9Var11.M(8);
+                                    int iM4 = lm9Var11.m();
+                                    byte[] bArr8 = ua1.a;
+                                    vdd vddVar3 = oh5Var2.d.a;
+                                    v93 v93Var5 = xddVar2.a;
+                                    String str3 = myd.a;
+                                    xddVar2.g[i28] = lm9Var11.D();
+                                    long[] jArr = xddVar2.f;
+                                    i7 = i9;
+                                    long j6 = xddVar2.b;
+                                    jArr[i28] = j6;
+                                    if ((iM4 & 1) != 0) {
+                                        jArr[i28] = j6 + ((long) lm9Var11.m());
+                                    }
+                                    boolean z6 = (iM4 & 4) != 0;
+                                    int iM5 = v93Var5.d;
+                                    if (z6) {
+                                        iM5 = lm9Var11.m();
+                                    }
+                                    boolean z7 = (iM4 & 256) != 0;
+                                    boolean z8 = z6;
+                                    boolean z9 = (iM4 & 512) != 0;
+                                    boolean z10 = (iM4 & 1024) != 0;
+                                    boolean z11 = (iM4 & 2048) != 0;
+                                    boolean z12 = z10;
+                                    long[] jArr2 = vddVar3.i;
+                                    int i38 = iM5;
+                                    long[] jArr3 = vddVar3.j;
+                                    if (jArr2 == null || jArr2.length != 1 || jArr3 == null) {
+                                        z2 = z7;
+                                    } else {
+                                        long j7 = jArr2[0];
+                                        if (j7 == 0) {
+                                            z2 = z7;
+                                        } else {
+                                            z2 = z7;
+                                            long j8 = vddVar3.d;
+                                            RoundingMode roundingMode = RoundingMode.DOWN;
+                                            if (myd.W(j7, 1000000L, j8, roundingMode) + myd.W(jArr3[0], 1000000L, vddVar3.c, roundingMode) >= vddVar3.e) {
+                                            }
+                                        }
+                                        j5 = jArr3[0];
+                                    }
+                                    int[] iArr = xddVar2.h;
+                                    long[] jArr4 = xddVar2.i;
+                                    boolean z13 = z2;
+                                    boolean[] zArr2 = xddVar2.j;
+                                    boolean z14 = vddVar3.b == 2 && (i7 & 1) != 0;
+                                    int i39 = xddVar2.g[i28] + i29;
+                                    int i40 = i29;
+                                    long j9 = vddVar3.c;
+                                    boolean z15 = z11;
+                                    long j10 = xddVar2.p;
+                                    int i41 = i40;
+                                    while (i41 < i39) {
+                                        int iM6 = z13 ? lm9Var11.m() : v93Var5.b;
+                                        boolean z16 = z15;
+                                        if (iM6 < 0) {
+                                            throw ParserException.createForMalformedContainer("Unexpected negative value: " + iM6, null);
+                                        }
+                                        int iM7 = z9 ? lm9Var11.m() : v93Var5.c;
+                                        if (iM7 < 0) {
+                                            throw ParserException.createForMalformedContainer("Unexpected negative value: " + iM7, null);
+                                        }
+                                        int iM8 = z12 ? lm9Var11.m() : (i41 == 0 && z8) ? i38 : v93Var5.d;
+                                        int i42 = i39;
+                                        long[] jArr5 = jArr4;
+                                        long jW = myd.W((((long) (z16 ? lm9Var11.m() : 0)) + j10) - j5, 1000000L, j9, RoundingMode.DOWN);
+                                        jArr5[i41] = jW;
+                                        if (!xddVar2.q) {
+                                            jArr5[i41] = jW + oh5Var2.d.i;
+                                        }
+                                        iArr[i41] = iM7;
+                                        zArr2[i41] = ((iM8 >> 16) & 1) == 0 && (!z14 || i41 == 0);
+                                        j10 += (long) iM6;
+                                        i41++;
+                                        z15 = z16;
+                                        z14 = z14;
+                                        jArr4 = jArr5;
+                                        i39 = i42;
+                                    }
+                                    xddVar2.p = j10;
+                                    i28 = i37;
+                                    i29 = i39;
+                                } else {
+                                    i7 = i9;
+                                }
+                                i27++;
+                                arrayList4 = arrayList4;
+                                arrayList5 = arrayList5;
+                                i9 = i7;
+                                size4 = size4;
+                                i5 = 1953658222;
+                            }
+                        } else {
+                            i3 = i21;
+                            arrayList2 = arrayList4;
+                            arrayList3 = arrayList5;
+                            i4 = i9;
+                        }
+                    } else {
+                        size3 = size3;
+                        i3 = i21;
+                        arrayList2 = arrayList4;
+                        arrayList3 = arrayList5;
+                        i4 = i9;
+                    }
+                    i21 = i3 + 1;
+                    size3 = size3;
+                    arrayList4 = arrayList2;
+                    arrayList5 = arrayList3;
+                    i9 = i4;
+                }
+                ly3 ly3VarG2 = g(arrayList5);
+                if (ly3VarG2 != null) {
+                    int size6 = sparseArray.size();
+                    for (int i43 = 0; i43 < size6; i43++) {
+                        oh5 oh5Var3 = (oh5) sparseArray.valueAt(i43);
+                        vdd vddVar4 = oh5Var3.d.a;
+                        v93 v93Var6 = oh5Var3.b.a;
+                        String str4 = myd.a;
+                        wdd wddVar2 = vddVar4.l[v93Var6.a];
+                        ly3 ly3VarCopyWithSchemeType = ly3VarG2.copyWithSchemeType(wddVar2 != null ? wddVar2.b : null);
+                        u95 u95VarA2 = oh5Var3.j.a();
+                        u95VarA2.r = ly3VarCopyWithSchemeType;
+                        oh5Var3.a.g(new v95(u95VarA2));
+                    }
+                }
+                if (this.y != -9223372036854775807L) {
+                    int size7 = sparseArray.size();
+                    for (int i44 = 0; i44 < size7; i44++) {
+                        oh5 oh5Var4 = (oh5) sparseArray.valueAt(i44);
+                        long j11 = this.y;
+                        int i45 = oh5Var4.f;
+                        while (true) {
+                            xdd xddVar3 = oh5Var4.b;
+                            if (i45 >= xddVar3.e || xddVar3.i[i45] > j11) {
+                                break;
+                            }
+                            if (xddVar3.j[i45]) {
+                                oh5Var4.i = i45;
+                            }
+                            i45++;
+                        }
+                    }
+                    this.y = -9223372036854775807L;
+                }
+            } else if (!arrayDeque.isEmpty()) {
+                ((dq8) arrayDeque.peek()).e.add(dq8Var);
+            }
+        }
+        f();
+    }
+
+    @Override // defpackage.ho4
+    public final void release() {
+    }
+}
+
+// ===== R8 CLASS: defpackage/d.java =====
+package defpackage;
+
+import android.graphics.drawable.ColorDrawable;
+import android.util.AttributeSet;
+import android.view.Window;
+import androidx.compose.runtime.internal.a;
+import androidx.compose.ui.platform.ComposeView;
+import com.wooya.mobile.activity.rain.f;
+import com.wooya.mobile.room.activity.ADBTestActivity;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final /* synthetic */ class d implements Runnable {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ ADBTestActivity b;
+
+    public /* synthetic */ d(ADBTestActivity aDBTestActivity, int i) {
+        this.a = i;
+        this.b = aDBTestActivity;
+    }
+
+    public final void run() {
+        int i = this.a;
+        ADBTestActivity aDBTestActivity = this.b;
+        switch (i) {
+            case 0:
+                int i2 = ADBTestActivity.g;
+                if (!aDBTestActivity.isFinishing() && !aDBTestActivity.isDestroyed()) {
+                    ly7 ly7Var = new ly7(tda.c(aDBTestActivity.getIntent().getIntExtra("fontWeight", 900), 100, 1000), tda.b(aDBTestActivity.getIntent().getFloatExtra("fontScale", 1.015f), 0.5f, 2.0f), tda.b(aDBTestActivity.getIntent().getFloatExtra("fontWidth", 1.03f), 0.5f, 1.5f));
+                    List list = f.a;
+                    nb2 nb2Var = new nb2(aDBTestActivity, 0);
+                    nb2Var.requestWindowFeature(1);
+                    ComposeView composeView = new ComposeView(aDBTestActivity, (AttributeSet) null, 6);
+                    composeView.setViewCompositionStrategy(qy8.k);
+                    composeView.setContent(new a(653591597, true, new js5(9, ly7Var, nb2Var)));
+                    nb2Var.setContentView(composeView);
+                    Window window = nb2Var.getWindow();
+                    if (window != null) {
+                        window.setBackgroundDrawable(new ColorDrawable(0));
+                        window.addFlags(2);
+                        window.setDimAmount(0.6f);
+                    }
+                    nb2Var.setOnDismissListener(new gy1(composeView, 3));
+                    nb2Var.show();
+                    Window window2 = nb2Var.getWindow();
+                    if (window2 != null) {
+                        window2.setLayout(-1, -1);
+                    }
+                    aDBTestActivity.f = nb2Var;
+                    break;
+                }
+                break;
+            default:
+                int i3 = ADBTestActivity.g;
+                if (!aDBTestActivity.isFinishing() && !aDBTestActivity.isDestroyed()) {
+                    aDBTestActivity.d1();
+                    break;
+                }
+                break;
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/i.java =====
+package defpackage;
+
+import android.app.ActivityManager;
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.preference.PreferenceManager;
+import com.facebook.FacebookSdk;
+import com.facebook.appevents.d;
+import com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver;
+import com.netease.nim.uikit.session.helper.SendImageHelper;
+import com.netease.nimlib.sdk.NIMClient;
+import com.netease.nimlib.v2.n.c;
+import com.tongdaxing.xchat_core.constant.Constants;
+import com.tongdaxing.xchat_core.im.attachment.im.IMCustomAttachment;
+import com.tongdaxing.xchat_core.manager.branch.BranchTrackManager;
+import com.tongdaxing.xchat_core.room.IRoomCoreClient;
+import com.wooya.mobile.ui.widget.view.AutoGoneView;
+import java.util.ArrayList;
+import java.util.UUID;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final /* synthetic */ class i implements Runnable {
+    public final /* synthetic */ int a;
+
+    public /* synthetic */ i(int i, dw9 dw9Var, String str) {
+        this.a = 19;
+    }
+
+    public final void run() {
+        jd6 jd6Var;
+        Class clsB;
+        ArrayList arrayListA = null;
+        switch (this.a) {
+            case 0:
+                if (!ps2.a.contains(j.class)) {
+                    try {
+                        Object systemService = FacebookSdk.a().getSystemService("activity");
+                        systemService.getClass();
+                        j.a((ActivityManager) systemService);
+                    } catch (Exception unused) {
+                        return;
+                    } catch (Throwable th) {
+                        ps2.a(j.class, th);
+                        return;
+                    }
+                    break;
+                }
+                break;
+            case 1:
+                fo2.d(IRoomCoreClient.class, "onShowGiftSelector", new Object[0]);
+                break;
+            case 2:
+                md6.d();
+                break;
+            case 3:
+                if (le.g == null) {
+                    SharedPreferences defaultSharedPreferences = PreferenceManager.getDefaultSharedPreferences(FacebookSdk.a());
+                    long j = defaultSharedPreferences.getLong("com.facebook.appevents.SessionInfo.sessionStartTime", 0L);
+                    long j2 = defaultSharedPreferences.getLong("com.facebook.appevents.SessionInfo.sessionEndTime", 0L);
+                    String string = defaultSharedPreferences.getString("com.facebook.appevents.SessionInfo.sessionId", (String) null);
+                    if (j != 0 && j2 != 0 && string != null) {
+                        ArrayList as0Var = new as0(Long.valueOf(j), Long.valueOf(j2));
+                        as0Var.a = defaultSharedPreferences.getInt("com.facebook.appevents.SessionInfo.interruptionCount", 0);
+                        SharedPreferences defaultSharedPreferences2 = PreferenceManager.getDefaultSharedPreferences(FacebookSdk.a());
+                        as0Var.f = defaultSharedPreferences2.contains("com.facebook.appevents.SourceApplicationInfo.callingApplicationPackage") ? new g1b(defaultSharedPreferences2.getString("com.facebook.appevents.SourceApplicationInfo.callingApplicationPackage", (String) null), defaultSharedPreferences2.getBoolean("com.facebook.appevents.SourceApplicationInfo.openedByApplink", false)) : null;
+                        as0Var.e = Long.valueOf(System.currentTimeMillis());
+                        UUID uuidFromString = UUID.fromString(string);
+                        uuidFromString.getClass();
+                        as0Var.d = uuidFromString;
+                        arrayListA = as0Var;
+                    }
+                    le.g = arrayListA;
+                }
+                break;
+            case 4:
+                int i = AlarmManagerSchedulerBroadcastReceiver.a;
+                break;
+            case 5:
+                qm.a();
+                break;
+            case 6:
+                if (!ps2.a.contains(d.class)) {
+                    try {
+                        v00.S(d.a);
+                        d.a = new m2f(4);
+                    } catch (Throwable th2) {
+                        ps2.a(d.class, th2);
+                        return;
+                    }
+                    break;
+                }
+                break;
+            case 7:
+                int i2 = AutoGoneView.c;
+                break;
+            case 8:
+                BranchTrackManager.b();
+                break;
+            case 9:
+                BranchTrackManager.d();
+                break;
+            case 10:
+            case 11:
+            case 12:
+                break;
+            case 13:
+                Context contextA = FacebookSdk.a();
+                ArrayList arrayListF = jd6.f(contextA, yc6.g);
+                if (arrayListF.isEmpty()) {
+                    Object obj = yc6.g;
+                    if (!ps2.a.contains(jd6.class)) {
+                        try {
+                            arrayListA = (obj != null && (clsB = (jd6Var = jd6.a).b(contextA, "com.android.vending.billing.IInAppBillingService")) != null && jd6Var.c(clsB, "getPurchaseHistory") != null) ? jd6Var.a(jd6Var.d(contextA, obj)) : new ArrayList();
+                        } catch (Throwable th3) {
+                            ps2.a(jd6.class, th3);
+                        }
+                    }
+                    arrayListF = arrayListA;
+                }
+                yc6.a(contextA, arrayListF, false);
+                break;
+            case 14:
+                Context contextA2 = FacebookSdk.a();
+                yc6.a(contextA2, jd6.f(contextA2, yc6.g), false);
+                Object obj2 = yc6.g;
+                if (!ps2.a.contains(jd6.class)) {
+                    try {
+                        jd6 jd6Var2 = jd6.a;
+                        arrayListA = jd6Var2.a(jd6Var2.e(contextA2, obj2, "subs"));
+                    } catch (Throwable th4) {
+                        ps2.a(jd6.class, th4);
+                    }
+                }
+                yc6.a(contextA2, arrayListA, true);
+                break;
+            case 15:
+                NIMClient.e();
+                break;
+            case 16:
+                l3f.n("Recorder", "The source didn't become non-streaming before timeout. Waited 1000ms");
+                break;
+            case 17:
+                AtomicInteger atomicInteger = h9b.c;
+                break;
+            case 18:
+                SendImageHelper.SendImageTask.a();
+                break;
+            case 19:
+                break;
+            case Constants.DEFAULT_PAGE_SIZE /* 20 */:
+                if (!ps2.a.contains(fsc.class)) {
+                    try {
+                        AtomicBoolean atomicBoolean = fsc.b;
+                        if (!atomicBoolean.get()) {
+                            atomicBoolean.set(true);
+                            fsc.a.b();
+                        }
+                    } catch (Throwable th5) {
+                        ps2.a(fsc.class, th5);
+                        return;
+                    }
+                    break;
+                }
+                break;
+            case IMCustomAttachment.CUSTOM_MSG_SECOND_ROOM_TIP_SHARE_ROOM /* 21 */:
+                c.g();
+                break;
+            default:
+                c.h();
+                break;
+        }
+    }
+
+    private final void b() {
+    }
+
+    private final void c() {
+    }
+
+    private final void d() {
+    }
+
+    private final void e() {
+    }
+}
+
+// ===== R8 CLASS: defpackage/j.java =====
+package defpackage;
+
+import android.app.ActivityManager;
+import android.os.Looper;
+import android.os.Process;
+import java.util.List;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import kotlin.jvm.internal.Intrinsics;
+import org.json.JSONArray;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public abstract class j {
+    public static final int a = Process.myUid();
+    public static final ScheduledExecutorService b = Executors.newSingleThreadScheduledExecutor();
+    public static String c = "";
+    public static final i d = new i(0);
+
+    public static final void a(ActivityManager activityManager) {
+        if (ps2.a.contains(j.class)) {
+            return;
+        }
+        try {
+            List<ActivityManager.ProcessErrorStateInfo> processesInErrorState = activityManager.getProcessesInErrorState();
+            if (processesInErrorState != null) {
+                for (ActivityManager.ProcessErrorStateInfo processErrorStateInfo : processesInErrorState) {
+                    if (processErrorStateInfo.condition == 2 && processErrorStateInfo.uid == a) {
+                        Thread thread = Looper.getMainLooper().getThread();
+                        thread.getClass();
+                        StackTraceElement[] stackTrace = thread.getStackTrace();
+                        JSONArray jSONArray = new JSONArray();
+                        stackTrace.getClass();
+                        for (StackTraceElement stackTraceElement : stackTrace) {
+                            jSONArray.put(stackTraceElement.toString());
+                        }
+                        String string = jSONArray.toString();
+                        if (!Intrinsics.b(string, c) && rv1.A(thread)) {
+                            c = string;
+                            ls1.f(processErrorStateInfo.shortMsg, string).b();
+                        }
+                    }
+                }
+            }
+        } catch (Throwable th) {
+            ps2.a(j.class, th);
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/k.java =====
+package defpackage;
+
+import com.google.common.collect.f2;
+import com.netease.nim.uikit.recent.RecentContactsFragment;
+import com.netease.nim.uikit.session.module.list.MessageListPanelEx;
+import com.netease.nimlib.sdk.msg.model.IMMessage;
+import com.netease.nimlib.sdk.msg.model.RecentContact;
+import com.netease.nimlib.session.IMMessageImpl;
+import com.netease.nimlib.session.MsgDBHelperB;
+import com.tongdaxing.xchat_core.constant.Constants;
+import com.tongdaxing.xchat_core.im.attachment.im.IMCustomAttachment;
+import java.io.File;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final /* synthetic */ class k implements Comparator {
+    public final /* synthetic */ int a;
+
+    public /* synthetic */ k(int i) {
+        this.a = i;
+    }
+
+    public final int compare(Object obj, Object obj2) {
+        int i = this.a;
+        aa2 aa2Var = ca2.a;
+        switch (i) {
+            case 0:
+                zh6 zh6Var = (zh6) obj;
+                zh6 zh6Var2 = (zh6) obj2;
+                if (!ps2.a.contains(m.class)) {
+                    try {
+                        zh6Var2.getClass();
+                        Long l = zh6Var.g;
+                        if (l == null) {
+                            return -1;
+                        }
+                        long jLongValue = l.longValue();
+                        Long l2 = zh6Var2.g;
+                        if (l2 != null) {
+                            return Intrinsics.d(l2.longValue(), jLongValue);
+                        }
+                        return 1;
+                    } catch (Throwable th) {
+                        ps2.a(m.class, th);
+                    }
+                }
+                return 0;
+            case 1:
+                return Intrinsics.c(((a5a) obj2).a, ((a5a) obj).a);
+            case 2:
+                return Integer.bitCount(((Integer) obj2).intValue()) - Integer.bitCount(((Integer) obj).intValue());
+            case 3:
+                return ((v95) obj2).j - ((v95) obj).j;
+            case 4:
+                vy0 vy0Var = (vy0) obj;
+                vy0 vy0Var2 = (vy0) obj2;
+                int iCompare = Integer.compare(vy0Var.c, vy0Var2.c);
+                return iCompare != 0 ? iCompare : vy0Var.b.compareTo(vy0Var2.b);
+            case 5:
+                return Integer.compare(((wt1) obj2).b, ((wt1) obj).b);
+            case 6:
+                zh6 zh6Var3 = (zh6) obj2;
+                zh6Var3.getClass();
+                Long l3 = ((zh6) obj).g;
+                if (l3 == null) {
+                    return -1;
+                }
+                long jLongValue2 = l3.longValue();
+                Long l4 = zh6Var3.g;
+                if (l4 != null) {
+                    return Intrinsics.d(l4.longValue(), jLongValue2);
+                }
+                return 1;
+            case 7:
+                String name = ((File) obj).getName();
+                int i2 = nu2.f;
+                return name.substring(0, i2).compareTo(((File) obj2).getName().substring(0, i2));
+            case 8:
+                Integer num = (Integer) obj;
+                Integer num2 = (Integer) obj2;
+                if (num.intValue() == -1) {
+                    return num2.intValue() == -1 ? 0 : -1;
+                }
+                if (num2.intValue() == -1) {
+                    return 1;
+                }
+                return num.intValue() - num2.intValue();
+            case 9:
+                return Integer.compare(((cb3) ((List) obj).get(0)).f, ((cb3) ((List) obj2).get(0)).f);
+            case 10:
+                List list = (List) obj;
+                List list2 = (List) obj2;
+                int i3 = 13;
+                int i4 = 14;
+                return aa2.h(jb3.d((jb3) Collections.max(list, new k(i3)), (jb3) Collections.max(list2, new k(i3)))).a(list.size(), list2.size()).d(new k(i4), (jb3) Collections.max(list, new k(i4)), (jb3) Collections.max(list2, new k(i4))).g();
+            case 11:
+                return ((bb3) Collections.max((List) obj)).compareTo((bb3) Collections.max((List) obj2));
+            case 12:
+                return ((gb3) ((List) obj).get(0)).compareTo((gb3) ((List) obj2).get(0));
+            case 13:
+                return jb3.d((jb3) obj, (jb3) obj2);
+            case 14:
+                jb3 jb3Var = (jb3) obj;
+                jb3 jb3Var2 = (jb3) obj2;
+                boolean z = jb3Var.e;
+                int i5 = jb3Var.j;
+                f2 f2VarReverse = (z && jb3Var.h) ? kb3.k : kb3.k.reverse();
+                jb3Var.f.getClass();
+                ca2 ca2VarD = aa2Var.e(jb3Var.y, jb3Var2.y).d(f2VarReverse, Integer.valueOf(jb3Var.k), Integer.valueOf(jb3Var2.k));
+                if (jb3Var.u && jb3Var.w) {
+                    ca2VarD = ca2VarD.a(jb3Var.x, jb3Var2.x);
+                }
+                return ca2VarD.e(jb3Var.v, jb3Var2.v).d(f2VarReverse, Integer.valueOf(i5), Integer.valueOf(jb3Var2.j)).g();
+            case 15:
+                yi4 yi4Var = (yi4) obj;
+                yi4 yi4Var2 = (yi4) obj2;
+                yi4Var2.getClass();
+                yi4Var.getClass();
+                Long l5 = yi4Var.c;
+                if (l5 == null) {
+                    return -1;
+                }
+                long jLongValue3 = l5.longValue();
+                Long l6 = yi4Var2.c;
+                if (l6 != null) {
+                    return Intrinsics.d(l6.longValue(), jLongValue3);
+                }
+                return 1;
+            case 16:
+                return Integer.parseInt(((String) obj).split(":")[0]) - Integer.parseInt(((String) obj2).split(":")[0]);
+            case 17:
+                return Intrinsics.c(((ud7) obj).getIndex(), ((ud7) obj2).getIndex());
+            case 18:
+                owb owbVar = (owb) obj;
+                owb owbVar2 = (owb) obj2;
+                long j = owbVar.f;
+                long j2 = owbVar2.f;
+                if (j - j2 == 0) {
+                    return owbVar.compareTo(owbVar2);
+                }
+                return j < j2 ? -1 : 1;
+            case 19:
+                return MessageListPanelEx.c((IMMessage) obj, (IMMessage) obj2);
+            case Constants.DEFAULT_PAGE_SIZE /* 20 */:
+                ((tdd) obj).getClass();
+                ((tdd) obj2).getClass();
+                return Integer.compare(1, 1);
+            case IMCustomAttachment.CUSTOM_MSG_SECOND_ROOM_TIP_SHARE_ROOM /* 21 */:
+                return MsgDBHelperB.f((IMMessageImpl) obj, (IMMessageImpl) obj2);
+            case IMCustomAttachment.CUSTOM_MSG_SECOND_ROOM_TIP_ATTENTION_ROOM_OWNER /* 22 */:
+                return ((ll0) obj).a.compareTo(((ll0) obj2).a);
+            case IMCustomAttachment.CUSTOM_MSG_SECOND_ROOM_TIP_GO_ATTENTION_ROOM /* 23 */:
+                return RecentContactsFragment.W6((RecentContact) obj, (RecentContact) obj2);
+            case 24:
+                return ((Number) ljb.b.invoke(obj, obj2)).intValue();
+            case 25:
+                return ((it2) obj).a.compareTo(((it2) obj2).a);
+            case 26:
+                return ((String) obj).compareTo((String) obj2);
+            case 27:
+                return ((b0c) obj).a - ((b0c) obj2).a;
+            case 28:
+                return Float.compare(((b0c) obj).c, ((b0c) obj2).c);
+            default:
+                l0c l0cVar = (l0c) obj;
+                l0c l0cVar2 = (l0c) obj2;
+                return aa2Var.b(l0cVar.a, l0cVar2.a).b(l0cVar.b, l0cVar2.b).a(l0cVar.c, l0cVar2.c).g();
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/a8.java =====
+package defpackage;
+
+import android.app.Activity;
+import com.facebook.accountkit.ui.AccountKitActivity;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes3.dex */
+public final class a8 implements r8c {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ Object b;
+
+    public /* synthetic */ a8(Object obj, int i) {
+        this.a = i;
+        this.b = obj;
+    }
+
+    @Override // defpackage.r8c
+    public final void a() {
+        int i = this.a;
+        Object obj = this.b;
+        switch (i) {
+            case 0:
+                Activity activity = (AccountKitActivity) obj;
+                activity.s.d.k(activity);
+                break;
+            default:
+                sl2 sl2Var = ((qf) obj).f.s.d;
+                if (sl2Var instanceof lt7) {
+                    ((lt7) sl2Var).o(true);
+                    break;
+                }
+                break;
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/ah.java =====
+package defpackage;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.util.Log;
+import androidx.lifecycle.Lifecycle$Event;
+import androidx.lifecycle.Lifecycle$State;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.NoSuchElementException;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class ah {
+    public final LinkedHashMap a = new LinkedHashMap();
+    public final LinkedHashMap b = new LinkedHashMap();
+    public final LinkedHashMap c = new LinkedHashMap();
+    public final ArrayList d = new ArrayList();
+    public final transient LinkedHashMap e = new LinkedHashMap();
+    public final LinkedHashMap f = new LinkedHashMap();
+    public final Bundle g = new Bundle();
+
+    public final boolean a(int i, int i2, Intent intent) {
+        String str = (String) this.a.get(Integer.valueOf(i));
+        if (str == null) {
+            return false;
+        }
+        xg xgVar = (xg) this.e.get(str);
+        if ((xgVar != null ? xgVar.a : null) != null) {
+            ArrayList arrayList = this.d;
+            if (arrayList.contains(str)) {
+                xgVar.a.b(xgVar.b.c(i2, intent));
+                arrayList.remove(str);
+                return true;
+            }
+        }
+        this.f.remove(str);
+        this.g.putParcelable(str, new jg(i2, intent));
+        return true;
+    }
+
+    public abstract void b(int i, lg lgVar, Object obj);
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.util.NoSuchElementException */
+    public final zg c(String str, lg lgVar, kg kgVar) throws IllegalStateException, NoSuchElementException {
+        e(str);
+        this.e.put(str, new xg(lgVar, kgVar));
+        LinkedHashMap linkedHashMap = this.f;
+        if (linkedHashMap.containsKey(str)) {
+            Object obj = linkedHashMap.get(str);
+            linkedHashMap.remove(str);
+            kgVar.b(obj);
+        }
+        Bundle bundle = this.g;
+        jg jgVar = (jg) lff.r(bundle, str, jg.class);
+        if (jgVar != null) {
+            bundle.remove(str);
+            kgVar.b(lgVar.c(jgVar.getResultCode(), jgVar.getData()));
+        }
+        return new zg(this, str, lgVar, 1);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.util.NoSuchElementException */
+    public final zg d(final String str, nh7 nh7Var, final lg lgVar, final kg kgVar) throws IllegalStateException, NoSuchElementException {
+        str.getClass();
+        lgVar.getClass();
+        kgVar.getClass();
+        zg7 lifecycle = nh7Var.getLifecycle();
+        if (((qh7) lifecycle).i.isAtLeast(Lifecycle$State.STARTED)) {
+            StringBuilder sb = new StringBuilder("LifecycleOwner ");
+            sb.append(nh7Var);
+            Lifecycle$State lifecycle$State = ((qh7) lifecycle).i;
+            sb.append(" is attempting to register while current state is ");
+            sb.append(lifecycle$State);
+            sb.append(". LifecycleOwners must call register before they are STARTED.");
+            throw new IllegalStateException(sb.toString().toString());
+        }
+        e(str);
+        LinkedHashMap linkedHashMap = this.c;
+        yg ygVar = (yg) linkedHashMap.get(str);
+        if (ygVar == null) {
+            ygVar = new yg(lifecycle);
+        }
+        lh7 lh7Var = new lh7() { // from class: vg
+            @Override // defpackage.lh7
+            public final void g(nh7 nh7Var2, Lifecycle$Event lifecycle$Event) {
+                Lifecycle$Event lifecycle$Event2 = Lifecycle$Event.ON_START;
+                ah ahVar = this.a;
+                String str2 = str;
+                if (lifecycle$Event2 != lifecycle$Event) {
+                    if (Lifecycle$Event.ON_STOP == lifecycle$Event) {
+                        ahVar.e.remove(str2);
+                        return;
+                    } else {
+                        if (Lifecycle$Event.ON_DESTROY == lifecycle$Event) {
+                            ahVar.f(str2);
+                            return;
+                        }
+                        return;
+                    }
+                }
+                LinkedHashMap linkedHashMap2 = ahVar.e;
+                Bundle bundle = ahVar.g;
+                LinkedHashMap linkedHashMap3 = ahVar.f;
+                lg lgVar2 = lgVar;
+                kg kgVar2 = kgVar;
+                linkedHashMap2.put(str2, new xg(lgVar2, kgVar2));
+                if (linkedHashMap3.containsKey(str2)) {
+                    Object obj = linkedHashMap3.get(str2);
+                    linkedHashMap3.remove(str2);
+                    kgVar2.b(obj);
+                }
+                jg jgVar = (jg) lff.r(bundle, str2, jg.class);
+                if (jgVar != null) {
+                    bundle.remove(str2);
+                    kgVar2.b(lgVar2.c(jgVar.getResultCode(), jgVar.getData()));
+                }
+            }
+        };
+        ygVar.a.a(lh7Var);
+        ygVar.b.add(lh7Var);
+        linkedHashMap.put(str, ygVar);
+        return new zg(this, str, lgVar, 0);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.util.NoSuchElementException */
+    public final void e(String str) throws IllegalStateException, NoSuchElementException {
+        LinkedHashMap linkedHashMap = this.b;
+        if (((Integer) linkedHashMap.get(str)) != null) {
+            return;
+        }
+        for (Number number : llb.d(new wg(0))) {
+            Integer numValueOf = Integer.valueOf(number.intValue());
+            LinkedHashMap linkedHashMap2 = this.a;
+            if (!linkedHashMap2.containsKey(numValueOf)) {
+                int iIntValue = number.intValue();
+                linkedHashMap2.put(Integer.valueOf(iIntValue), str);
+                linkedHashMap.put(str, Integer.valueOf(iIntValue));
+                return;
+            }
+        }
+        eqc.r("Sequence contains no element matching the predicate.");
+    }
+
+    public final void f(String str) {
+        Integer num;
+        str.getClass();
+        if (!this.d.contains(str) && (num = (Integer) this.b.remove(str)) != null) {
+            this.a.remove(num);
+        }
+        this.e.remove(str);
+        LinkedHashMap linkedHashMap = this.f;
+        if (linkedHashMap.containsKey(str)) {
+            StringBuilder sbV = zk3.v("Dropping pending result for request ", str, ": ");
+            sbV.append(linkedHashMap.get(str));
+            Log.w("ActivityResultRegistry", sbV.toString());
+            linkedHashMap.remove(str);
+        }
+        Bundle bundle = this.g;
+        if (bundle.containsKey(str)) {
+            Log.w("ActivityResultRegistry", "Dropping pending result for request " + str + ": " + ((jg) lff.r(bundle, str, jg.class)));
+            bundle.remove(str);
+        }
+        LinkedHashMap linkedHashMap2 = this.c;
+        yg ygVar = (yg) linkedHashMap2.get(str);
+        if (ygVar != null) {
+            ArrayList arrayList = ygVar.b;
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                ygVar.a.b((lh7) it.next());
+            }
+            arrayList.clear();
+            linkedHashMap2.remove(str);
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/ba.java =====
+package defpackage;
+
+import com.tongdaxing.xchat_core.statistic.FirebaseEventId;
+import com.tongdaxing.xchat_core.utils.FirebaseStatisticManager;
+import com.wooya.mobile.ui.home.dialog.ActivityBannerDialog;
+import java.util.ArrayList;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final /* synthetic */ class ba implements Function0 {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ ActivityBannerDialog b;
+
+    public /* synthetic */ ba(ActivityBannerDialog activityBannerDialog, int i) {
+        this.a = i;
+        this.b = activityBannerDialog;
+    }
+
+    public final Object invoke() {
+        int i = this.a;
+        ActivityBannerDialog activityBannerDialog = this.b;
+        switch (i) {
+            case 0:
+                ArrayList arrayList = activityBannerDialog.b;
+                return Integer.valueOf(arrayList.size() > 2 ? Integer.MAX_VALUE : arrayList.size());
+            default:
+                FirebaseStatisticManager.onFirebaseEvent(FirebaseEventId.Click_activity_close_v1480);
+                activityBannerDialog.dismiss();
+                return Unit.a;
+        }
+    }
+}
+
+// ===== R8 CLASS: defpackage/bf.java =====
+package defpackage;
+
+import android.text.TextUtils;
+import com.tongdaxing.erban.libcommon.net.rxnet.callback.HttpRequestCallBack;
+import com.tongdaxing.xchat_core.UriProvider;
+import com.tongdaxing.xchat_core.basebean.ResponseListBean;
+import com.tongdaxing.xchat_core.blindbox.BlindBoxConfig;
+import com.tongdaxing.xchat_core.discover.ActivityItemBean;
+import com.tongdaxing.xchat_core.home.BannerInfo;
+import com.tongdaxing.xchat_core.manager.room.AvRoomDataManager;
+import com.tongdaxing.xchat_core.model.ApiFailThrowable;
+import com.tongdaxing.xchat_core.model.BaseMvpModel;
+import com.tongdaxing.xchat_core.rank.RankItemInfo;
+import com.tongdaxing.xchat_core.room.bean.LuckyPoundBannerInfo;
+import com.tongdaxing.xchat_core.room.bean.RoomInfo;
+import com.tongdaxing.xchat_core.room.bean.level.RoomLevelInfoBean;
+import com.tongdaxing.xchat_core.rxnet.OkHttpManager;
+import com.tongdaxing.xchat_core.state.UiStateKt;
+import com.tongdaxing.xchat_core.user.bean.user.UserInfo;
+import java.util.List;
+import java.util.Map;
+import kotlin.Result;
+import kotlin.Unit;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes5.dex */
+public final class bf extends BaseMvpModel {
+    public static BlindBoxConfig a;
+
+    public Object a(long j, long j2, long j3, int i, int i2, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("roomId", String.valueOf(j));
+        defaultParams.put("recvUid", String.valueOf(j2));
+        defaultParams.put("type", gs7.j(j3, defaultParams, "sendUid", i));
+        defaultParams.put("addVal", String.valueOf(i2));
+        String strRoomLevelAddValue = UriProvider.roomLevelAddValue();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strRoomLevelAddValue, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.room.roomlevel.repository.RoomCardRepository$addTestValue$$inlined$getRequestSuspend$1
+            public final void onFailure(int i3, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i3, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object c(in2 in2Var) {
+        String strValueOf;
+        Map defaultParams = getDefaultParams();
+        RoomInfo currentRoomInfo = AvRoomDataManager.get().getCurrentRoomInfo();
+        defaultParams.put("roomId", currentRoomInfo != null ? String.valueOf(currentRoomInfo.getRoomId()) : null);
+        RoomInfo currentRoomInfo2 = AvRoomDataManager.get().getCurrentRoomInfo();
+        if (currentRoomInfo2 == null || (strValueOf = String.valueOf(currentRoomInfo2.getUid())) == null) {
+            strValueOf = UiStateKt.toastDefault;
+        }
+        defaultParams.put("roomUid", strValueOf);
+        String strDeleteRoomWishGiftTarget = UriProvider.deleteRoomWishGiftTarget();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().doPostRequest(strDeleteRoomWishGiftTarget, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.room.wishgift.repository.WishGiftRepository$deleteWishTarget$$inlined$postRequestSuspend$1
+            public final void onFailure(int i, String str) {
+                ura uraVar = Result.Companion;
+                if (TextUtils.isEmpty(str)) {
+                    str = String.valueOf(i);
+                }
+                tbc.s(new ApiFailThrowable(i, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object d(int i, int i2, ContinuationImpl continuationImpl) {
+        Map defaultParams = getDefaultParams();
+        gs7.o(i, defaultParams, "actId", 20, "pageSize");
+        defaultParams.put("pageNum", String.valueOf(i2));
+        String strFindActivityPitchInUsers = UriProvider.findActivityPitchInUsers();
+        final wq1 wq1Var = new wq1(1, al6.b(continuationImpl));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strFindActivityPitchInUsers, defaultParams, new HttpRequestCallBack<ResponseListBean<UserInfo>>() { // from class: com.wooya.mobile.ui.active.viewmodel.ActivityListRepository$findActivityPitchInUsers$$inlined$getRequestSuspend$1
+            public final void onFailure(int i3, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i3, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !ResponseListBean.class.equals(Object.class) && !ResponseListBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((ResponseListBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object e(int i, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("actId", String.valueOf(i));
+        String strFindActivityDetail = UriProvider.findActivityDetail();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strFindActivityDetail, defaultParams, new HttpRequestCallBack<ActivityItemBean>() { // from class: com.wooya.mobile.ui.active.viewmodel.ActivityListRepository$getActivityDetail$$inlined$getRequestSuspend$1
+            public final void onFailure(int i2, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i2, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !ActivityItemBean.class.equals(Object.class) && !ActivityItemBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((ActivityItemBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public void f(int i, int i2, HttpRequestCallBack httpRequestCallBack) {
+        Map defaultParams = getDefaultParams();
+        zk3.z(i, "type", "pageSize", "20", defaultParams);
+        defaultParams.put("pageNum", String.valueOf(i2));
+        getRequest(UriProvider.findActivityList(), defaultParams, httpRequestCallBack);
+    }
+
+    public Object g(int i, int i2, ContinuationImpl continuationImpl) {
+        Map defaultParams = getDefaultParams();
+        zk3.z(i, "actId", "pageSize", "20", defaultParams);
+        defaultParams.put("pageNum", String.valueOf(i2));
+        String strFindActivitySubscribeUsers = UriProvider.findActivitySubscribeUsers();
+        final wq1 wq1Var = new wq1(1, al6.b(continuationImpl));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strFindActivitySubscribeUsers, defaultParams, new HttpRequestCallBack<ResponseListBean<UserInfo>>() { // from class: com.wooya.mobile.ui.active.viewmodel.ActivityListRepository$getActivitySubscribeUsers$$inlined$getRequestSuspend$1
+            public final void onFailure(int i3, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i3, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !ResponseListBean.class.equals(Object.class) && !ResponseListBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((ResponseListBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object h(in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("type", "10");
+        String strBannerList = UriProvider.bannerList();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strBannerList, defaultParams, new HttpRequestCallBack<List<? extends BannerInfo>>() { // from class: com.wooya.mobile.ui.home.dialog.repository.SignInTaskRepository$getBanner$$inlined$getRequestSuspend$1
+            public final void onFailure(int i, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !List.class.equals(Object.class) && !List.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((List) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public void i(int i, HttpRequestCallBack httpRequestCallBack) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("edenStage", String.valueOf(i));
+        getRequest(UriProvider.crystalEden(), defaultParams, httpRequestCallBack);
+    }
+
+    public Object j(long j, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("pageNo", LuckyPoundBannerInfo.DEFAULT_ROCKET_GRADE);
+        defaultParams.put("pageSize", "4");
+        defaultParams.put("roomId", String.valueOf(j));
+        String strRoomLevelSignRecords = UriProvider.roomLevelSignRecords();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strRoomLevelSignRecords, defaultParams, new HttpRequestCallBack<ResponseListBean<UserInfo>>() { // from class: com.wooya.mobile.room.roomlevel.repository.RoomCardRepository$getRoomSignList$$inlined$getRequestSuspend$1
+            public final void onFailure(int i, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !ResponseListBean.class.equals(Object.class) && !ResponseListBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((ResponseListBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object k(int i, int i2, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("actId", String.valueOf(i));
+        defaultParams.put("type", String.valueOf(i2));
+        String strFindActivitySubscribe = UriProvider.findActivitySubscribe();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().doPostRequest(strFindActivitySubscribe, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.ui.active.viewmodel.ActivityListRepository$postFindActivitySubscribeSuspend$$inlined$postRequestSuspend$1
+            public final void onFailure(int i3, String str) {
+                ura uraVar = Result.Companion;
+                if (TextUtils.isEmpty(str)) {
+                    str = String.valueOf(i3);
+                }
+                tbc.s(new ApiFailThrowable(i3, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object l(long j, SuspendLambda suspendLambda) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("roomId", String.valueOf(j));
+        String strRoomLevelInfo = UriProvider.roomLevelInfo();
+        final wq1 wq1Var = new wq1(1, al6.b(suspendLambda));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strRoomLevelInfo, defaultParams, new HttpRequestCallBack<RoomLevelInfoBean>() { // from class: com.wooya.mobile.room.roomlevel.repository.RoomCardRepository$roomLevelInfo$$inlined$getRequestSuspend$1
+            public final void onFailure(int i, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !RoomLevelInfoBean.class.equals(Object.class) && !RoomLevelInfoBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((RoomLevelInfoBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object m(long j, int i, int i2, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("roomId", String.valueOf(j));
+        defaultParams.put("pageSize", "10");
+        defaultParams.put("roomId", String.valueOf(j));
+        tbc.l(i2, "type", "2", "monthType", defaultParams);
+        defaultParams.put("rankType", String.valueOf(i));
+        String strRoomLevelUserTops = UriProvider.roomLevelUserTops();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().getRequest(strRoomLevelUserTops, defaultParams, new HttpRequestCallBack<ResponseListBean<RankItemInfo>>() { // from class: com.wooya.mobile.room.roomlevel.repository.RoomCardRepository$roomLevelTops$$inlined$getRequestSuspend$1
+            public final void onFailure(int i3, String str) {
+                ura uraVar = Result.Companion;
+                tbc.s(new ApiFailThrowable(i3, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !ResponseListBean.class.equals(Object.class) && !ResponseListBean.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl((ResponseListBean) obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object n(int i, String str, in2 in2Var) {
+        String strValueOf;
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("totalNum", String.valueOf(i));
+        RoomInfo currentRoomInfo = AvRoomDataManager.get().getCurrentRoomInfo();
+        if (currentRoomInfo == null || (strValueOf = String.valueOf(currentRoomInfo.getUid())) == null) {
+            strValueOf = UiStateKt.toastDefault;
+        }
+        defaultParams.put("roomUid", strValueOf);
+        defaultParams.put("text", str);
+        RoomInfo currentRoomInfo2 = AvRoomDataManager.get().getCurrentRoomInfo();
+        defaultParams.put("roomId", currentRoomInfo2 != null ? String.valueOf(currentRoomInfo2.getRoomId()) : null);
+        String strSaveRoomWishGiftTarget = UriProvider.saveRoomWishGiftTarget();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().doPostRequest(strSaveRoomWishGiftTarget, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.room.wishgift.repository.WishGiftRepository$saveWishTarget$$inlined$postRequestSuspend$1
+            public final void onFailure(int i2, String str2) {
+                ura uraVar = Result.Companion;
+                if (TextUtils.isEmpty(str2)) {
+                    str2 = String.valueOf(i2);
+                }
+                tbc.s(new ApiFailThrowable(i2, str2, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str2, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object o(long j, in2 in2Var) {
+        Map defaultParams = getDefaultParams();
+        defaultParams.put("roomId", String.valueOf(j));
+        String strRoomLevelSsign = UriProvider.roomLevelSsign();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().doPostRequest(strRoomLevelSsign, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.room.roomlevel.repository.RoomCardRepository$signRoom$$inlined$postRequestSuspend$1
+            public final void onFailure(int i, String str) {
+                ura uraVar = Result.Companion;
+                if (TextUtils.isEmpty(str)) {
+                    str = String.valueOf(i);
+                }
+                tbc.s(new ApiFailThrowable(i, str, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+
+    public Object p(String str, String str2, in2 in2Var) {
+        String strValueOf;
+        Map defaultParams = getDefaultParams();
+        RoomInfo currentRoomInfo = AvRoomDataManager.get().getCurrentRoomInfo();
+        defaultParams.put("roomId", currentRoomInfo != null ? String.valueOf(currentRoomInfo.getRoomId()) : null);
+        RoomInfo currentRoomInfo2 = AvRoomDataManager.get().getCurrentRoomInfo();
+        if (currentRoomInfo2 == null || (strValueOf = String.valueOf(currentRoomInfo2.getUid())) == null) {
+            strValueOf = UiStateKt.toastDefault;
+        }
+        defaultParams.put("roomUid", strValueOf);
+        defaultParams.put("strItems", str);
+        defaultParams.put("text", str2);
+        String strSaveRoomWishGiftList = UriProvider.saveRoomWishGiftList();
+        final wq1 wq1Var = new wq1(1, al6.b(in2Var));
+        wq1Var.t();
+        OkHttpManager.Companion.getInstance().doPostRequest(strSaveRoomWishGiftList, defaultParams, new HttpRequestCallBack<Object>() { // from class: com.wooya.mobile.room.wishgift.repository.WishGiftRepository$updateWishGift$$inlined$postRequestSuspend$1
+            public final void onFailure(int i, String str3) {
+                ura uraVar = Result.Companion;
+                if (TextUtils.isEmpty(str3)) {
+                    str3 = String.valueOf(i);
+                }
+                tbc.s(new ApiFailThrowable(i, str3, (Object) null, 4, (DefaultConstructorMarker) null), wq1Var);
+            }
+
+            public final void onSuccess(String str3, Object obj) {
+                wq1 wq1Var2 = wq1Var;
+                if (obj == null && !Object.class.equals(Object.class) && !Object.class.equals(Unit.class)) {
+                    ura uraVar = Result.Companion;
+                    tbc.s(new ApiFailThrowable(-999, "data empty2", (Object) null, 4, (DefaultConstructorMarker) null), wq1Var2);
+                } else {
+                    ura uraVar2 = Result.Companion;
+                    if (obj == null) {
+                        obj = new Object();
+                    }
+                    wq1Var2.resumeWith(Result.constructor-impl(obj));
+                }
+            }
+        });
+        Object objR = wq1Var.r();
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        return objR;
+    }
+}
+
+// ===== R8 CLASS: defpackage/bh.java =====
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-2fcfdd0f7cdecb9529e29776863215569e7382e2b0f0e164a416583f65890692 */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797266792150/_staging/jadx_dex_extract_0/classes.dex */
+public interface bh {
+    ah getActivityResultRegistry();
+}

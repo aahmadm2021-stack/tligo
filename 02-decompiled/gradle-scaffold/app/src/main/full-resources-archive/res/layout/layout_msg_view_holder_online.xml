@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/layout_container"
+    android:layout_width="@dimen/dp_200"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/dp_4">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/avatar"
+      android:layout_width="@dimen/dp_40"
+      android:layout_height="@dimen/dp_40"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null"
+      app:shapeAppearance="@style/ShapeableImageViewCorner20Style" />
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center_vertical"
+      android:orientation="vertical">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/nick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="@color/text_color_primary"
+        android:ellipsize="end"
+        android:layout_marginLeft="@dimen/dp_8"
+        android:layout_marginRight="@dimen/dp_8"
+        android:maxWidth="@dimen/dp_128"
+        android:lines="1"
+        android:textDirection="locale"
+        android:layout_marginHorizontal="@dimen/dp_8" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/dp_12"
+        android:textColor="#ffa3a3a3"
+        android:layout_marginLeft="@dimen/dp_8"
+        android:layout_marginTop="@dimen/dp_6"
+        android:layout_marginRight="@dimen/dp_8"
+        android:text="@string/online"
+        android:textDirection="locale"
+        android:layout_marginHorizontal="@dimen/dp_8" />
+  </LinearLayout>
+</LinearLayout>

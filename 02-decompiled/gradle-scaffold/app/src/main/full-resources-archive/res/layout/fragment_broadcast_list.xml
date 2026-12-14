@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.wooya.mobile.ui.widget.view.GradientBgView
+      android:id="@id/gbv"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:gbv_angle="90"
+      app:gbv_borderWidth="0dp"
+      app:gbv_style="fill" />
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content" />
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="vertical">
+    <com.tongdaxing.erban.libcommon.common.widget.StatusbarView android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="88dp">
+      <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+          android:id="@id/srl_base_refresh"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/rv_base_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="@dimen/dp_14"
+            android:paddingTop="@dimen/dp_16"
+            android:paddingRight="@dimen/dp_14"
+            android:scrollbars="0x0"
+            android:clipChildren="false"
+            android:overScrollMode="never"
+            android:paddingHorizontal="@dimen/dp_14" />
+      </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+    </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+  </LinearLayout>
+</FrameLayout>

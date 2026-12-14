@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="126dp"
+    android:layout_height="70dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:layout_marginBottom="5dp"
+    android:layout_marginHorizontal="5dp"
+    android:clipToOutline="true">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivBg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@drawable/bg_wallet_recharge_product_normal"
+      android:layout_marginTop="6dp" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_bonus"
+      android:layout_width="49dp"
+      android:layout_height="16dp"
+      android:textSize="12sp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:includeFontPadding="false"
+      app:drawableType="gradient"
+      app:endColor="#fffc4627"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftTopRadius="8dp"
+      app:rightBottomRadius="8dp"
+      app:rightTopRadius="8dp"
+      app:startColor="#fffe8b4e" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_coin"
+      android:layout_width="12dp"
+      android:layout_height="12dp"
+      android:src="@mipmap/ic_wallet_recharge_coin_small"
+      android:contentDescription="@null"
+      android:layout_marginEnd="4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_diamond_count"
+      app:layout_constraintEnd_toStartOf="@id/tv_diamond_count"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_diamond_count" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeAutoTextView
+      android:id="@id/tv_diamond_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16sp"
+      android:textStyle="bold"
+      android:textColor="#ff2c085f"
+      android:ellipsize="end"
+      android:gravity="center"
+      android:layout_marginTop="13dp"
+      android:maxWidth="96dp"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_coin"
+      app:layout_constraintTop_toTopOf="@id/ivBg" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_cost_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ffffad4d"
+      android:gravity="center"
+      android:layout_marginTop="5dp"
+      android:includeFontPadding="false"
+      app:layout_constraintEnd_toEndOf="@id/tv_diamond_count"
+      app:layout_constraintStart_toStartOf="@id/iv_coin"
+      app:layout_constraintTop_toBottomOf="@id/tv_diamond_count" />
+</androidx.constraintlayout.widget.ConstraintLayout>

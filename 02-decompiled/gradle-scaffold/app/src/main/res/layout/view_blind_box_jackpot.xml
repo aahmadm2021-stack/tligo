@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:tag="layout/view_blind_box_jackpot_0"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="376:453"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_tv"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:tag="layout/view_blind_box_jackpot_1"
+      app:layout_constraintGuide_percent="0.286" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_pao"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:tag="layout/view_blind_box_jackpot_2"
+      app:layout_constraintGuide_percent="0.335" />
+  <TextView
+      android:id="@id/tv_tip"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_13"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:tag="layout/view_blind_box_jackpot_3"
+      android:layout_marginLeft="@dimen/dp_80"
+      android:layout_marginRight="@dimen/dp_80"
+      android:layout_marginHorizontal="@dimen/dp_80"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/gl_tv" />
+  <com.tongdaxing.xchat_core.view.OnlineImageView
+      android:id="@id/iv_pao"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:tag="layout/view_blind_box_jackpot_4"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/gl_pao"
+      app:layout_constraintWidth_percent="0.448"
+      app:oiv_id="@string/icon_blindbox_jackpot_pao" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:tag="layout/view_blind_box_jackpot_5"
+      app:layout_constraintBottom_toBottomOf="@id/iv_pao"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintEnd_toEndOf="@id/iv_pao"
+      app:layout_constraintStart_toStartOf="@id/iv_pao"
+      app:layout_constraintTop_toTopOf="@id/iv_pao"
+      app:layout_constraintWidth_percent="0.2" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift_coin"
+      android:layout_width="@dimen/dp_18"
+      android:layout_height="@dimen/dp_18"
+      android:tag="layout/view_blind_box_jackpot_6"
+      android:src="@mipmap/ic_wallet_gold"
+      app:layout_constraintBottom_toBottomOf="@id/tv_gift_coin"
+      app:layout_constraintEnd_toStartOf="@id/tv_gift_coin"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_gift_coin" />
+  <TextView
+      android:id="@id/tv_gift_coin"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:tag="layout/view_blind_box_jackpot_7"
+      android:text="16888"
+      android:includeFontPadding="false"
+      android:layout_marginStart="@dimen/dp_3"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_gift_coin"
+      app:layout_constraintTop_toBottomOf="@id/iv_pao" />
+</merge>

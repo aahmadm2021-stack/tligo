@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <View
+      android:id="@id/invite_scrim"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="#66000000"
+      android:contentDescription="@string/close" />
+  <LinearLayout
+      android:id="@id/invite_panel"
+      android:layout_width="320dp"
+      android:layout_height="match_parent"
+      android:layout_gravity="right"
+      android:orientation="vertical"
+      android:background="#f21c1c24"
+      android:focusable="true"
+      android:clickable="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp">
+      <TextView
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:textSize="16sp"
+          android:textStyle="bold"
+          android:textColor="#ffffffff"
+          android:text="@string/title_online"
+          android:layout_weight="1" />
+      <ImageButton
+          android:id="@id/invite_refresh"
+          android:layout_width="44dp"
+          android:layout_height="44dp"
+          android:background="?android:attr/selectableItemBackgroundBorderless"
+          android:src="@android:drawable/ic_popup_sync"
+          android:tint="#ffffffff"
+          android:contentDescription="@string/refreshing" />
+    </LinearLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/invite_members"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:paddingBottom="8dp"
+          android:clipToPadding="false" />
+      <TextView
+          android:id="@id/invite_empty"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:textSize="14sp"
+          android:textColor="#b3ffffff"
+          android:gravity="center"
+          android:layout_gravity="center"
+          android:padding="24dp"
+          android:visibility="gone"
+          android:text="@string/invite_mic_no_people" />
+    </FrameLayout>
+    <TextView
+        android:id="@id/invite_status"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:textSize="12sp"
+        android:textColor="#b3ffffff"
+        android:gravity="center"
+        android:visibility="gone" />
+  </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:tag="layout/dialog_party_room_pk_search_0">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_audo_room_pk_mode_select_bg"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:388"
+      app:layout_constraintTop_toBottomOf="@id/sp_top" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:src="@mipmap/ic_audo_room_pk_mode_select_title"
+      android:scaleType="fillCenter"
+      app:layout_constraintDimensionRatio="375:144"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_top"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:103"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.LtRImageView
+      android:id="@id/iv_back"
+      android:layout_width="@dimen/dp_36"
+      android:layout_height="@dimen/dp_36"
+      android:src="@mipmap/ic_audio_pk_room_back"
+      android:layout_marginStart="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="@id/sp_top"
+      app:layout_constraintStart_toStartOf="parent"
+      app:strokeColor="@null" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_search_bg"
+      android:layout_width="343dp"
+      android:layout_height="@dimen/dp_40"
+      android:layout_marginTop="@dimen/dp_32"
+      android:src="@mipmap/ic_audo_room_pk_mode_piazza_search_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_back" />
+  <com.wooya.mobile.room.avroom.widget.msg.KeyBoardEditText
+      android:id="@id/tv"
+      android:layout_width="0dp"
+      android:layout_height="40dp"
+      android:textSize="@dimen/sp_14"
+      android:textColor="@color/white"
+      android:textColorHint="#80ffffff"
+      android:gravity="center_vertical"
+      android:background="@null"
+      android:hint="@string/input_search_id"
+      android:lines="1"
+      android:inputType="number"
+      android:textCursorDrawable="@drawable/write_cursor_color"
+      android:layout_marginStart="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="@id/iv_search_bg"
+      app:layout_constraintEnd_toEndOf="@id/iv_search_bg"
+      app:layout_constraintStart_toEndOf="@id/iv_search"
+      app:layout_constraintTop_toTopOf="@id/iv_search_bg" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_search"
+      android:layout_width="@dimen/dp_20"
+      android:layout_height="@dimen/dp_20"
+      android:src="@mipmap/ic_share_search"
+      android:layout_marginStart="@dimen/dp_12"
+      app:layout_constraintBottom_toBottomOf="@id/iv_search_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_search_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_search_bg" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:orientation="vertical"
+      android:layout_marginTop="@dimen/dp_22"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_search">
+    <com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scrollbars="0x0"
+          android:overScrollMode="never" />
+    </com.tongdaxing.erban.libcommon.common.widget.refresh.SSPullToRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

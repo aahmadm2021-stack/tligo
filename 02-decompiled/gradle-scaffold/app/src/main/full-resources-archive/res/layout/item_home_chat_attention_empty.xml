@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_240"
+    android:gravity="center"
+    android:orientation="vertical">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center"
+      android:src="@mipmap/ic_live_stream_following_empty"
+      android:contentDescription="@null" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_13"
+      android:textStyle="normal"
+      android:textColor="@color/color_999999"
+      android:gravity="center"
+      android:layout_gravity="center"
+      android:layout_marginTop="@dimen/dp_13"
+      android:text="@string/anchor_not_started" />
+</LinearLayout>

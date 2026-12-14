@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_cp_level"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:visibility="gone">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_couple_own_avatar"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:padding="@dimen/dp_1"
+      android:layout_marginStart="@dimen/dp_10"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#fffe5b5a"
+      app:strokeWidth="@dimen/dp_1" />
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/iv_couple_other_avatar"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:padding="@dimen/dp_1"
+      android:src="@mipmap/bg_user_info_couple_empty"
+      android:layout_marginStart="@dimen/dp_2"
+      app:layout_constraintBottom_toBottomOf="@id/iv_couple_own_avatar"
+      app:layout_constraintStart_toEndOf="@id/iv_couple_own_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_couple_own_avatar"
+      app:shapeAppearance="@style/ShapeableImageViewCircleStyle"
+      app:strokeColor="#fffe5b5a"
+      app:strokeWidth="@dimen/dp_1" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivCpConnect"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:src="@mipmap/ic_gift_cp_info_connect"
+      app:layout_constraintBottom_toBottomOf="@id/iv_couple_other_avatar"
+      app:layout_constraintEnd_toEndOf="@id/iv_couple_other_avatar"
+      app:layout_constraintStart_toStartOf="@id/iv_couple_own_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_couple_other_avatar" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/iv_cp_medal"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:layout_marginStart="@dimen/dp_14"
+      app:autoPlay="true"
+      app:clearsAfterDetached="true"
+      app:clearsAfterStop="true"
+      app:layout_constraintBottom_toBottomOf="@id/iv_couple_other_avatar"
+      app:layout_constraintStart_toEndOf="@id/iv_couple_other_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_couple_other_avatar"
+      app:loopCount="-1" />
+  <com.google.android.material.progressindicator.LinearProgressIndicator
+      android:id="@id/level_cp_progress_bar"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="@dimen/dp_3"
+      android:layout_marginLeft="@dimen/dp_10"
+      android:layout_marginTop="@dimen/dp_7"
+      android:layout_marginRight="@dimen/dp_10"
+      android:indeterminate="false"
+      android:layout_marginHorizontal="@dimen/dp_10"
+      app:indicatorColor="@color/color_fffede32"
+      app:indicatorDirectionLinear="startToEnd"
+      app:layout_constraintEnd_toStartOf="@id/iv_cp_medal_next"
+      app:layout_constraintStart_toEndOf="@id/iv_cp_medal"
+      app:layout_constraintTop_toTopOf="parent"
+      app:trackColor="#66d8d8d8"
+      app:trackCornerRadius="1.5dp"
+      app:trackThickness="@dimen/dp_3" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_cp_exper_desc"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_10"
+      android:textColor="@color/white"
+      android:paddingBottom="@dimen/dp_10"
+      android:layout_marginTop="@dimen/dp_2"
+      android:textDirection="locale"
+      app:layout_constraintEnd_toEndOf="@id/level_cp_progress_bar"
+      app:layout_constraintStart_toStartOf="@id/level_cp_progress_bar"
+      app:layout_constraintTop_toBottomOf="@id/level_cp_progress_bar" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/iv_cp_medal_next"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:layout_marginEnd="@dimen/dp_14"
+      app:autoPlay="true"
+      app:clearsAfterDetached="true"
+      app:clearsAfterStop="true"
+      app:layout_constraintBottom_toBottomOf="@id/iv_couple_other_avatar"
+      app:layout_constraintEnd_toStartOf="@id/iv_cp_jump"
+      app:layout_constraintStart_toEndOf="@id/level_cp_progress_bar"
+      app:layout_constraintTop_toTopOf="@id/iv_couple_other_avatar"
+      app:loopCount="-1" />
+  <TextView
+      android:id="@id/tv_no_cp"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="#ffffffff"
+      android:visibility="gone"
+      android:text="@string/cp_space_bind_first_tip"
+      android:layout_marginStart="@dimen/dp_47"
+      app:layout_constraintBottom_toBottomOf="@id/iv_couple_other_avatar"
+      app:layout_constraintStart_toEndOf="@id/iv_couple_other_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_couple_other_avatar" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_cp_jump"
+      android:layout_width="@dimen/dp_16"
+      android:layout_height="@dimen/dp_16"
+      android:src="@drawable/bitmap_ic_gift_pager_reward_next"
+      android:layout_marginEnd="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

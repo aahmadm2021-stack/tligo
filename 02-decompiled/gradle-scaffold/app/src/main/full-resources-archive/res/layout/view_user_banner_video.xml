@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <androidx.media3.ui.PlayerView
+      android:id="@id/playerView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:player_layout_id="@layout/view_user_banner_player"
+      app:use_controller="false" />
+  <View
+      android:id="@id/bt_pause"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_logo"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:scaleType="centerCrop" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_play"
+      android:layout_width="44dp"
+      android:layout_height="44dp"
+      android:src="@mipmap/ic_user_video_play"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_replay"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center"
+      android:visibility="gone"
+      android:src="@mipmap/ic_dynamic_video_replay"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_replay"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16sp"
+      android:textColor="#fff6f7f9"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_6"
+      android:text="@string/dynamic_video_replay"
+      android:shadowColor="#33000000"
+      android:shadowDx="0"
+      android:shadowDy="1"
+      android:shadowRadius="3"
+      app:layout_constraintEnd_toEndOf="@id/iv_replay"
+      app:layout_constraintStart_toStartOf="@id/iv_replay"
+      app:layout_constraintTop_toBottomOf="@id/iv_replay" />
+</merge>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_63">
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:strokeColor="@null" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_nick"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textColor="@color/color_333333"
+      android:ellipsize="end"
+      android:lines="1"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_16"
+      android:layout_marginEnd="@dimen/dp_32"
+      app:layout_constraintBottom_toTopOf="@id/tv_ids"
+      app:layout_constraintEnd_toStartOf="@id/b_end"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_ids"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_12"
+      android:textColor="@color/color_ffadadad"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_16"
+      android:layout_marginEnd="@dimen/dp_32"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toBottomOf="@id/tv_nick" />
+  <androidx.constraintlayout.widget.Barrier
+      android:id="@id/b_end"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:barrierDirection="start"
+      app:constraint_referenced_ids="tvTime,tvVip" />
+  <TextView
+      android:id="@id/tvTime"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ffcccccc"
+      android:includeFontPadding="false"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="@id/tv_nick"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_nick" />
+  <TextView
+      android:id="@id/tvVip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#fffd940f"
+      android:layout_marginTop="@dimen/dp_6"
+      android:includeFontPadding="false"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_nick" />
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_1"
+      android:background="#fff5f5f5"
+      android:layout_marginStart="@dimen/dp_88"
+      android:layout_marginEnd="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffffff">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivEmpty"
+      android:layout_width="213dp"
+      android:layout_height="150dp"
+      android:layout_marginTop="@dimen/dp_40"
+      android:src="@mipmap/ic_list_data_empty"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvEmpty"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="#ff999999"
+      android:gravity="center"
+      android:layout_marginLeft="@dimen/dp_32"
+      android:layout_marginTop="@dimen/dp_20"
+      android:layout_marginRight="@dimen/dp_32"
+      android:text="@string/club_user_empty_tip"
+      android:layout_marginHorizontal="@dimen/dp_32"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/ivEmpty" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/btOp"
+      android:layout_width="match_parent"
+      android:layout_height="46dp"
+      android:layout_marginLeft="@dimen/dp_46"
+      android:layout_marginTop="@dimen/dp_32"
+      android:layout_marginRight="@dimen/dp_46"
+      android:layout_marginHorizontal="@dimen/dp_46"
+      app:d_radius="@dimen/dp_25"
+      app:drawableType="gradient"
+      app:endColor="#fffe525e"
+      app:layout_constraintTop_toBottomOf="@id/tvEmpty"
+      app:startColor="#ffff7252" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/ivShare"
+      android:layout_width="@dimen/dp_16"
+      android:layout_height="@dimen/dp_16"
+      android:src="@mipmap/ic_club_share"
+      app:layout_constraintBottom_toBottomOf="@id/btOp"
+      app:layout_constraintEnd_toStartOf="@id/tvShare"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="@id/btOp"
+      app:layout_constraintTop_toTopOf="@id/btOp" />
+  <TextView
+      android:id="@id/tvShare"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="15sp"
+      android:textColor="#ffffffff"
+      android:text="@string/club_share2"
+      android:includeFontPadding="false"
+      android:layout_marginStart="@dimen/dp_8"
+      app:layout_constraintBottom_toBottomOf="@id/btOp"
+      app:layout_constraintEnd_toEndOf="@id/btOp"
+      app:layout_constraintStart_toEndOf="@id/ivShare"
+      app:layout_constraintTop_toTopOf="@id/btOp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes extracted from resources.arsc (values-v30: 1 entries) -->
+<resources>
+  <style name="Base.Theme.SplashScreen" parent="android:Theme.DeviceDefault.DayNight">
+    <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    <item name="android:enforceStatusBarContrast">false</item>
+    <item name="android:enforceNavigationBarContrast">false</item>
+    <item name="isLightTheme">?android:attr/isLightTheme</item>
+  </style>
+</resources>

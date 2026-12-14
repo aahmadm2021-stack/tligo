@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="16dp"
+    android:paddingEnd="36dp">
+  <com.google.android.material.imageview.ShapeableImageView
+      android:id="@id/ivAvatar"
+      android:layout_width="114dp"
+      android:layout_height="64dp"
+      android:scaleType="centerCrop"
+      android:layout_marginStart="16dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:shapeAppearance="@style/ShapeableImageViewCorner8Style" />
+  <TextView
+      android:id="@id/ivTitle"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="#ff333333"
+      android:ellipsize="end"
+      android:maxLines="2"
+      android:layout_marginStart="12dp"
+      app:layout_constraintBottom_toTopOf="@id/ivName"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/ivAvatar"
+      app:layout_constraintTop_toTopOf="@id/ivAvatar"
+      app:layout_constraintVertical_chainStyle="packed" />
+  <TextView
+      android:id="@id/ivName"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="#ff999999"
+      android:ellipsize="end"
+      android:layout_marginTop="6dp"
+      android:lines="1"
+      app:layout_constraintBottom_toBottomOf="@id/ivAvatar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/ivTitle"
+      app:layout_constraintTop_toBottomOf="@id/ivTitle" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tvTime"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="10sp"
+      android:textColor="#ffffffff"
+      android:gravity="end|center_vertical"
+      android:text="00:00"
+      android:paddingEnd="6dp"
+      app:angle="TOP_BOTTOM"
+      app:drawableType="gradient"
+      app:endColor="#80000000"
+      app:layout_constraintBottom_toBottomOf="@id/ivAvatar"
+      app:layout_constraintEnd_toEndOf="@id/ivAvatar"
+      app:layout_constraintStart_toStartOf="@id/ivAvatar"
+      app:leftBottomRadius="@dimen/dp_8"
+      app:rightBottomRadius="@dimen/dp_8"
+      app:startColor="#00000000" />
+</androidx.constraintlayout.widget.ConstraintLayout>

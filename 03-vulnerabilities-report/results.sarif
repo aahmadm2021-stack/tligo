@@ -1,0 +1,4853 @@
+{
+  "$schema": "https:\/\/json.schemastore.org\/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Professor",
+          "fullName": "Professor (البرفيسور) On-Device Security Analyzer",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "CWE-89-sql-injection-via-string-concatenation",
+              "name": "SQL Injection via String Concatenation",
+              "shortDescription": {
+                "text": "SQL Injection via String Concatenation"
+              },
+              "fullDescription": {
+                "text": "Concatenating untrusted input into rawQuery\/execSQL allows SQL injection attacks."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/89.html",
+              "help": {
+                "text": "Use parameterized queries with '?' placeholders or Room DAO @Query methods."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-89"
+                ],
+                "security-severity": "9.8"
+              }
+            },
+            {
+              "id": "CWE-798-hardcoded-credential-private-key-or-secret",
+              "name": "Hardcoded Credential, Private Key, or Secret",
+              "shortDescription": {
+                "text": "Hardcoded Credential, Private Key, or Secret"
+              },
+              "fullDescription": {
+                "text": "Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/798.html",
+              "help": {
+                "text": "Move secrets to backend APIs or store device-bound secrets in Android Keystore."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-798"
+                ],
+                "security-severity": "9.1"
+              }
+            },
+            {
+              "id": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+              "name": "Bypassed TLS Certificate or Hostname Verification",
+              "shortDescription": {
+                "text": "Bypassed TLS Certificate or Hostname Verification"
+              },
+              "fullDescription": {
+                "text": "Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/295.html",
+              "help": {
+                "text": "Remove trust-all managers, call handler.cancel() on SSL errors, and enforce system CA + CertificatePinner."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-295"
+                ],
+                "security-severity": "9.0"
+              }
+            },
+            {
+              "id": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+              "name": "Unsafe WebView JavaScript or JS Bridge Exposure",
+              "shortDescription": {
+                "text": "Unsafe WebView JavaScript or JS Bridge Exposure"
+              },
+              "fullDescription": {
+                "text": "Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/749.html",
+              "help": {
+                "text": "Disable JS unless strictly needed and validate all loaded origins against an HTTPS allowlist."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-749"
+                ],
+                "security-severity": "8.1"
+              }
+            },
+            {
+              "id": "CWE-22-potential-zip-slip-path-traversal",
+              "name": "Potential Zip Slip Path Traversal",
+              "shortDescription": {
+                "text": "Potential Zip Slip Path Traversal"
+              },
+              "fullDescription": {
+                "text": "Writing ZipEntry paths directly to File(dir, entry.name) without canonicalPath checks allows overwriting arbitrary files via '..\/'."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/22.html",
+              "help": {
+                "text": "Validate canonicalPath starts with destination directory canonicalPath + File.separator."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-22"
+                ],
+                "security-severity": "8.0"
+              }
+            },
+            {
+              "id": "CWE-798-high-entropy-secret-token-candidate-shannon-h-3-",
+              "name": "High-Entropy Secret \/ Token Candidate (Shannon H=3.72)",
+              "shortDescription": {
+                "text": "High-Entropy Secret \/ Token Candidate (Shannon H=3.72)"
+              },
+              "fullDescription": {
+                "text": "High-entropy literal (32 chars, Shannon entropy 3.72 bits\/char) detected, indicating a potential hardcoded API secret or signing key."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/798.html",
+              "help": {
+                "text": "Move sensitive secrets out of APK constants\/assets into server-side authentication or Android Keystore."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-798"
+                ],
+                "security-severity": "7.8"
+              }
+            },
+            {
+              "id": "CWE-78-os-command-execution-call-runtime-exec-processbu",
+              "name": "OS Command Execution Call (Runtime.exec \/ ProcessBuilder)",
+              "shortDescription": {
+                "text": "OS Command Execution Call (Runtime.exec \/ ProcessBuilder)"
+              },
+              "fullDescription": {
+                "text": "Spawning OS commands with unsanitized parameters can result in shell command injection."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/78.html",
+              "help": {
+                "text": "Avoid shell execution; use native Android APIs or strict allowlisted argument arrays."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-78"
+                ],
+                "security-severity": "7.8"
+              }
+            },
+            {
+              "id": "CWE-319-cleartext-http-traffic-permitted",
+              "name": "Cleartext HTTP Traffic Permitted",
+              "shortDescription": {
+                "text": "Cleartext HTTP Traffic Permitted"
+              },
+              "fullDescription": {
+                "text": "Allows unencrypted HTTP traffic prone to MitM eavesdropping and tampering."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/319.html",
+              "help": {
+                "text": "Set android:usesCleartextTraffic=\"false\" and cleartextTrafficPermitted=\"false\"."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-319"
+                ],
+                "security-severity": "7.5"
+              }
+            },
+            {
+              "id": "CWE-200-webview-file-universal-origin-access-enabled",
+              "name": "WebView File \/ Universal Origin Access Enabled",
+              "shortDescription": {
+                "text": "WebView File \/ Universal Origin Access Enabled"
+              },
+              "fullDescription": {
+                "text": "Permitting universal\/file URL access allows malicious scripts in WebView to read private app files."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/200.html",
+              "help": {
+                "text": "Explicitly set setAllowFileAccess(false), setAllowFileAccessFromFileURLs(false), and setAllowUniversalAccessFromFileURLs(false)."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-200"
+                ],
+                "security-severity": "7.5"
+              }
+            },
+            {
+              "id": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+              "name": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1)",
+              "shortDescription": {
+                "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1)"
+              },
+              "fullDescription": {
+                "text": "ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/327.html",
+              "help": {
+                "text": "Use AES\/GCM\/NoPadding with a random 12-byte IV and SHA-256 or SHA-512."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-327"
+                ],
+                "security-severity": "7.5"
+              }
+            },
+            {
+              "id": "CWE-327-weak-block-stream-cipher-literal-in-dex-bytecode",
+              "name": "Weak Block \/ Stream Cipher Literal in DEX Bytecode",
+              "shortDescription": {
+                "text": "Weak Block \/ Stream Cipher Literal in DEX Bytecode"
+              },
+              "fullDescription": {
+                "text": "Compiled DEX string pool contains an insecure AES\/ECB cipher mode literal."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/327.html",
+              "help": {
+                "text": "Replace ECB mode with AES\/GCM\/NoPadding using a random 12-byte IV."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-327"
+                ],
+                "security-severity": "7.4"
+              }
+            },
+            {
+              "id": "CWE-926-exported-component-without-permission-protection",
+              "name": "Exported Component Without Permission Protection",
+              "shortDescription": {
+                "text": "Exported Component Without Permission Protection"
+              },
+              "fullDescription": {
+                "text": "Exported non-launcher components without permissions can be invoked by arbitrary apps."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/926.html",
+              "help": {
+                "text": "Set android:exported=\"false\" or protect with signature-level android:permission."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-926"
+                ],
+                "security-severity": "7.3"
+              }
+            },
+            {
+              "id": "CWE-312-sensitive-data-stored-in-plaintext-sharedprefere",
+              "name": "Sensitive Data Stored in Plaintext SharedPreferences",
+              "shortDescription": {
+                "text": "Sensitive Data Stored in Plaintext SharedPreferences"
+              },
+              "fullDescription": {
+                "text": "Standard SharedPreferences writes plaintext XML under \/data\/data\/<pkg>\/shared_prefs\/."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/312.html",
+              "help": {
+                "text": "Use EncryptedSharedPreferences backed by Android Keystore."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-312"
+                ],
+                "security-severity": "7.1"
+              }
+            },
+            {
+              "id": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+              "name": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode",
+              "shortDescription": {
+                "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode"
+              },
+              "fullDescription": {
+                "text": "Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/749.html",
+              "help": {
+                "text": "Validate loaded URLs against a strict domain allowlist and minimize @JavascriptInterface surface."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-749"
+                ],
+                "security-severity": "6.5"
+              }
+            },
+            {
+              "id": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+              "name": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode",
+              "shortDescription": {
+                "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode"
+              },
+              "fullDescription": {
+                "text": "Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/89.html",
+              "help": {
+                "text": "Audit SQL builder calls in decompiled classes and use selectionArgs (?) placeholders or Room @Query."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-89"
+                ],
+                "security-severity": "6.3"
+              }
+            },
+            {
+              "id": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+              "name": "Broad Storage Path Exposed in FileProvider",
+              "shortDescription": {
+                "text": "Broad Storage Path Exposed in FileProvider"
+              },
+              "fullDescription": {
+                "text": "Sharing root or broad external storage via FileProvider can expose unintended files."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/732.html",
+              "help": {
+                "text": "Scope paths to dedicated subdirectories inside <files-path> or <cache-path>."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-732"
+                ],
+                "security-severity": "6.1"
+              }
+            },
+            {
+              "id": "CWE-319-unencrypted-http-endpoint-url",
+              "name": "Unencrypted HTTP Endpoint URL",
+              "shortDescription": {
+                "text": "Unencrypted HTTP Endpoint URL"
+              },
+              "fullDescription": {
+                "text": "Communicating over unencrypted HTTP exposes payloads and tokens to interception."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/319.html",
+              "help": {
+                "text": "Migrate endpoint to HTTPS with valid TLS certificate verification."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-319"
+                ],
+                "security-severity": "5.9"
+              }
+            },
+            {
+              "id": "CWE-338-predictable-java-util-random-used-in-security-co",
+              "name": "Predictable java.util.Random Used in Security Context",
+              "shortDescription": {
+                "text": "Predictable java.util.Random Used in Security Context"
+              },
+              "fullDescription": {
+                "text": "java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/338.html",
+              "help": {
+                "text": "Replace java.util.Random with java.security.SecureRandom."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-338"
+                ],
+                "security-severity": "5.9"
+              }
+            },
+            {
+              "id": "CWE-921-application-backup-enabled-allowbackup",
+              "name": "Application Backup Enabled (allowBackup)",
+              "shortDescription": {
+                "text": "Application Backup Enabled (allowBackup)"
+              },
+              "fullDescription": {
+                "text": "Enables extracting private app data via adb backup or unrestricted cloud backups."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/921.html",
+              "help": {
+                "text": "Set android:allowBackup=\"false\" and exclude sensitive databases\/prefs in dataExtractionRules."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-921"
+                ],
+                "security-severity": "5.5"
+              }
+            },
+            {
+              "id": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+              "name": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context)",
+              "shortDescription": {
+                "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context)"
+              },
+              "fullDescription": {
+                "text": "DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/327.html",
+              "help": {
+                "text": "Verify DES\/RC4 is not used to encrypt sensitive data; prefer AES\/GCM\/NoPadding."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-327"
+                ],
+                "security-severity": "5.3"
+              }
+            },
+            {
+              "id": "CWE-200-webview-file-access-api-referenced-in-dex-verify",
+              "name": "WebView File Access API Referenced in DEX (Verify false Is Enforced)",
+              "shortDescription": {
+                "text": "WebView File Access API Referenced in DEX (Verify false Is Enforced)"
+              },
+              "fullDescription": {
+                "text": "DEX bytecode references WebSettings file-access methods. Confirm all WebView instances enforce false."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/200.html",
+              "help": {
+                "text": "Set setAllowFileAccess(false), setAllowFileAccessFromFileURLs(false), and setAllowUniversalAccessFromFileURLs(false)."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-200"
+                ],
+                "security-severity": "5.3"
+              }
+            },
+            {
+              "id": "CWE-78-processbuilder-class-reference-in-dex-verify-no-",
+              "name": "ProcessBuilder Class Reference in DEX (Verify No Untrusted Shell Input)",
+              "shortDescription": {
+                "text": "ProcessBuilder Class Reference in DEX (Verify No Untrusted Shell Input)"
+              },
+              "fullDescription": {
+                "text": "DEX type pool references java.lang.ProcessBuilder. Confirm no user input is passed to commands."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/78.html",
+              "help": {
+                "text": "Audit ProcessBuilder call sites in decompiled classes."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-78"
+                ],
+                "security-severity": "3.8"
+              }
+            },
+            {
+              "id": "CWE-120-native-elf-shared-library-missing-stack-canary-s",
+              "name": "Native ELF Shared Library Missing Stack Canary (__stack_chk_fail)",
+              "shortDescription": {
+                "text": "Native ELF Shared Library Missing Stack Canary (__stack_chk_fail)"
+              },
+              "fullDescription": {
+                "text": "No __stack_chk_fail protector symbol was found in this native .so library."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/120.html",
+              "help": {
+                "text": "Add -fstack-protector-strong and -D_FORTIFY_SOURCE=2 to C\/C++ compiler flags."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-120"
+                ],
+                "security-severity": "3.7"
+              }
+            },
+            {
+              "id": "CWE-89-raw-sqlite-execution-apis-present-in-dex-audit-b",
+              "name": "Raw SQLite Execution APIs Present in DEX (Audit Binding Usage)",
+              "shortDescription": {
+                "text": "Raw SQLite Execution APIs Present in DEX (Audit Binding Usage)"
+              },
+              "fullDescription": {
+                "text": "DEX bytecode references SQLiteDatabase.rawQuery or execSQL. Verify callers use bound arguments rather than concatenated user input."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/89.html",
+              "help": {
+                "text": "Ensure all rawQuery\/execSQL callers pass bound arguments via selectionArgs (?)."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-89"
+                ],
+                "security-severity": "3.5"
+              }
+            },
+            {
+              "id": "CWE-276-broad-external-storage-permission-requested",
+              "name": "Broad External Storage Permission Requested",
+              "shortDescription": {
+                "text": "Broad External Storage Permission Requested"
+              },
+              "fullDescription": {
+                "text": "External storage is shared across older Android versions."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/276.html",
+              "help": {
+                "text": "Use Scoped Storage (SAF \/ MediaStore) and app-private internal directories."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-276"
+                ],
+                "security-severity": "3.3"
+              }
+            },
+            {
+              "id": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+              "name": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode",
+              "shortDescription": {
+                "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode"
+              },
+              "fullDescription": {
+                "text": "DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/328.html",
+              "help": {
+                "text": "Migrate security-critical digests to SHA-256 or SHA-512."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-328"
+                ],
+                "security-severity": "3.1"
+              }
+            },
+            {
+              "id": "CWE-798-public-google-firebase-client-api-key-bundled",
+              "name": "Public Google\/Firebase Client API Key Bundled",
+              "shortDescription": {
+                "text": "Public Google\/Firebase Client API Key Bundled"
+              },
+              "fullDescription": {
+                "text": "Google API client key is public by design but should be restricted to package + SHA-1 in Cloud Console."
+              },
+              "helpUri": "https:\/\/cwe.mitre.org\/data\/definitions\/798.html",
+              "help": {
+                "text": "Restrict the API key in Google Cloud Console to your exact package name and release SHA-1."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "android",
+                  "CWE-798"
+                ],
+                "security-severity": "2.6"
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "properties": {
+            "packageName": "com.wooya.mobile"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "CWE-89-sql-injection-via-string-concatenation",
+          "level": "error",
+          "message": {
+            "text": "SQL Injection via String Concatenation — Concatenating untrusted input into rawQuery\/execSQL allows SQL injection attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part36.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 663,
+                  "snippet": {
+                    "text": "sQLiteDatabase.execSQL(\"DROP VIEW IF EXISTS \" + str);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-sql-injection-via-string-concatenation",
+          "level": "error",
+          "message": {
+            "text": "SQL Injection via String Concatenation — Concatenating untrusted input into rawQuery\/execSQL allows SQL injection attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part36.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 665,
+                  "snippet": {
+                    "text": "sQLiteDatabase.execSQL(\"DROP TABLE IF EXISTS \" + str);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/values\/strings.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1513,
+                  "snippet": {
+                    "text": "<string name=\"facebook_app_secret\">1ae67b50983e0deee6a6b6f131f16297<\/string>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "configs\/BINARY_SECURITY_AUDIT.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10,
+                  "snippet": {
+                    "text": "ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN EC PRIVATE KEY-----"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "configs\/BINARY_SECURITY_AUDIT.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11,
+                  "snippet": {
+                    "text": "ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN PRIVATE KEY-----"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "configs\/BINARY_SECURITY_AUDIT.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 12,
+                  "snippet": {
+                    "text": "ELF_HARDCODED_SECRET[libCNamaSDK.so]: -----BEGIN RSA PRIVATE KEY-----"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part33.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7370,
+                  "snippet": {
+                    "text": "if (\"password\".equals(jd4Var.getSignInMethod())) {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6402,
+                  "snippet": {
+                    "text": "bArrK = kb4Var2.k(macLength, kb4Var2.l(h8f.f(bArr6, bArrF2, \"eae_prk\".getBytes(charset), bArrJ), null), h8f.f(wxf.b(2, macLength), bArr6, bArrF2, \"shared_secret\".getBytes(charset), bArrF));"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6412,
+                  "snippet": {
+                    "text": "bArrK = kb4Var3.k(macLength2, kb4Var3.l(h8f.f(bArr7, bArrF4, \"eae_prk\".getBytes(charset2), bArrB2), null), h8f.f(wxf.b(2, macLength2), bArr7, bArrF4, \"shared_secret\".getBytes(charset2), bArrF3));"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6437,
+                  "snippet": {
+                    "text": "byte[] bArrL2 = kb4Var.l(h8f.f(bArr11, bArrF5, \"secret\".getBytes(charset3), bArr10), bArrK);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-hardcoded-credential-private-key-or-secret",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded Credential, Private Key, or Secret — Hardcoded credentials and private keys embedded in the APK can be extracted trivially via JADX."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-27.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1723,
+                  "snippet": {
+                    "text": "private static final String GIFT_CAR_SECRET = \"MIIBIjANBgkqhkiG9w0B\";"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification — Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-11.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3232,
+                  "snippet": {
+                    "text": "public class HttpsUtils$MyTrustManager implements X509TrustManager {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification — Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-27.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1427,
+                  "snippet": {
+                    "text": "MyTrustManager myTrustManager = trustManagerArrPrepareTrustManager != null ? new MyTrustManager(chooseTrustManager(trustManagerArrPrepareTrustManager)) : new UnSafeTrustManager(0);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification — Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-27.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1492,
+                  "snippet": {
+                    "text": "public static class UnSafeTrustManager implements X509TrustManager {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification — Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-27.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1493,
+                  "snippet": {
+                    "text": "public \/* synthetic *\/ UnSafeTrustManager(int i) {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification — Trusting all certificates or calling handler.proceed() in onReceivedSslError allows silent MitM attacks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-27.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1501,
+                  "snippet": {
+                    "text": "private UnSafeTrustManager() {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-295-bypassed-tls-certificate-or-hostname-verificatio",
+          "level": "error",
+          "message": {
+            "text": "Bypassed TLS Certificate or Hostname Verification in DEX — DEX bytecode contains a custom trust-all TrustManager class, ALLOW_ALL_HOSTNAME_VERIFIER, or onReceivedSslError handler."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7,
+                  "snippet": {
+                    "text": "Lcom\/tongdaxing\/xchat_framework\/im\/ping\/HttpsUtils$UnSafeTrustManager;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/avroom\/fragment\/video\/RoomGameDetailsFragment.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 267,
+                  "snippet": {
+                    "text": "settings.setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/avroom\/fragment\/video\/RoomGameDetailsFragment.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 276,
+                  "snippet": {
+                    "text": "ukeVar2.addJavascriptInterface(new wke(ukeVar2), str2);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/dialog\/RoomActivityDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 166,
+                  "snippet": {
+                    "text": "webview.getSettings().setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/dialog\/RoomActivityDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 170,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(activeJSInterface, \"androidJsObj\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/dialog\/RoomActivityDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 171,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(activeJSInterface, \"LigoLiveAndroid\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/youtube\/VideoDetailWebFragment.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 434,
+                  "snippet": {
+                    "text": "webview.getSettings().setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/room\/youtube\/VideoSearchWebDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1169,
+                  "snippet": {
+                    "text": "webview.getSettings().setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/activity\/BaseWebViewActivity.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 251,
+                  "snippet": {
+                    "text": "webViewM2.getSettings().setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/activity\/BaseWebViewActivity.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 256,
+                  "snippet": {
+                    "text": "webViewM2.addJavascriptInterface(p2(), \"androidJsObj\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 150,
+                  "snippet": {
+                    "text": "webview.getSettings().setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 167,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(ligoGameJsInterface, \"androidJsObj\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 168,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(ligoGameJsInterface, \"LigoLiveAndroid\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 172,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(activeJSInterface, \"androidJsObj\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 173,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(activeJSInterface, \"LigoLiveAndroid\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/dialog\/WebViewStatusDialog.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 178,
+                  "snippet": {
+                    "text": "webview.addJavascriptInterface(ub5Var, \"androidJsObj\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part54.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5549,
+                  "snippet": {
+                    "text": "settings.setJavaScriptEnabled(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part54.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5552,
+                  "snippet": {
+                    "text": "jleVar.addJavascriptInterface(jleVar.f, \"YouTubePlayerBridge\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-unsafe-webview-javascript-or-js-bridge-exposure",
+          "level": "error",
+          "message": {
+            "text": "Unsafe WebView JavaScript or JS Bridge Exposure — Exposing @JavascriptInterface with untrusted web content enables XSS and arbitrary native method calls."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part54.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5553,
+                  "snippet": {
+                    "text": "jleVar.addJavascriptInterface(jleVar.b, \"YouTubePlayerCallbacks\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22-potential-zip-slip-path-traversal",
+          "level": "error",
+          "message": {
+            "text": "Potential Zip Slip Path Traversal — Writing ZipEntry paths directly to File(dir, entry.name) without canonicalPath checks allows overwriting arbitrary files via '..\/'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-19.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6184,
+                  "snippet": {
+                    "text": "String name = ((ZipEntry) objectRef.element).getName();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22-potential-zip-slip-path-traversal",
+          "level": "error",
+          "message": {
+            "text": "Potential Zip Slip Path Traversal — Writing ZipEntry paths directly to File(dir, entry.name) without canonicalPath checks allows overwriting arbitrary files via '..\/'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-19.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6186,
+                  "snippet": {
+                    "text": "String name2 = ((ZipEntry) objectRef.element).getName();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22-potential-zip-slip-path-traversal",
+          "level": "error",
+          "message": {
+            "text": "Potential Zip Slip Path Traversal — Writing ZipEntry paths directly to File(dir, entry.name) without canonicalPath checks allows overwriting arbitrary files via '..\/'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-37.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 494,
+                  "snippet": {
+                    "text": "zipOutputStream.putNextEntry(new ZipEntry(file2.getName()));"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-high-entropy-secret-token-candidate-shannon-h-3-",
+          "level": "error",
+          "message": {
+            "text": "High-Entropy Secret \/ Token Candidate (Shannon H=3.72) — High-entropy literal (32 chars, Shannon entropy 3.72 bits\/char) detected, indicating a potential hardcoded API secret or signing key."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 77,
+                  "snippet": {
+                    "text": "put(\"getSDKToken\", \"8ae34dba26951ae65f9d0a0559debc10\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-high-entropy-secret-token-candidate-shannon-h-3-",
+          "level": "error",
+          "message": {
+            "text": "High-Entropy Secret \/ Token Candidate (Shannon H=3.69) — High-entropy literal (32 chars, Shannon entropy 3.69 bits\/char) detected, indicating a potential hardcoded API secret or signing key."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 88,
+                  "snippet": {
+                    "text": "put(\"getGateToken\", \"4a95f65dca1bcf23cfc0c4e257499764\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-high-entropy-secret-token-candidate-shannon-h-3-",
+          "level": "error",
+          "message": {
+            "text": "High-Entropy Secret \/ Token Candidate (Shannon H=3.88) — High-entropy literal (40 chars, Shannon entropy 3.88 bits\/char) detected, indicating a potential hardcoded API secret or signing key."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part17.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9216,
+                  "snippet": {
+                    "text": "wqeVar.K(\"X-CRASHLYTICS-DEVELOPER-TOKEN\", \"470fa2b4ae81cd56ecbcda9735803434cec591fa\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78-os-command-execution-call-runtime-exec-processbu",
+          "level": "error",
+          "message": {
+            "text": "OS Command Execution Call (Runtime.exec \/ ProcessBuilder) — Spawning OS commands with unsanitized parameters can result in shell command injection."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-37.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 828,
+                  "snippet": {
+                    "text": "Process processStart = new ProcessBuilder(new String[0]).command(new String[]{\"\/system\/bin\/ping\", \"-c\", String.valueOf(i), \"-W\", IAppInfoCore.BANNED_P2P, str}).redirectErrorStream(true).start();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-319-cleartext-http-traffic-permitted",
+          "level": "error",
+          "message": {
+            "text": "Cleartext HTTP Traffic Permitted — Allows unencrypted HTTP traffic prone to MitM eavesdropping and tampering."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 124,
+                  "snippet": {
+                    "text": "<application android:name=\"com.wooya.mobile.LigoLiveApplication\" android:theme=\"@style\/MyMaterialTheme\" android:label=\"@string\/app_name\" android:icon=\"@mipmap\/ic_launcher_5th\" android:allowBackup=\"true\" android:largeHeap"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-319-cleartext-http-traffic-permitted",
+          "level": "error",
+          "message": {
+            "text": "Cleartext HTTP Traffic Permitted — Allows unencrypted HTTP traffic prone to MitM eavesdropping and tampering."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/network_security_config.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3,
+                  "snippet": {
+                    "text": "<base-config cleartextTrafficPermitted=\"true\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-200-webview-file-universal-origin-access-enabled",
+          "level": "error",
+          "message": {
+            "text": "WebView File \/ Universal Origin Access Enabled — Permitting universal\/file URL access allows malicious scripts in WebView to read private app files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/web\/activity\/CommonWebViewActivity.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 269,
+                  "snippet": {
+                    "text": "webview.getSettings().setAllowFileAccess(true);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part14.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1758,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"SHA1\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part17.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1910,
+                  "snippet": {
+                    "text": "byte[] bArrDigest = MessageDigest.getInstance(\"SHA1\").digest(publicKeyGeneratePublic.getEncoded());"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part20.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5360,
+                  "snippet": {
+                    "text": "strEncodeToString = Base64.encodeToString(MessageDigest.getInstance(\"SHA-1\").digest(py4Var2.b.getBytes()), 11);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part34.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 623,
+                  "snippet": {
+                    "text": "public static final MessageDigest a = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part40.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5533,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part45.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4932,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"SHA-1\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part45.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10360,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part45.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10445,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part47.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7682,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part51.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7525,
+                  "snippet": {
+                    "text": "return MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-20.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3073,
+                  "snippet": {
+                    "text": "return MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-20.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3122,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-43.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2255,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-cryptography-mode-or-hash-ecb-des-rc4-md5-s",
+          "level": "error",
+          "message": {
+            "text": "Weak Cryptography Mode or Hash (ECB \/ DES \/ RC4 \/ MD5 \/ SHA-1) — ECB leaks plaintext patterns; DES, RC4, MD5, and SHA-1 are cryptographically broken."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-43.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2340,
+                  "snippet": {
+                    "text": "MessageDigest messageDigest = MessageDigest.getInstance(\"MD5\");"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-weak-block-stream-cipher-literal-in-dex-bytecode",
+          "level": "error",
+          "message": {
+            "text": "Weak Block \/ Stream Cipher Literal in DEX Bytecode — Compiled DEX string pool contains an insecure AES\/ECB cipher mode literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "snippet": {
+                    "text": "AES\/ECB\/NoPadding"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-926-exported-component-without-permission-protection",
+          "level": "error",
+          "message": {
+            "text": "Exported Component Without Permission Protection — Exported non-launcher components without permissions can be invoked by arbitrary apps."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 200,
+                  "snippet": {
+                    "text": "<activity android:name=\"com.wooya.mobile.ui.RoomNotificationActivity\" android:theme=\"@style\/AppTheme.NoActionBar.Transparent\" android:exported=\"true\" android:launchMode=\"standard\" android:configChanges=\"keyboardHidden|or"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-926-exported-component-without-permission-protection",
+          "level": "error",
+          "message": {
+            "text": "Exported Component Without Permission Protection — Exported non-launcher components without permissions can be invoked by arbitrary apps."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 212,
+                  "snippet": {
+                    "text": "<activity android:name=\"com.wooya.mobile.ui.launch.activity.SplashActivity\" android:theme=\"@style\/SplashTheme\" android:label=\"@string\/app_name\" android:exported=\"true\" android:screenOrientation=\"portrait\">"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-926-exported-component-without-permission-protection",
+          "level": "error",
+          "message": {
+            "text": "Exported Component Without Permission Protection — Exported non-launcher components without permissions can be invoked by arbitrary apps."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 315,
+                  "snippet": {
+                    "text": "<service android:name=\"com.wooya.mobile.service.DaemonService\" android:enabled=\"true\" android:exported=\"true\" android:foregroundServiceType=\"0x2\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-926-exported-component-without-permission-protection",
+          "level": "error",
+          "message": {
+            "text": "Exported Component Without Permission Protection — Exported non-launcher components without permissions can be invoked by arbitrary apps."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 476,
+                  "snippet": {
+                    "text": "<activity android:name=\"com.wooya.mobile.room.activity.ADBTestActivity\" android:theme=\"@style\/RoomFrameMaterialTheme\" android:exported=\"true\" android:excludeFromRecents=\"true\" android:screenOrientation=\"portrait\" android"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-926-exported-component-without-permission-protection",
+          "level": "error",
+          "message": {
+            "text": "Exported Component Without Permission Protection — Exported non-launcher components without permissions can be invoked by arbitrary apps."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 764,
+                  "snippet": {
+                    "text": "<activity android:name=\"com.wooya.mobile.reciever.FcmJumpActivity\" android:theme=\"@style\/Transparent\" android:exported=\"true\" android:screenOrientation=\"portrait\">"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-312-sensitive-data-stored-in-plaintext-sharedprefere",
+          "level": "error",
+          "message": {
+            "text": "Sensitive Data Stored in Plaintext SharedPreferences — Standard SharedPreferences writes plaintext XML under \/data\/data\/<pkg>\/shared_prefs\/."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part18.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8298,
+                  "snippet": {
+                    "text": "nt2.t().a.edit().putString(\"KEY_UDID\", a).apply();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 14,
+                  "snippet": {
+                    "text": "addJavascriptInterface"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 18,
+                  "snippet": {
+                    "text": "setJavaScriptEnabled"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "snippet": {
+                    "text": "addJavascriptInterface"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 31,
+                  "snippet": {
+                    "text": "setJavaScriptEnabled"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 22,
+                  "snippet": {
+                    "text": "addJavascriptInterface"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33,
+                  "snippet": {
+                    "text": "setJavaScriptEnabled"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes5.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "snippet": {
+                    "text": "addJavascriptInterface"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-749-webview-javascript-bridge-api-usage-in-dex-bytec",
+          "level": "warning",
+          "message": {
+            "text": "WebView JavaScript \/ Bridge API Usage in DEX Bytecode — Bytecode invokes setJavaScriptEnabled or addJavascriptInterface; verify WebView only loads trusted HTTPS origins."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes5.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10,
+                  "snippet": {
+                    "text": "setJavaScriptEnabled"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 58,
+                  "snippet": {
+                    "text": "DELETE FROM delete_message_record WHERE session_id='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 64,
+                  "snippet": {
+                    "text": "DELETE FROM friend_add_application WHERE"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 70,
+                  "snippet": {
+                    "text": "DELETE FROM lstmsg where uid = '"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 71,
+                  "snippet": {
+                    "text": "DELETE FROM msg_pin WHERE session_id='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 72,
+                  "snippet": {
+                    "text": "DELETE FROM msg_pin WHERE uuid='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 77,
+                  "snippet": {
+                    "text": "DELETE FROM super_tuser WHERE"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 78,
+                  "snippet": {
+                    "text": "DELETE FROM super_tuser WHERE tid='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 79,
+                  "snippet": {
+                    "text": "DELETE FROM tuser WHERE"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 80,
+                  "snippet": {
+                    "text": "DELETE FROM tuser WHERE tid='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-potentially-unparameterized-sql-query-prefix-in-",
+          "level": "warning",
+          "message": {
+            "text": "Potentially Unparameterized SQL Query Prefix in DEX Bytecode — Bytecode string pool contains a truncated SQL query prefix or format string ending before a value literal."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 128,
+                  "snippet": {
+                    "text": "SELECT COUNT(*) from team where valid_flag='1' and member_flag='1' and type='"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+          "level": "warning",
+          "message": {
+            "text": "Broad Storage Path Exposed in FileProvider — Sharing root or broad external storage via FileProvider can expose unintended files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/file_paths.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4,
+                  "snippet": {
+                    "text": "<root-path name=\"camera_photos\" path=\"\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+          "level": "warning",
+          "message": {
+            "text": "Broad Storage Path Exposed in FileProvider — Sharing root or broad external storage via FileProvider can expose unintended files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/provider_paths.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "snippet": {
+                    "text": "<root-path name=\"camera_photos\" path=\"\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+          "level": "warning",
+          "message": {
+            "text": "Broad Storage Path Exposed in FileProvider — Sharing root or broad external storage via FileProvider can expose unintended files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/util_code_provider_paths.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5,
+                  "snippet": {
+                    "text": "<external-path name=\"external_path\" path=\".\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+          "level": "warning",
+          "message": {
+            "text": "Broad Storage Path Exposed in FileProvider — Sharing root or broad external storage via FileProvider can expose unintended files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/util_code_provider_paths.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "snippet": {
+                    "text": "<external-files-path name=\"external_files_path\" path=\".\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-732-broad-storage-path-exposed-in-fileprovider",
+          "level": "warning",
+          "message": {
+            "text": "Broad Storage Path Exposed in FileProvider — Sharing root or broad external storage via FileProvider can expose unintended files."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/xml\/util_code_provider_paths.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "snippet": {
+                    "text": "<root-path name=\"root-path\" path=\"\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-319-unencrypted-http-endpoint-url",
+          "level": "warning",
+          "message": {
+            "text": "Unencrypted HTTP Endpoint URL — Communicating over unencrypted HTTP exposes payloads and tokens to interception."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "configs\/BINARY_SECURITY_AUDIT.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 16,
+                  "snippet": {
+                    "text": "ELF_HTTP_URL[libagora-rtc-sdk.so]: http:\/\/agoratest"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app\/src\/main\/java\/com\/wooya\/mobile\/ui\/dynamic\/fragment\/ExpressionFragment.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 38,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4700,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part5.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2670,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part5.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6717,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part5.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6728,
+                  "snippet": {
+                    "text": "public static final Random k = new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part8.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7746,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part8.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7754,
+                  "snippet": {
+                    "text": "Math.abs(new Random().nextInt());"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part9.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6547,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part9.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6563,
+                  "snippet": {
+                    "text": "public final Random g = new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part10.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 54,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part10.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 923,
+                  "snippet": {
+                    "text": "jMax = Math.max(500L, ((((long) ((Integer) cof.w0.a(null)).intValue()) * 1000) + ((long) new Random().nextInt(5000))) - qrfVar3.k.elapsedRealtime());"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part10.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1141,
+                  "snippet": {
+                    "text": "jMax = Math.max(500L, ((((long) ((Integer) cof.w0.a(null)).intValue()) * 1000) + ((long) new Random().nextInt(5000))) - qrfVar3.k.elapsedRealtime());"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part12.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2845,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part12.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4898,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part12.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4908,
+                  "snippet": {
+                    "text": "return new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part14.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7927,
+                  "snippet": {
+                    "text": "public abstract java.util.Random getImpl();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part17.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1301,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part18.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5823,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part19.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5593,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part21.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 900,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part21.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1841,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part21.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7762,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part22.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8146,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part22.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8500,
+                  "snippet": {
+                    "text": "if (jAbs <= TimeUnit.SECONDS.toMillis(new Random().nextInt((i4 - i3) + 1) + i3)) {"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part22.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9337,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part23.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8705,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part26.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2800,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part26.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2846,
+                  "snippet": {
+                    "text": "long jNextLong = new Random().nextLong();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part26.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3194,
+                  "snippet": {
+                    "text": "long jNextLong = new Random().nextLong();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part28.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9875,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part33.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 270,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part33.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2229,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part34.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3516,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part36.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3115,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part37.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3436,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part39.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 926,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part39.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3458,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part40.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5487,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part40.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6914,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part41.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 371,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part44.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 259,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part44.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4125,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part44.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7613,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part45.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3525,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part46.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 284,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part46.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6039,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 978,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2653,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part48.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5459,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part50.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5763,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part50.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9544,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part54.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7243,
+                  "snippet": {
+                    "text": "import java.util.RandomAccess;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part56.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6735,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "r8-obfuscated-bundles\/r8-bucket-a-f-part56.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6740,
+                  "snippet": {
+                    "text": "public final Random a = new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-13.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2880,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-13.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2899,
+                  "snippet": {
+                    "text": "return new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-16.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2929,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-16.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2958,
+                  "snippet": {
+                    "text": "return new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-25.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1483,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-25.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1562,
+                  "snippet": {
+                    "text": "int iNextInt = new Random().nextInt(1000) + Math.round(f \/ (fO \/ 3000.0f));"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-28.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1862,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-28.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2056,
+                  "snippet": {
+                    "text": "return new Random();"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-29.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5260,
+                  "snippet": {
+                    "text": "import java.util.Random;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-29.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5597,
+                  "snippet": {
+                    "text": "localMusicInfo2 = (LocalMusicInfo) this.playerListMusicInfos.get((new Random().nextInt(size - 1) + i2) % size);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-338-predictable-java-util-random-used-in-security-co",
+          "level": "warning",
+          "message": {
+            "text": "Predictable java.util.Random Used in Security Context — java.util.Random uses a predictable linear congruential PRNG and is unsafe for tokens, nonces, or OTPs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "merged-app-helpers\/helpers-bundle-29.java.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5633,
+                  "snippet": {
+                    "text": "localMusicInfo3 = (LocalMusicInfo) this.roomModeMusicList.get((new Random().nextInt(size2 - 1) + i2) % size2);"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-921-application-backup-enabled-allowbackup",
+          "level": "warning",
+          "message": {
+            "text": "Application Backup Enabled (allowBackup) — Enables extracting private app data via adb backup or unrestricted cloud backups."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 124,
+                  "snippet": {
+                    "text": "<application android:name=\"com.wooya.mobile.LigoLiveApplication\" android:theme=\"@style\/MyMaterialTheme\" android:label=\"@string\/app_name\" android:icon=\"@mipmap\/ic_launcher_5th\" android:allowBackup=\"true\" android:largeHeap"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6,
+                  "snippet": {
+                    "text": "DES"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10,
+                  "snippet": {
+                    "text": "RC4"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-200-webview-file-access-api-referenced-in-dex-verify",
+          "level": "warning",
+          "message": {
+            "text": "WebView File Access API Referenced in DEX (Verify false Is Enforced) — DEX bytecode references WebSettings file-access methods. Confirm all WebView instances enforce false."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 17,
+                  "snippet": {
+                    "text": "setAllowFileAccess"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7,
+                  "snippet": {
+                    "text": "DES"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-200-webview-file-access-api-referenced-in-dex-verify",
+          "level": "warning",
+          "message": {
+            "text": "WebView File Access API Referenced in DEX (Verify false Is Enforced) — DEX bytecode references WebSettings file-access methods. Confirm all WebView instances enforce false."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 28,
+                  "snippet": {
+                    "text": "setAllowFileAccess"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7,
+                  "snippet": {
+                    "text": "DES"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 16,
+                  "snippet": {
+                    "text": "RC4"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-200-webview-file-access-api-referenced-in-dex-verify",
+          "level": "warning",
+          "message": {
+            "text": "WebView File Access API Referenced in DEX (Verify false Is Enforced) — DEX bytecode references WebSettings file-access methods. Confirm all WebView instances enforce false."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 31,
+                  "snippet": {
+                    "text": "setAllowFileAccessFromFileURLs"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-200-webview-file-access-api-referenced-in-dex-verify",
+          "level": "warning",
+          "message": {
+            "text": "WebView File Access API Referenced in DEX (Verify false Is Enforced) — DEX bytecode references WebSettings file-access methods. Confirm all WebView instances enforce false."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes5.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7,
+                  "snippet": {
+                    "text": "setAllowFileAccess"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes6.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7,
+                  "snippet": {
+                    "text": "DES"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-327-legacy-cipher-literal-des-rc4-in-dex-bytecode-ve",
+          "level": "warning",
+          "message": {
+            "text": "Legacy Cipher Literal (DES \/ RC4) in DEX Bytecode (Verify Context) — DEX string pool contains legacy cipher names (DES, 3DES, or RC4)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes6.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "snippet": {
+                    "text": "RC4"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78-processbuilder-class-reference-in-dex-verify-no-",
+          "level": "note",
+          "message": {
+            "text": "ProcessBuilder Class Reference in DEX (Verify No Untrusted Shell Input) — DEX type pool references java.lang.ProcessBuilder. Confirm no user input is passed to commands."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8,
+                  "snippet": {
+                    "text": "Ljava\/lang\/ProcessBuilder;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78-processbuilder-class-reference-in-dex-verify-no-",
+          "level": "note",
+          "message": {
+            "text": "ProcessBuilder Class Reference in DEX (Verify No Untrusted Shell Input) — DEX type pool references java.lang.ProcessBuilder. Confirm no user input is passed to commands."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "snippet": {
+                    "text": "Ljava\/lang\/ProcessBuilder;"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-120-native-elf-shared-library-missing-stack-canary-s",
+          "level": "note",
+          "message": {
+            "text": "Native ELF Shared Library Missing Stack Canary (__stack_chk_fail) — No __stack_chk_fail protector symbol was found in this native .so library."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "configs\/BINARY_SECURITY_AUDIT.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 34,
+                  "snippet": {
+                    "text": "ELF_NO_CANARY: lib\/arm64-v8a\/libndklib-common.so (No __stack_chk_fail stack protector symbol detected)"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-raw-sqlite-execution-apis-present-in-dex-audit-b",
+          "level": "note",
+          "message": {
+            "text": "Raw SQLite Execution APIs Present in DEX (Audit Binding Usage) — DEX bytecode references SQLiteDatabase.rawQuery or execSQL. Verify callers use bound arguments rather than concatenated user input."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 428,
+                  "snippet": {
+                    "text": "execSQL"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-raw-sqlite-execution-apis-present-in-dex-audit-b",
+          "level": "note",
+          "message": {
+            "text": "Raw SQLite Execution APIs Present in DEX (Audit Binding Usage) — DEX bytecode references SQLiteDatabase.rawQuery or execSQL. Verify callers use bound arguments rather than concatenated user input."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 97,
+                  "snippet": {
+                    "text": "execSQL"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89-raw-sqlite-execution-apis-present-in-dex-audit-b",
+          "level": "note",
+          "message": {
+            "text": "Raw SQLite Execution APIs Present in DEX (Audit Binding Usage) — DEX bytecode references SQLiteDatabase.rawQuery or execSQL. Verify callers use bound arguments rather than concatenated user input."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 210,
+                  "snippet": {
+                    "text": "execSQL"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-276-broad-external-storage-permission-requested",
+          "level": "note",
+          "message": {
+            "text": "Broad External Storage Permission Requested — External storage is shared across older Android versions."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 64,
+                  "snippet": {
+                    "text": "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\" android:maxSdkVersion=\"32\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-276-broad-external-storage-permission-requested",
+          "level": "note",
+          "message": {
+            "text": "Broad External Storage Permission Requested — External storage is shared across older Android versions."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "AndroidManifest.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 65,
+                  "snippet": {
+                    "text": "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\" android:maxSdkVersion=\"32\" \/>"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "snippet": {
+                    "text": "MD5"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11,
+                  "snippet": {
+                    "text": "SHA-1"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9,
+                  "snippet": {
+                    "text": "MD5"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes3.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11,
+                  "snippet": {
+                    "text": "SHA-1"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "snippet": {
+                    "text": "MD5"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes4.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 17,
+                  "snippet": {
+                    "text": "SHA-1"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes6.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8,
+                  "snippet": {
+                    "text": "MD5"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-328-legacy-hash-algorithm-literal-md5-sha-1-in-dex-b",
+          "level": "note",
+          "message": {
+            "text": "Legacy Hash Algorithm Literal (MD5 \/ SHA-1) in DEX Bytecode — DEX bytecode contains MD5 or SHA-1 literals. Ensure they are not used for passwords, tokens, or signatures."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bytecode-summaries\/com.wooya.mobile\/classes6.dex.summary.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10,
+                  "snippet": {
+                    "text": "SHA1"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-798-public-google-firebase-client-api-key-bundled",
+          "level": "note",
+          "message": {
+            "text": "Public Google\/Firebase Client API Key Bundled — Google API client key is public by design but should be restricted to package + SHA-1 in Cloud Console."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "res\/values\/strings.xml",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1905,
+                  "snippet": {
+                    "text": "<string name=\"google_api_key\">AIzaSyBZEXf-XKr8nIaCP8eXyuYzKQ5_YJjJ4Yg<\/string>"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

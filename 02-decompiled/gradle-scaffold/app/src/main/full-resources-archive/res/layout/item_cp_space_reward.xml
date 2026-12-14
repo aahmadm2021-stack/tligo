@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_73"
+    android:layout_height="@dimen/dp_73"
+    android:background="@mipmap/ic_cp_space_reward_item_bg">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv"
+      android:layout_width="@dimen/dp_63"
+      android:layout_height="@dimen/dp_63"
+      android:layout_marginTop="@dimen/dp_5"
+      android:scaleType="fitStart"
+      android:layout_marginStart="@dimen/dp_7" />
+</FrameLayout>

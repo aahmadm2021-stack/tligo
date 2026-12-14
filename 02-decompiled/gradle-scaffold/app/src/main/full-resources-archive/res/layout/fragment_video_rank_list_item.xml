@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_58"
+    android:paddingLeft="@dimen/dp_20"
+    android:paddingRight="@dimen/dp_20"
+    android:layout_marginBottom="@dimen/dp_10"
+    android:paddingHorizontal="@dimen/dp_20">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:src="@mipmap/ic_video_room_rank_item_bg"
+      android:scaleType="fillCenter" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/ranking_number"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="20sp"
+      android:textColor="#fffdee9b"
+      android:gravity="center"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wooya.mobile.ui.widget.view.CircleImageView
+      android:id="@id/avatar"
+      android:layout_width="@dimen/dp_44"
+      android:layout_height="@dimen/dp_44"
+      android:layout_centerVertical="true"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_56"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:strokeColor="@null" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_headwear"
+      android:layout_width="@dimen/dp_62"
+      android:layout_height="@dimen/dp_62"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="@id/avatar"
+      app:layout_constraintEnd_toEndOf="@id/avatar"
+      app:layout_constraintStart_toStartOf="@id/avatar"
+      app:layout_constraintTop_toTopOf="@id/avatar" />
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/svga_wear"
+      android:layout_width="@dimen/dp_62"
+      android:layout_height="@dimen/dp_62"
+      android:visibility="gone"
+      app:clearsAfterDetached="true"
+      app:clearsAfterStop="true"
+      app:layout_constraintBottom_toBottomOf="@id/avatar"
+      app:layout_constraintEnd_toEndOf="@id/avatar"
+      app:layout_constraintStart_toStartOf="@id/avatar"
+      app:layout_constraintTop_toTopOf="@id/avatar" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/gender"
+      android:layout_width="@dimen/dp_18"
+      android:layout_height="@dimen/dp_18"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toBottomOf="@id/avatar"
+      app:layout_constraintEnd_toEndOf="@id/avatar" />
+  <com.tongdaxing.xchat_core.view.VipNameView
+      android:id="@id/nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="@color/white"
+      android:ellipsize="end"
+      android:maxWidth="@dimen/dp_100"
+      android:maxLines="1"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_15"
+      app:layout_constraintBottom_toTopOf="@id/space"
+      app:layout_constraintStart_toEndOf="@id/avatar" />
+  <androidx.legacy.widget.Space
+      android:id="@id/space"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="@dimen/dp_11"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/avatar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_user_level"
+      android:layout_width="@dimen/dp_38"
+      android:layout_height="@dimen/dp_18"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_5"
+      android:scaleType="fillCenter"
+      android:contentDescription="@null"
+      app:layout_constraintStart_toStartOf="@id/nickname"
+      app:layout_constraintTop_toBottomOf="@id/space" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_user_level2"
+      android:layout_width="@dimen/dp_38"
+      android:layout_height="@dimen/dp_18"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_5"
+      android:scaleType="fillCenter"
+      android:contentDescription="@null"
+      android:layout_marginStart="@dimen/dp_4"
+      app:layout_constraintStart_toEndOf="@id/iv_user_level"
+      app:layout_constraintTop_toBottomOf="@id/space" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/number"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/text_size_14"
+      android:textColor="#ffffff68"
+      android:drawablePadding="@dimen/dp_3"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/dp_15"
+      app:drawableStartCompat="@mipmap/ic_video_room_diamond"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

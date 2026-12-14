@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_72"
+    android:background="@drawable/bg_common_touch_while">
+  <View
+      android:id="@id/top_line"
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:background="#fff5f5f5"
+      android:layout_alignParentBottom="true" />
+  <FrameLayout
+      android:id="@id/head_layout"
+      android:layout_width="@dimen/dp_55"
+      android:layout_height="@dimen/dp_55"
+      android:layout_centerVertical="true"
+      android:layout_marginStart="15dp">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/img_head"
+        android:layout_width="@dimen/dp_55"
+        android:layout_height="@dimen/dp_55"
+        android:layout_gravity="center"
+        android:contentDescription="@null"
+        app:shapeAppearance="@style/ShapeableImageViewCircleStyle" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_team_header"
+        android:layout_width="@dimen/dp_55"
+        android:layout_height="@dimen/dp_55"
+        android:visibility="gone"
+        android:src="@mipmap/ic_family_recent_header" />
+    <com.netease.nim.uikit.common.ui.drop.DropFake
+        android:id="@id/unread_number_tip"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:textSize="12sp"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:layout_gravity="end"
+        android:visibility="visible"
+        android:singleLine="true" />
+  </FrameLayout>
+  <TextView
+      android:id="@id/tv_date_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:textColor="@color/color_black_ff999999"
+      android:layout_alignTop="@id/tv_nickname"
+      android:textDirection="locale"
+      android:layout_marginEnd="15dp"
+      android:layout_alignParentEnd="true" />
+  <TextView
+      android:id="@id/tv_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/text_size_14"
+      android:textStyle="bold"
+      android:textColor="@color/color_black_333333"
+      android:ellipsize="end"
+      android:layout_marginTop="6dp"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:layout_alignTop="@id/head_layout"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/dp_10"
+      android:layout_marginEnd="6dp"
+      android:layout_toStartOf="@id/tv_date_time"
+      android:layout_toEndOf="@id/head_layout" />
+  <LinearLayout
+      android:id="@id/content_layout"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:layout_marginTop="5dp"
+      android:layout_below="@id/tv_nickname"
+      android:layout_alignBottom="@id/head_layout"
+      android:layout_marginStart="@dimen/dp_10"
+      android:layout_marginEnd="40dp"
+      android:layout_toEndOf="@id/head_layout">
+    <TextView
+        android:id="@id/tv_online_state"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="13sp"
+        android:textColor="@color/color_black_ff999999"
+        android:gravity="center_vertical"
+        android:lines="1"
+        android:textDirection="locale"
+        android:layout_marginEnd="6dp" />
+    <ImageView
+        android:id="@id/img_msg_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:visibility="visible"
+        android:contentDescription="@string/empty"
+        android:layout_marginEnd="6dp" />
+    <TextView
+        android:id="@id/tv_message"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="@color/color_black_ff999999"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:autoLink="none"
+        android:lines="1"
+        android:scrollHorizontally="true"
+        android:layout_weight="1"
+        android:textDirection="locale"
+        android:paddingEnd="50dp" />
+  </LinearLayout>
+  <ImageView
+      android:id="@id/unread_number_explosion"
+      android:layout_width="35dp"
+      android:layout_height="35dp"
+      android:gravity="center"
+      android:visibility="gone"
+      android:layout_below="@id/tv_nickname"
+      android:contentDescription="@null"
+      android:layout_marginEnd="6dp"
+      android:layout_alignParentEnd="true" />
+</RelativeLayout>

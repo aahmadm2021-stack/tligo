@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_74"
+    android:layout_height="@dimen/dp_84">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:alpha="0.5"
+      app:d_radius="@dimen/dp_16"
+      app:drawableType="shape"
+      app:solidColor="#ff00434a" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv"
+      android:layout_width="@dimen/dp_48"
+      android:layout_height="@dimen/dp_48"
+      android:layout_marginTop="@dimen/dp_8"
+      android:scaleType="centerCrop"
+      android:layout_marginStart="@dimen/dp_2"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="@dimen/dp_16"
+      android:layout_height="@dimen/dp_16"
+      android:src="@mipmap/ic_srore_tab_fragment_arrow"
+      android:scaleType="centerCrop"
+      android:layout_marginStart="@dimen/dp_46"
+      app:layout_constraintBottom_toBottomOf="@id/iv"
+      app:layout_constraintStart_toStartOf="@id/iv"
+      app:layout_constraintTop_toTopOf="@id/iv" />
+  <com.wooya.mobile.room.avroom.widget.rank.MarqueeTextView
+      android:id="@id/tv"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_10"
+      android:textColor="#ff93bcc5"
+      android:ellipsize="marquee"
+      android:gravity="center_vertical"
+      android:focusable="true"
+      android:layout_marginTop="@dimen/dp_7"
+      android:lines="1"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:marqueeRepeatLimit="-1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

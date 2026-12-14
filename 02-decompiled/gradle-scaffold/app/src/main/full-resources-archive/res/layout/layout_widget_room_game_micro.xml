@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_default_background"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:tag="layout/layout_widget_room_game_micro_0"
+      android:src="@drawable/bg_room_audio_default"
+      android:scaleType="centerCrop"
+      android:contentDescription="@null" />
+  <ViewFlipper
+      android:id="@id/view_flipper"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:tag="layout/layout_widget_room_game_micro_1"
+      android:visibility="gone"
+      android:inAnimation="@anim/anim_fade_in"
+      android:outAnimation="@anim/anim_fade_out"
+      android:flipInterval="5000"
+      android:contentDescription="@null" />
+</merge>

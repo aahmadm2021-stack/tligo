@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/banner_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:tag="layout/layout_cp_gift_banner_0"
+    android:focusable="true"
+    android:visibility="gone"
+    android:clickable="true"
+    android:layout_marginTop="@dimen/dp_80"
+    android:layoutDirection="0">
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/gift_banner_svga_imageview"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:scaleType="fillCenter"
+      android:adjustViewBounds="true"
+      app:clearsAfterDetached="true"
+      app:clearsAfterStop="true"
+      app:layout_constraintDimensionRatio="375:100"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_tv_start"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      app:layout_constraintGuide_percent="0.269" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_tv_end"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      app:layout_constraintGuide_percent="0.688" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_tv_top"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      app:layout_constraintGuide_percent="0.5" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gl_count_start"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      app:layout_constraintGuide_percent="0.826" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_lucky_tip"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_14"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:ellipsize="marquee"
+      android:gravity="center_vertical"
+      android:layout_gravity="center_vertical"
+      android:focusable="true"
+      android:focusableInTouchMode="true"
+      android:text="@string/room_lucky_bag_banner"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:marqueeRepeatLimit="-1"
+      android:textDirection="locale"
+      android:paddingStart="@dimen/dp_12"
+      android:paddingEnd="@dimen/dp_20"
+      app:layout_constraintEnd_toEndOf="@id/gl_tv_end"
+      app:layout_constraintStart_toStartOf="@id/gl_tv_start"
+      app:layout_constraintTop_toTopOf="@id/gl_tv_top" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/gift_number"
+      android:layout_width="@dimen/dp_0"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_16"
+      android:textStyle="bold"
+      android:textColor="#fffffe36"
+      android:gravity="center"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/dp_60"
+      app:layout_constraintStart_toStartOf="@id/gl_count_start"
+      app:layout_constraintTop_toTopOf="@id/gl_tv_top" />
+</androidx.constraintlayout.widget.ConstraintLayout>

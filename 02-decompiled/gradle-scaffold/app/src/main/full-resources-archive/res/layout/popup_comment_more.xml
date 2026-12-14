@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:tag="layout/popup_comment_more_0"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/dp_6"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="@dimen/dp_0">
+  <androidx.appcompat.widget.LinearLayoutCompat
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:orientation="vertical"
+      app:divider="@drawable/divider_dynamic_more"
+      app:dividerPadding="@dimen/dp_12"
+      app:showDividers="middle">
+    <TextView
+        android:id="@id/dynamic_more_copy"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_copy_comment"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_replay"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_replay_comment"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_delete_comment"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_report"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="#ffff546a"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_report_comment"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_ban_post"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="#ffff546a"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_more_disable_post"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_ban_comment"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="#ffff546a"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/dynamic_more_disable_comment"
+        android:paddingHorizontal="@dimen/dp_30" />
+    <TextView
+        android:id="@id/dynamic_more_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_30"
+        android:paddingRight="@dimen/dp_30"
+        android:minWidth="@dimen/dp_136"
+        android:text="@string/cancel"
+        android:paddingHorizontal="@dimen/dp_30" />
+  </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_100"
+    android:layout_height="@dimen/dp_100">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/iv_bg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_92"
+      app:angle="TOP_BOTTOM"
+      app:d_radius="@dimen/dp_10"
+      app:drawableType="gradient"
+      app:endColor="#ff101012"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:startColor="#ff044250" />
+  <TextView
+      android:id="@id/tv_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="20sp"
+      android:textStyle="bold"
+      android:textColor="#ff00e4ca"
+      android:layout_marginTop="@dimen/dp_18"
+      android:lines="1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_bg" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_coin"
+      android:layout_width="@dimen/dp_14"
+      android:layout_height="@dimen/dp_14"
+      android:layout_marginBottom="@dimen/dp_21"
+      android:src="@mipmap/ic_dress_mall_gold"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/tv_price"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent" />
+  <TextView
+      android:id="@id/tv_price"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14sp"
+      android:textColor="#ff93bcc5"
+      android:layout_marginStart="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="@id/iv_coin"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_coin"
+      app:layout_constraintTop_toTopOf="@id/iv_coin" />
+  <com.wooya.mobile.ui.widget.view.GradientBgView
+      android:id="@id/iv_select"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_92"
+      app:drawableType="gradient"
+      app:gbv_angle="90"
+      app:gbv_borderWidth="1.5dp"
+      app:gbv_endColor="#fffaa600"
+      app:gbv_radius="@dimen/dp_10"
+      app:gbv_startColor="#ffffdf00"
+      app:layout_constraintBottom_toBottomOf="parent" />
+  <TextView
+      android:id="@id/tv_off"
+      android:layout_width="79dp"
+      android:layout_height="@dimen/dp_20"
+      android:textSize="@dimen/dp_14"
+      android:textColor="@color/white"
+      android:gravity="center_vertical"
+      android:background="@mipmap/ic_store_dialog_off_tag"
+      android:visibility="gone"
+      android:paddingStart="@dimen/dp_15"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
